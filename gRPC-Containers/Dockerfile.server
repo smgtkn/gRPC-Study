@@ -1,0 +1,11 @@
+FROM python:3.11-slim
+WORKDIR /app
+# Copy generated protos
+COPY helloworld_pb2.py helloworld_pb2_grpc.py ./server/
+# Server code
+COPY server/requirements.txt server/
+RUN pip install --no-cache-dir -r server/requirements.txt
+COPY server/server_tls.py server/
+# Certs mounted at runtime; we just ensure the mount point exists
+RUN mkdir -p /certs
+CMD ["python", "server/server_tls.py"]
