@@ -1,2 +1,11 @@
 venv/
 __pycache__/
+zgrab2/
+*.pyc
+*.key
+*.crt
+*.pem
+*.log
+.env
+.DS_Store
+gRPC-Products/

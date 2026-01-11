@@ -1,0 +1,2 @@
+# Total IPs in this file: 1048576
+100.48.0.0/12

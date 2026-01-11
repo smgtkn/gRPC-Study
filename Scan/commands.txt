@@ -1,0 +1,2 @@
+sudo zmap -p 50051 -w ./Zmap-Scan/aws-ips/aws_us-east-1_cidr_part_2.txt  -B 150K -o coffee_hits_2.csv
+sudo ./zgrab2 grpc --try-v1alpha --timeout=30s --port 50051  < ../Scan/Zmap-Scan/coffee_hits_2.csv > results.json

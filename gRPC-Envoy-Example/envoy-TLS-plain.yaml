@@ -1,0 +1,76 @@
+admin:
+  address:
+    socket_address: { address: 0.0.0.0, port_value: 9901 }
+
+static_resources:
+  listeners:
+  - name: mixed_listener
+    address: { socket_address: { address: 0.0.0.0, port_value: 8080 } }
+
+    # This makes Envoy sniff the first bytes and decide TLS vs plaintext.
+    listener_filters:
+    - name: envoy.filters.listener.tls_inspector
+      typed_config:
+        "@type": type.googleapis.com/envoy.extensions.filters.listener.tls_inspector.v3.TlsInspector
+
+    filter_chains:
+    # --- Plaintext chain (leftover) ---
+    - filter_chain_match:
+        transport_protocol: "raw_buffer"
+      filters:
+      - name: envoy.filters.network.http_connection_manager
+        typed_config: &hcm
+          "@type": type.googleapis.com/envoy.extensions.filters.network.http_connection_manager.v3.HttpConnectionManager
+          stat_prefix: ingress_grpc
+          server_header_transformation: PASS_THROUGH
+        
+          http2_protocol_options: {}
+          route_config:
+            name: local_route
+            virtual_hosts:
+            - name: any
+              domains: ["*"]
+              routes:
+              - match: { prefix: "/" }
+                route:
+                  cluster: grpc_service
+                  timeout: 0s
+          http_filters:
+          - name: envoy.filters.http.router
+            typed_config:
+              "@type": type.googleapis.com/envoy.extensions.filters.http.router.v3.Router
+
+    # --- TLS chain (added later) ---
+    - filter_chain_match:
+        transport_protocol: "tls"
+      transport_socket:
+        name: envoy.transport_sockets.tls
+        typed_config:
+          "@type": type.googleapis.com/envoy.extensions.transport_sockets.tls.v3.DownstreamTlsContext
+          common_tls_context:
+            alpn_protocols: ["h2"]
+            tls_certificates:
+            - certificate_chain: { filename: /etc/envoy/certs/server.crt }
+              private_key: { filename: /etc/envoy/certs/server.key }
+      filters:
+      - name: envoy.filters.network.http_connection_manager
+        typed_config: *hcm
+
+  clusters:
+  - name: grpc_service
+    type: STATIC
+    connect_timeout: 1s
+    typed_extension_protocol_options:
+      envoy.extensions.upstreams.http.v3.HttpProtocolOptions:
+        "@type": type.googleapis.com/envoy.extensions.upstreams.http.v3.HttpProtocolOptions
+        explicit_http_config:
+          http2_protocol_options: {}
+    load_assignment:
+      cluster_name: grpc_service
+      endpoints:
+      - lb_endpoints:
+        - endpoint:
+            address:
+              socket_address:
+                address: 127.0.0.1
+                port_value: 50051
