@@ -1,2 +1,0 @@
-# Total IPs in this file: 2097152
-44.192.0.0/11
