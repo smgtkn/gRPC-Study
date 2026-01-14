@@ -9,3 +9,5 @@ zgrab2/
 .env
 .DS_Store
 gRPC-Products/
+*.token
+Scan/Matching/config.py
