@@ -3,109 +3,121 @@ import requests
 import time
 import re
 import hashlib
+import argparse
+import os
 from config import GITHUB_TOKEN
 
 HEADERS = {"Authorization": f"token {GITHUB_TOKEN}", "Accept": "application/vnd.github.v3+json"}
 
-def extract_rpc_names(schema_text):
-    return sorted(re.findall(r'rpc\s+(\w+)\s*\(', schema_text))
+def clean_type(type_name):
+    type_name = type_name.replace('stream', '').strip()
+    return type_name.split('.')[-1]
 
-def get_signature(service_name, rpc_list):
-    rpc_string = ",".join(sorted(rpc_list))
+def extract_rpc_details(schema_text):
+    pattern = r'rpc\s+(\w+)\s*\(([^)]+)\)\s*returns\s*\(([^)]+)\)'
+    matches = re.findall(pattern, schema_text)
+    return [(m[0], clean_type(m[1]), clean_type(m[2])) for m in matches]
+
+def get_signature(service_name, rpc_details):
+    rpc_details.sort(key=lambda x: x[0])
+    rpc_string = "|".join([f"{m}({req})->{res}" for m, req, res in rpc_details])
     return hashlib.md5(f"{service_name}|{rpc_string}".encode()).hexdigest()
 
 def github_request_with_retry(url, headers, max_retries=5):
     retries = 0
     while retries < max_retries:
         response = requests.get(url, headers=headers)
-        
-        # GitHub Code Search 403 often indicates Secondary Rate Limit
         if response.status_code == 200:
             return response
-        
         if response.status_code in [403, 429]:
-            # secondary rate limits often don't provide Retry-After, default to 60
             wait_time = int(response.headers.get("Retry-After", 60))
-            print(f"    [!] Status {response.status_code}: Rate limit. Waiting {wait_time}s...")
+            print(f"    [!] Rate limit. Waiting {wait_time}s...")
             time.sleep(wait_time)
             retries += 1
             continue
-        
-        print(f"    [!] Status {response.status_code} for {url}. Retrying...")
         time.sleep(5)
         retries += 1
     return response
 
-def search_flexible(service_name, rpc_list):
-    if not rpc_list:
+def get_repo_stars(repo_full_name):
+    url = f"https://api.github.com/repos/{repo_full_name}"
+    response = github_request_with_retry(url, HEADERS)
+    if response and response.status_code == 200:
+        return response.json().get('stargazers_count', 0)
+    return 0
+
+def search_flexible(service_name, rpc_details):
+    if not rpc_details:
         return None
 
     base_service_name = service_name.split(".")[-1]
-    # Identify the longest RPC name as it's statistically the most unique
-    longest_rpc = max(rpc_list, key=len)
+    # Pick the longest method signature to increase search specificity
+    method, req, res = max(rpc_details, key=lambda x: len(x[0]) + len(x[1]) + len(x[2]))
     
-    # Combined Query: Search for service name AND the longest RPC name
-    # This significantly increases precision in the first API call
-    query = f"\"service {base_service_name}\" \"rpc {longest_rpc}\" extension:proto"
+    query = f"\"service {base_service_name}\" \"rpc {method}\" \"({req})\" \"returns\" \"({res})\" extension:proto"
     url = f"https://api.github.com/search/code?q={query}&sort=stars"
     
     response = github_request_with_retry(url, HEADERS)
-    if response.status_code != 200: 
+    if not response or response.status_code != 200: 
         return None
     
     items = response.json().get('items', [])
-    if not items:
-        # Fallback: try just the service name if the combined search is too restrictive
-        print(f"    [?] Combined search failed. Falling back to service name...")
-        # query = f"\"service {base_service_name}\" extension:proto"
-        # url = f"https://api.github.com/search/code?q={query}&sort=stars"
-        # response = github_request_with_retry(url, HEADERS)
-        # items = response.json().get('items', []) if response.status_code == 200 else []
-
+    
     for item in items:
-        repo = item['repository']
-        # Since the query already included the longest RPC, we can be highly confident
-        # but we'll do one quick verification check for a second RPC if available
+        repo_info = item['repository']
+        full_name = repo_info['full_name']
+        real_stars = get_repo_stars(full_name)
+        
         return {
-            "repo_name": repo['full_name'],
-            "url": repo['html_url'],
-            "stars": repo.get('stargazers_count', 0),
-            "matched_via": f"Service: {base_service_name} + RPC: {longest_rpc}"
+            "repo_name": full_name,
+            "url": repo_info['html_url'],
+            "stars": real_stars,
+            "matched_via": f"Cleaned RPC: {method}({req})->{res}"
         }
     return None
 
 def run_recon_flexible(input_file, output_file):
+    if not os.path.exists(input_file):
+        print(f"[!] Input file {input_file} not found.")
+        return
+
     results_found = 0
     seen_signatures = {}
     
     with open(output_file, 'w') as out:
         with open(input_file, 'r') as f:
             for line in f:
-                data = json.loads(line)
-                service = data['service']
-                rpcs = extract_rpc_names(data['schema'])
-                sig = get_signature(service, rpcs)
-                
-                if sig in seen_signatures:
-                    match = seen_signatures[sig]
-                else:
-                    print(f"[*] Analyzing {service}...")
-                    match = search_flexible(service, rpcs)
-                    seen_signatures[sig] = match
-                    # Wait between unique searches to respect rate limits
-                    time.sleep(10) 
-                
-                if match:
-                    data['github_match'] = match
-                    out.write(json.dumps(data) + "\n")
-                    out.flush()
-                    results_found += 1
-                    print(f"    [MATCH] {service} -> {match['repo_name']}")
-                else:
-                    print(f"    [SKIP] No match found.")
+                try:
+                    data = json.loads(line)
+                    service = data['service']
+                    rpc_details = extract_rpc_details(data['schema'])
+                    sig = get_signature(service, rpc_details)
+                    
+                    if sig in seen_signatures:
+                        match = seen_signatures[sig]
+                    else:
+                        print(f"[*] Analyzing {service}...")
+                        match = search_flexible(service, rpc_details)
+                        seen_signatures[sig] = match
+                        time.sleep(5) # Delay to respect search API limits
+                    
+                    if match:
+                        data['github_match'] = match
+                        out.write(json.dumps(data) + "\n")
+                        out.flush()
+                        results_found += 1
+                        print(f"    [MATCH] {service} -> {match['repo_name']} ({match['stars']} stars)")
+                    else:
+                        print(f"    [SKIP] No repo found.")
+                except Exception as e:
+                    print(f"    [ERROR] Skipping line: {e}")
 
-    print(f"\n[DONE] Saved {results_found} matches.")
+    print(f"\n[DONE] Saved {results_found} matches to {output_file}.")
 
 if __name__ == "__main__":
-    INPUT_PATH = "/Users/smgtkn/Desktop/MC2/gRPC-Study/Scan/described_services.jsonl"
-    run_recon_flexible(INPUT_PATH, "verified_github_matches.jsonl")
+    parser = argparse.ArgumentParser(description="Recon gRPC services against GitHub code search.")
+    parser.add_argument("--in", dest="input_path", default="../described_services.jsonl", help="Input .jsonl file with schemas")
+    parser.add_argument("--out", dest="output_path", default="verified_github_matches.jsonl", help="Output .jsonl file for matches")
+    args = parser.parse_args()
+    
+    run_recon_flexible(args.input_path, args.output_path)

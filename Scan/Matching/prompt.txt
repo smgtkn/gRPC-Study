@@ -1,0 +1,22 @@
+You are identifying the product behind a gRPC API.
+
+Package name/prefix:
+
+
+Services in this package:
+"carmenta.uasservice.grpc.service.Elevation","carmenta.uasservice.grpc.service.Obstruction","carmenta.uasservice.grpc.service.VolumeOperation","carmenta.uasservice.grpc.service.PolygonOperation","carmenta.uasservice.grpc.service.Pattern","carmenta.uasservice.grpc.service.Routing","carmenta.uasservice.grpc.service.Translation","carmenta.uasservice.grpc.service.Triangulation","carmenta.uasservice.grpc.service.Sensor","carmenta.uasservice.grpc.service.Analysis","carmenta.uasservice.grpc.service.Export","carmenta.uasservice.grpc.service.Health"
+Task:
+1) Identify the most likely product/vendor/project that defines these services.
+2) Find public proto definitions or SDK/source repos that contain BOTH:
+   - `package <...>;`
+   - `service <...> ` for all the services above
+   Prefer official vendor repos; otherwise third-party mirrors.
+3) Return:
+   - Product name
+   - Evidence: exact repo/file matches (proto paths) or documentation references
+   - Confidence score (0–10)
+   - Alternate candidates if ambiguous
+
+Constraints:
+- Do NOT guess. Require concrete evidence.
+- If no proto is public, say so explicitly and use secondary evidence.

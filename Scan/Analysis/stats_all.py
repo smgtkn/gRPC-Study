@@ -16,7 +16,7 @@ def analyze_grpc_directory(directory_path):
     excluded_keywords = ["grpc.reflection", "grpc.health"]
     
     # Find all .json files in the specified directory
-    json_pattern = os.path.join(directory_path, "*.json")
+    json_pattern = os.path.join(directory_path, "*.jsonl")
     file_list = glob.glob(json_pattern)
     
     if not file_list:
