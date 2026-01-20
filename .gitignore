@@ -11,3 +11,4 @@ zgrab2/
 gRPC-Products/
 *.token
 Scan/Matching/config.py
+Scan/Results/
