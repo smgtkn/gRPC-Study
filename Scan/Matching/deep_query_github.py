@@ -46,6 +46,39 @@ def get_repo_stars(repo_full_name):
         return response.json().get('stargazers_count', 0)
     return 0
 
+def search_strict(service_name,rpc_details):
+    if not rpc_details:
+        return None
+    if service_name.count(".") < 1:
+       return None
+    
+    package_name = service_name.split(".")[0]
+    base_service_name = service_name.split(".")[-1]
+    method, req, res = max(rpc_details, key=lambda x: len(x[0]) + len(x[1]) + len(x[2]))
+    
+    query = f"\"package {package_name}\" \"service {base_service_name}\" \"rpc {method}\" \"({req})\" \"returns\" \"({res})\" extension:proto"
+    url = f"https://api.github.com/search/code?q={query}&sort=stars"
+    
+    response = github_request_with_retry(url, HEADERS)
+    if not response or response.status_code != 200: 
+        return None
+    
+    items = response.json().get('items', [])
+    
+    for item in items:
+        repo_info = item['repository']
+        full_name = repo_info['full_name']
+        real_stars = get_repo_stars(full_name)
+        
+        return {
+            "repo_name": full_name,
+            "url": repo_info['html_url'],
+            "stars": real_stars,
+            "matched_via": f"Full RPC: {method}({req})->{res}",
+            "search": 'STRICT'
+        }
+    return None
+
 def search_flexible(service_name, rpc_details):
     if not rpc_details:
         return None
@@ -72,7 +105,8 @@ def search_flexible(service_name, rpc_details):
             "repo_name": full_name,
             "url": repo_info['html_url'],
             "stars": real_stars,
-            "matched_via": f"Cleaned RPC: {method}({req})->{res}"
+            "matched_via": f"Cleaned RPC: {method}({req})->{res}",
+            "search": 'FLEXIBLE'
         }
     return None
 
@@ -96,8 +130,11 @@ def run_recon_flexible(input_file, output_file):
                     if sig in seen_signatures:
                         match = seen_signatures[sig]
                     else:
-                        print(f"[*] Analyzing {service}...")
-                        match = search_flexible(service, rpc_details)
+                        print(f"[*] Analyzing {service}... STRICT search")
+                        match = search_strict(service, rpc_details)
+                        if not match:
+                            print(f"[*] No STRICT match. FLEXIBLE search...")
+                            match = search_flexible(service, rpc_details)
                         seen_signatures[sig] = match
                         time.sleep(5) # Delay to respect search API limits
                     
