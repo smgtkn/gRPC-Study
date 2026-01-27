@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package research;
+
+import "google/protobuf/empty.proto";
+
+service BombService {
+  // A standard endpoint that accepts a list of data
+  rpc SendLogs (LogRequest) returns (google.protobuf.Empty);
+}
+
+message LogRequest {
+  // We will target this repeated field
+  repeated string entries = 1;
+}

@@ -9,6 +9,7 @@ def analyze_grpc_directory(directory_path):
     # Sets to track unique IPs across ALL files
     successful_reflection_ips = set()
     successful_grpc_ips = set()
+    grpc_related_headers_not_present = set()
     service_counter = Counter()
     error_counter = Counter()
     total_ips = 0
@@ -53,17 +54,29 @@ def analyze_grpc_directory(directory_path):
                                 if "dialing IP" in attempt["error"]:
                                     err_msg = "rate limit / timeout during dial"
                                 error_counter[err_msg] += 1
-                        
-                        # 3. Successful gRPC (No errors in any attempt for this IP)
-                        if not error_seen_in_record:
-                            successful_grpc_ips.add(ip)
+                                
+                            # 3. grpc-status or grpc-message headers present
+                            trailers=attempt.get('trailers',{})
+                            headers=attempt.get('headers',{})
+                            
+                            if 'grpc-status' in headers or 'grpc-status' in trailers or \
+                            'grpc-message' in headers or 'grpc-message' in trailers:
+                                successful_grpc_ips.add(ip)
+                            else: # validity check, were there any responses with listed services where grpc related headers were not present?
+                                if services and "error" not in attempt:
+                                    grpc_related_headers_not_present.add(ip)
+                                    
+
+                        # # 3. Successful gRPC (No errors in any attempt for this IP)
+                        # if not error_seen_in_record:
+                        #     successful_grpc_ips.add(ip)
                                         
                     except json.JSONDecodeError:
                         continue
         except Exception as e:
             print(f"Error reading {file_path}: {e}")
 
-    return total_ips, len(successful_grpc_ips), len(successful_reflection_ips), service_counter, error_counter
+    return total_ips, len(successful_grpc_ips), len(successful_reflection_ips), service_counter, error_counter, len(grpc_related_headers_not_present)
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Analyze all gRPC JSON logs in a directory.")
@@ -74,13 +87,14 @@ if __name__ == "__main__":
         print(f"Error: '{args.dir_path}' is not a valid directory.")
         sys.exit(1)
 
-    total, success_grpc, success_refl, services, errors = analyze_grpc_directory(args.dir_path)
+    total, success_grpc, success_refl, services, errors, wrong_headers = analyze_grpc_directory(args.dir_path)
 
     print(f"{'='*55}")
     print(f"gRPC MULTI-FILE SECURITY ANALYSIS")
     print(f"{'='*55}")
     print(f"Total Records Processed:     {total}")
     print(f"Unique Successful gRPC IPs:  {success_grpc}")
+    print(f"Services listed but grpc headers not present:   {wrong_headers}")
     print(f"Unique Reflection Successes: {success_refl}")
     print(f"Total Unique Service Hits:   {sum(services.values())}")
     
