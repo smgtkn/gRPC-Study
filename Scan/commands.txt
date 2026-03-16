@@ -10,7 +10,7 @@ sudo ./zgrab2 grpc --try-v1alpha --timeout=30s --port 50051  < ../Scan/Zmap-Scan
     -m ./Scan/Results/Zmap-Hits/Internet-Scale/7233/all_hits_metadata.json 
 
 
-./zgrab2/zgrab2 grpc  --target-timeout 10s --port 8080 \
+./zgrab2/zgrab2 grpc  --target-timeout 10s --port  8080\
     --try-v1alpha --probe-describe \
     --user-agent 'UMD-gRPC-Research (academic gRPC measurement; https://www.cs.umd.edu/~stekin/scan/; contact: baddatalab@umd.edu)' \
     --input-file ./Scan/Results/Zmap-Hits/Internet-Scale/8080/all_hits_8080.csv \
