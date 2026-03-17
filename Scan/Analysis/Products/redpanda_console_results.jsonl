@@ -1,3 +1,0 @@
-{"ip": "127.0.0.1", "port": 8080, "url": "http://127.0.0.1:8080", "timestamp": "2026-03-16T22:46:09.422124Z", "status": "EXPOSED_DASHBOARD", "http_status": 200, "final_url": "http://127.0.0.1:8080/"}
-{"ip": "127.0.0.1", "port": 8080, "status": "SECURED_AUTH_ENFORCED"}
-{"ip": "127.0.0.1", "port": 8080, "status": "EXPOSED_DASHBOARD"}
