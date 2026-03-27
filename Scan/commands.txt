@@ -6,31 +6,31 @@ sudo ./zgrab2 grpc --try-v1alpha --timeout=30s --port 50051  < ../Scan/Zmap-Scan
 
 ## ZMAP COMMANDS
 
- sudo zmap -p 7233 -r 10000 \
+ sudo zmap -p 443 -r 10000 \
     -b ./Scan/Scan-Inputs/blocklist_v4.txt \
-    -o ./Scan/Results/Zmap-Hits/Internet-Scale/7233/all_hits_7233.csv \
-    -m ./Scan/Results/Zmap-Hits/Internet-Scale/7233/all_hits_metadata.json 
+    -o ./Scan/Results/Zmap-Hits/Internet-Scale/443/all_hits_443.csv \
+    -m ./Scan/Results/Zmap-Hits/Internet-Scale/443/all_hits_metadata.json 
 
 ## MOVING FILES BETWEEN DROPLETS
 
-scp -r ./gRPC-Study/Scan/Results/Zmap-Hits/Internet-Scale/80 root@134.209.63.62:/root/gRPC-Study/Scan/Results/Zmap-Hits/Internet-Scale/
+scp -r ./gRPC-Study/Scan/Results/Zmap-Hits/Internet-Scale/80 root@134.209.63.62:/mnt/volume_sfo2_01/Results/Zmap-Hits/Internet-Scale/
 
 ## ZGRAB COMMANDS
 
 ###  Plaintext 
-./zgrab2/zgrab2 grpc  --target-timeout 10s \
-    --port  80 \
+./zgrab2/zgrab2 grpc  --target-timeout 60s \
+    --port  7233 \
     --try-v1alpha --probe-describe \
     --user-agent 'UMD-gRPC-Research (academic gRPC measurement; https://www.cs.umd.edu/~stekin/scan/; contact: baddatalab@umd.edu)' \
-    --input-file ./Scan/Results/Zmap-Hits/Internet-Scale/80/all_hits_80.csv \
-    --output-file ./Scan/Results/gRPC-Results/Internet-Scale/80/Plaintext/80.jsonl
+    --input-file /mnt/volume_sfo2_01/Results/Zmap-Hits/Internet-Scale/7233/all_hits_7233.csv \
+    --output-file /mnt/volume_sfo2_01/Results/gRPC-Results/Internet-Scale/7233/Plaintext/7233.jsonl
 
 
 ###  TLS 
-./zgrab2/zgrab2 grpc  --target-timeout 10s \
+./zgrab2/zgrab2 grpc  --target-timeout 60s \
     --use-tls \
-    --port  8080 \
+    --port  7233 \
     --try-v1alpha --probe-describe \
     --user-agent 'UMD-gRPC-Research (academic gRPC measurement; https://www.cs.umd.edu/~stekin/scan/; contact: baddatalab@umd.edu)' \
-    --input-file ./Scan/Results/Zmap-Hits/Internet-Scale/8080/all_hits_8080.csv \
-    --output-file ./Scan/Results/gRPC-Results/Internet-Scale/8080/TLS/8080.jsonl
+    --input-file /mnt/volume_sfo2_01/Results/Zmap-Hits/Internet-Scale/7233/all_hits_7233.csv \
+    --output-file /mnt/volume_sfo2_01/Results/gRPC-Results/Internet-Scale/7233/TLS/7233.jsonl
