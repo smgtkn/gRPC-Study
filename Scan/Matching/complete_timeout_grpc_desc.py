@@ -143,7 +143,7 @@ def process_jsonl_file(input_path: str, output_path: str, is_tls: bool, base_por
 
 # MAIN EXECUTION
 # Define paths
-base_port = 80
+base_port = 7233
 base_path = f"/mnt/volume_sfo2_01/Results/gRPC-Results/Internet-Scale/{base_port}"
 plaintext_dir = os.path.join(base_path, "Plaintext")
 tls_dir = os.path.join(base_path, "TLS")
