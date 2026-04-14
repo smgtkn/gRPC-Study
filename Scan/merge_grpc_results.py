@@ -127,10 +127,11 @@ def main(input_plaintext, input_retry, output_combined):
 if __name__ == "__main__":
     start_time = time.time()
     
-    ports = [8081, 80, 7233]
+    ports = [50052]
+    path_partition = "volume_2"  # Change to "volume_sfo2_01" if needed
     for base_port in ports:
 
-        base_path = f"/mnt/volume_sfo2_01/Results/gRPC-Results/Internet-Scale/{base_port}"
+        base_path = f"/mnt/{path_partition}/Results/gRPC-Results/Internet-Scale/{base_port}"
         base_dir = os.path.join(base_path, "Plaintext")
 
         input_plaintext = os.path.join(base_dir, f"{base_port}_filtered.jsonl")
@@ -144,7 +145,7 @@ if __name__ == "__main__":
    
         print(f"Results are written to {output_combined} in { (time.time() - start_time) / 60:.2f} minutes")
 
-        base_path = f"/mnt/volume_sfo2_01/Results/gRPC-Results/Internet-Scale/{base_port}"
+        
         base_dir = os.path.join(base_path, "TLS")
 
         input_plaintext = os.path.join(base_dir, f"{base_port}_filtered.jsonl")
