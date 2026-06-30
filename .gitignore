@@ -15,7 +15,7 @@ gRPC-Products/
 Scan/Matching/config.py
 Scan/Results/
 Scan/Analysis/Products/api/
-Scan/Analysis/Responsible-Disclosure/*.json
-Scan/Analysis/Responsible-Disclosure/*.csv
-Scan/Analysis/Responsible-Disclosure/*.txt
+Scan/Analysis/Responsible-Disclosure/**/*.json
+Scan/Analysis/Responsible-Disclosure/**/*.csv
+Scan/Analysis/Responsible-Disclosure/**/*.txt
 *.out
