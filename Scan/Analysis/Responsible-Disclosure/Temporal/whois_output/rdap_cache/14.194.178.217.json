@@ -1,0 +1,264 @@
+{
+  "rdapConformance": [
+    "history_version_0",
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "APNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/14.194.178.217",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/14.194.178.217",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "IN",
+  "name": "TATAGSM",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2010-11-10T14:30:58Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2021-03-03T13:18:24Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.apnic.net/ip/14.194.178.217",
+      "rel": "self",
+      "href": "https://rdap.apnic.net/ip/14.194.128.0/18",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "MUMBAI GSM IP POOL"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2010-11-09T04:05:13Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-03-11T13:09:56Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/14.194.178.217",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/IRT-TATA-DOCOMO-IN",
+          "type": "application/rdap+json"
+        }
+      ],
+      "remarks": [
+        {
+          "description": [
+            "ip.abuse@tatatel.co.in is invalid"
+          ],
+          "title": "remarks"
+        }
+      ],
+      "handle": "IRT-TATA-DOCOMO-IN",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-TATA-DOCOMO-IN"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "TATA TELESERVICES, D26, TTC IND AREA,\nMIDC SANPADA, TURBHE, NAVI MUMBAI"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "ip.abuse@tatatel.co.in"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "ip.abuse@tatatel.co.in"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "administrative",
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2010-03-05T04:28:30Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2016-10-21T05:26:36Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/14.194.178.217",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/TTLN2-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "TTLN2-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "TATA TELESERVICES LIMITED    - Network Administrat"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "D 26/2 TTC INDUSTRIAL AREA MIDC SANPADA PO TURBHE NAVI MUMBAI 400703"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+91-22-67498428"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "+91 22 674838752"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "ip.abuse@tatatel.co.in"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "14.194.128.0 - 14.194.191.255",
+  "type": "ALLOCATED NON-PORTABLE",
+  "startAddress": "14.194.128.0",
+  "endAddress": "14.194.191.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "14.194.128.0",
+      "length": 18
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

@@ -1,0 +1,325 @@
+{
+  "rdapConformance": [
+    "history_version_0",
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "APNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.189.173.30",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.189.173.30",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "IN",
+  "name": "ACEFONE",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2022-06-14T10:57:29Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2025-08-11T22:51:38Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.apnic.net/ip/103.189.173.30",
+      "rel": "self",
+      "href": "https://rdap.apnic.net/ip/103.189.172.0/23",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "ACEFONE SOFTWARE PRIVATE LIMITED"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2022-06-14T10:06:59Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-04-17T06:04:52Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.189.173.30",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/IRT-ACEFONE-IN",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "IRT-ACEFONE-IN",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-ACEFONE-IN"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "PLOT NO BVM 43 BOUGAINVILLA MARG DLF PHASE II GURGAON HARYANA 122002,Gurgaon,Haryana-122002"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "contact@acefone.com"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "contact@acefone.com"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "administrative"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2022-06-14T09:56:47Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2022-06-14T09:56:47Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.189.173.30",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/VC281-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "VC281-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "VINAY CHHABRA"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "PLOT NO BVM 43 BOUGAINVILLA MARG DLF PHASE II GURGAON HARYANA 122002,Gurgaon,Haryana-122002"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+91 9811503197"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "vinay@acefone.com"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2022-06-14T10:01:03Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2025-09-27T10:06:33Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.189.173.30",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/ID98-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "ID98-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IP DIRECTOR"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "PLOT NO BVM 43 BOUGAINVILLA MARG DLF PHASE II GURGAON HARYANA 122002,Gurgaon,Haryana-122002"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+91 9811503197"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "contact@acefone.com"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "103.189.172.0 - 103.189.173.255",
+  "type": "ASSIGNED PORTABLE",
+  "startAddress": "103.189.172.0",
+  "endAddress": "103.189.173.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "103.189.172.0",
+      "length": 23
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

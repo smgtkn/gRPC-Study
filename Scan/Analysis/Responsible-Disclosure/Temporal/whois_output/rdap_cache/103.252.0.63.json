@@ -1,0 +1,342 @@
+{
+  "rdapConformance": [
+    "history_version_0",
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "APNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.252.0.63",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.252.0.63",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "VN",
+  "name": "CMCMIENBAC-VN",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2013-10-21T04:37:50Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2019-06-20T10:12:32Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.apnic.net/ip/103.252.0.63",
+      "rel": "self",
+      "href": "https://rdap.apnic.net/ip/103.252.0.0/22",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "North Brand - CMC Telecom",
+        "CMC Tower, 11 Duy Tan, Dich Vong Hau Ward, Cau Giay District, Hanoi"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2017-11-16T08:34:48Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2017-11-16T08:34:48Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.252.0.63",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/NDP7-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "NDP7-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Nguyen Duc Phong"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "CMCMIENBAC-VN"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+84-0918467458"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "phong.nd@cmctelecom.vn"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2010-11-07T23:14:27Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-04-21T02:07:47Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.252.0.63",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/IRT-VNNIC-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "IRT-VNNIC-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-VNNIC-AP"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "Ha Noi, VietNam"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+84-24-35564944"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "+84-24-37821462"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "hm-changed@vnnic.vn"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "hm-changed@vnnic.vn"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "administrative"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2017-11-16T08:31:48Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2017-11-16T08:31:48Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.252.0.63",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/NNT27-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "NNT27-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Nguyen Nhu Thanh"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "CMCMIENBAC-VN"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+84-0982741198"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "thanh.nn@cmctelecom.vn"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "103.252.0.0 - 103.252.3.255",
+  "type": "ALLOCATED PORTABLE",
+  "startAddress": "103.252.0.0",
+  "endAddress": "103.252.3.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "103.252.0.0",
+      "length": 22
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

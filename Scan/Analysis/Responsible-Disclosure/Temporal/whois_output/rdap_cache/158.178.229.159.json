@@ -1,0 +1,513 @@
+{
+  "handle": "158.178.128.0 - 158.178.253.255",
+  "startAddress": "158.178.128.0",
+  "endAddress": "158.178.253.255",
+  "ipVersion": "v4",
+  "name": "oracle",
+  "type": "LEGACY",
+  "country": "US",
+  "parentHandle": "0.0.0.0 - 255.255.255.255",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "158.178.128.0",
+      "length": 18
+    },
+    {
+      "v4prefix": "158.178.192.0",
+      "length": 19
+    },
+    {
+      "v4prefix": "158.178.224.0",
+      "length": 20
+    },
+    {
+      "v4prefix": "158.178.240.0",
+      "length": 21
+    },
+    {
+      "v4prefix": "158.178.248.0",
+      "length": 22
+    },
+    {
+      "v4prefix": "158.178.252.0",
+      "length": 23
+    }
+  ],
+  "status": [
+    "active"
+  ],
+  "entities": [
+    {
+      "handle": "ORCL-MNT",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "ORCL-MNT"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ]
+        ]
+      ],
+      "roles": [
+        "registrant"
+      ],
+      "links": [
+        {
+          "value": "https://rdap.db.ripe.net/ip/158.178.229.159",
+          "rel": "self",
+          "href": "https://rdap.db.ripe.net/entity/ORCL-MNT"
+        },
+        {
+          "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+          "rel": "copyright",
+          "href": "http://www.ripe.net/data-tools/support/documentation/terms"
+        }
+      ],
+      "objectClassName": "entity"
+    },
+    {
+      "handle": "ORCL1-RIPE",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Domain Administrator"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "500 Oracle Parkway, M/S 501ip3\nRedwood Shores\nCA, 94065"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {
+              "type": "abuse"
+            },
+            "text",
+            "domain-contact_ww_grp@oracle.com"
+          ]
+        ]
+      ],
+      "roles": [
+        "administrative",
+        "technical"
+      ],
+      "links": [
+        {
+          "value": "https://rdap.db.ripe.net/ip/158.178.229.159",
+          "rel": "self",
+          "href": "https://rdap.db.ripe.net/entity/ORCL1-RIPE"
+        },
+        {
+          "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+          "rel": "copyright",
+          "href": "http://www.ripe.net/data-tools/support/documentation/terms"
+        }
+      ],
+      "objectClassName": "entity"
+    },
+    {
+      "handle": "ORG-OCU3-RIPE",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Oracle Corporation"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ],
+          [
+            "adr",
+            {
+              "label": "500 Oracle Parkway\nRedwood Shores\nCA 94065\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+1-650-506-2220"
+          ],
+          [
+            "geo",
+            {},
+            "uri",
+            "37.530673 -122.262446"
+          ]
+        ]
+      ],
+      "roles": [
+        "registrant"
+      ],
+      "links": [
+        {
+          "value": "https://rdap.db.ripe.net/ip/158.178.229.159",
+          "rel": "self",
+          "href": "https://rdap.db.ripe.net/entity/ORG-OCU3-RIPE"
+        },
+        {
+          "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+          "rel": "copyright",
+          "href": "http://www.ripe.net/data-tools/support/documentation/terms"
+        }
+      ],
+      "objectClassName": "entity"
+    },
+    {
+      "handle": "RIPE-NCC-LEGACY-MNT",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "RIPE-NCC-LEGACY-MNT"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "org",
+            {},
+            "text",
+            "ORG-NCC1-RIPE"
+          ]
+        ]
+      ],
+      "roles": [
+        "registrant"
+      ],
+      "links": [
+        {
+          "value": "https://rdap.db.ripe.net/ip/158.178.229.159",
+          "rel": "self",
+          "href": "https://rdap.db.ripe.net/entity/RIPE-NCC-LEGACY-MNT"
+        },
+        {
+          "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+          "rel": "copyright",
+          "href": "http://www.ripe.net/data-tools/support/documentation/terms"
+        }
+      ],
+      "objectClassName": "entity"
+    },
+    {
+      "handle": "AR17199-RIPE",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Abuse-C Role"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "Oracle Svenska AB\nKronborgsgrand 17\n164 46 Kista\nSE"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {
+              "type": "abuse"
+            },
+            "text",
+            "abuse@oracleemaildelivery.com"
+          ]
+        ]
+      ],
+      "roles": [
+        "abuse"
+      ],
+      "entities": [
+        {
+          "handle": "ORCL-MNT",
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "ORCL-MNT"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "individual"
+              ]
+            ]
+          ],
+          "roles": [
+            "registrant"
+          ],
+          "links": [
+            {
+              "value": "https://rdap.db.ripe.net/ip/158.178.229.159",
+              "rel": "self",
+              "href": "https://rdap.db.ripe.net/entity/ORCL-MNT"
+            },
+            {
+              "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+              "rel": "copyright",
+              "href": "http://www.ripe.net/data-tools/support/documentation/terms"
+            }
+          ],
+          "objectClassName": "entity"
+        }
+      ],
+      "objectClassName": "entity"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.db.ripe.net/ip/158.178.229.159",
+      "rel": "rdap-up",
+      "href": "https://rdap.db.ripe.net/ips/rirSearch1/rdap-up/158.178.128.0%20-%20158.178.253.255",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.db.ripe.net/ip/158.178.229.159",
+      "rel": "rdap-up rdap-active",
+      "href": "https://rdap.db.ripe.net/ips/rirSearch1/rdap-up/158.178.128.0%20-%20158.178.253.255?status=active",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.db.ripe.net/ip/158.178.229.159",
+      "rel": "rdap-down",
+      "href": "https://rdap.db.ripe.net/ips/rirSearch1/rdap-down/158.178.128.0%20-%20158.178.253.255",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.db.ripe.net/ip/158.178.229.159",
+      "rel": "rdap-top",
+      "href": "https://rdap.db.ripe.net/ips/rirSearch1/rdap-top/158.178.128.0%20-%20158.178.253.255",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.db.ripe.net/ip/158.178.229.159",
+      "rel": "rdap-top rdap-active",
+      "href": "https://rdap.db.ripe.net/ips/rirSearch1/rdap-top/158.178.128.0%20-%20158.178.253.255?status=active",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.db.ripe.net/ip/158.178.229.159",
+      "rel": "rdap-bottom",
+      "href": "https://rdap.db.ripe.net/ips/rirSearch1/rdap-bottom/158.178.128.0%20-%20158.178.253.255",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.db.ripe.net/ip/158.178.229.159",
+      "rel": "self",
+      "href": "https://rdap.db.ripe.net/ip/158.178.229.159",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+      "rel": "copyright",
+      "href": "http://www.ripe.net/data-tools/support/documentation/terms"
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2023-01-30T11:38:36Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2023-02-09T06:58:43Z"
+    }
+  ],
+  "rdapConformance": [
+    "geofeed1",
+    "rirSearch1",
+    "ips",
+    "cidr0",
+    "rdap_level_0",
+    "nro_rdap_profile_0",
+    "redacted"
+  ],
+  "notices": [
+    {
+      "title": "Filtered",
+      "description": [
+        "This output has been filtered."
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit:"
+      ],
+      "links": [
+        {
+          "value": "https://rdap.db.ripe.net/ip/158.178.229.159",
+          "rel": "inaccuracy-report",
+          "href": "https://www.ripe.net/contact-form?topic=ripe_dbm&show_form=true",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "RIPE"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the RIPE Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.db.ripe.net/ip/158.178.229.159",
+          "rel": "terms-of-service",
+          "href": "http://www.ripe.net/db/support/db-terms-conditions.pdf",
+          "type": "application/pdf"
+        }
+      ]
+    }
+  ],
+  "port43": "whois.ripe.net",
+  "objectClassName": "ip network",
+  "redacted": [
+    {
+      "name": {
+        "description": "Personal e-mail information"
+      },
+      "reason": {
+        "description": "Personal data"
+      },
+      "prePath": "$.entities[?(@.handle=='ORCL1-RIPE')].vcardArray[1][?(@[0]=='e-mail')]",
+      "method": "removal"
+    },
+    {
+      "name": {
+        "description": "Personal e-mail information"
+      },
+      "reason": {
+        "description": "Personal data"
+      },
+      "prePath": "$.entities[?(@.handle=='ORG-OCU3-RIPE')].vcardArray[1][?(@[0]=='e-mail')]",
+      "method": "removal"
+    },
+    {
+      "name": {
+        "description": "Personal e-mail information"
+      },
+      "reason": {
+        "description": "Personal data"
+      },
+      "prePath": "$.entities[?(@.handle=='AR17199-RIPE')].vcardArray[1][?(@[0]=='e-mail')]",
+      "method": "removal"
+    }
+  ]
+}

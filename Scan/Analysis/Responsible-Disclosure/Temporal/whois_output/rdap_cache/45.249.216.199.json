@@ -1,0 +1,259 @@
+{
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "IDNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format.",
+        "This information has been partially mirrored by APNIC from IDNIC."
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/45.249.216.199",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/45.249.216.199",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "ID",
+  "name": "IDNIC-LAMPUNGHOSTING-ID",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2019-08-20T06:25:03Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2016-05-13T04:16:44Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://idnic.rdap.apnic.net/ip/45.249.216.199",
+      "rel": "self",
+      "href": "https://idnic.rdap.apnic.net/ip/45.249.216.0/23",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "PT Mandala Lintas Nusa",
+        "Corporate / Direct Member IDNIC",
+        "Jl. Cut Nyak DIen No.39B",
+        "Bandar Lampung, Lampung, 35116"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2019-08-20T06:25:03Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2014-04-24T09:34:07Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/45.249.216.199",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/IRT-LAMPUNGHOSTING-ID",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "IRT-LAMPUNGHOSTING-ID",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-LAMPUNGHOSTING-ID"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "PT Mandala Lintas Nusa\nJl. Cut Nyak DIen No.39B\nBandar Lampung, Lampung, 35116"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "aziz@bdl.nusa.net.id"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "aziz@bdl.nusa.net.id"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "technical",
+        "administrative"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2019-08-20T06:25:03Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2014-04-24T09:45:48Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/45.249.216.199",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/AP473-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "AP473-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Aziz Priyatna"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "Jl. Cut Nyak DIen No.39B\nBandar Lampung\nLampung, 35116"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+62-721-240654"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "+62-721-240156"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "aziz@bdl.nusa.net.id"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "45.249.216.0 - 45.249.217.255",
+  "type": "ASSIGNED PORTABLE",
+  "startAddress": "45.249.216.0",
+  "endAddress": "45.249.217.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "45.249.216.0",
+      "length": 23
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

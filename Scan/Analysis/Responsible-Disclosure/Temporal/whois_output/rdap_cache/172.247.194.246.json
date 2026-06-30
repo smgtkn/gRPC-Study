@@ -1,0 +1,493 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "172.247.0.0",
+      "length": 16
+    }
+  ],
+  "endAddress": "172.247.255.255",
+  "entities": [
+    {
+      "entities": [
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-05-09T09:32:51-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2025-05-09T12:14:58-04:00"
+            }
+          ],
+          "handle": "CHENZ14-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/CHENZ14-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/172.247.194.246"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/CHENZ14-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/172.247.194.246"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "administrative"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "L1-150 1200 W 7th street\nLOS ANGELES\nCA\n90014\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "zhijian chen"
+              ],
+              [
+                "n",
+                {},
+                "text",
+                [
+                  "chen",
+                  "zhijian",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "individual"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "zchen@globaldatainvestments.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-971-716-3876"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2025-05-09T12:36:54-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2012-10-02T14:13:51-04:00"
+            }
+          ],
+          "handle": "NOC12821-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/NOC12821-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/172.247.194.246"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/NOC12821-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/172.247.194.246"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "For Abuse corcern,Please send e-mail to abuse@ceranetworks.com"
+              ],
+              "title": "Registration Comments"
+            }
+          ],
+          "roles": [
+            "technical",
+            "noc"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "1055 W 6TH ST Suite 3346\nLOS ANGELES\nCA\n90014\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Network Operations Center"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "Network Operations Center"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "jeason@globaldatainvestments.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-213-510-0990"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2025-05-09T12:13:16-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2012-10-02T12:47:16-04:00"
+            }
+          ],
+          "handle": "QIJIN-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/QIJIN-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/172.247.194.246"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/QIJIN-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/172.247.194.246"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "I take care of abuse.",
+                "Standard NOC hours"
+              ],
+              "title": "Registration Comments"
+            }
+          ],
+          "roles": [
+            "abuse"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "1055 W 6TH ST Suite 3346\nLOS ANGELES\nCA\n90014\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Jin Qi"
+              ],
+              [
+                "n",
+                {},
+                "text",
+                [
+                  "Qi",
+                  "Jin",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "individual"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@ceranetworks.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-213-510-0990"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2025-05-09T12:25:05-04:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2012-10-03T14:06:35-04:00"
+        }
+      ],
+      "handle": "CL-142",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/CL-142",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/172.247.194.246"
+        },
+        {
+          "href": "https://whois.arin.net/rest/org/CL-142",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/172.247.194.246"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "CloudRadium L.L.C"
+          ],
+          [
+            "adr",
+            {
+              "label": "530 west 6th street\nLos Angeles\nCA\n90014-1211\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2018-11-15T00:39:00-05:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "2013-06-06T12:36:06-04:00"
+    }
+  ],
+  "handle": "NET-172-247-0-0-1",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/172.247.0.0",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/172.247.194.246"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-172-247-0-0-1",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/172.247.194.246"
+    }
+  ],
+  "name": "GDI-INVEST-03",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/172.247.194.246"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/172.247.194.246"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-172-0-0-0-0",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "remarks": [
+    {
+      "description": [
+        "Abuse contact:abuse@ceranetworks.com",
+        " We will take care of all the abuse in time.",
+        " Standard NOC hours are 7am to 11pm EST"
+      ],
+      "title": "Registration Comments"
+    }
+  ],
+  "startAddress": "172.247.0.0",
+  "status": [
+    "active"
+  ],
+  "type": "DIRECT ALLOCATION"
+}

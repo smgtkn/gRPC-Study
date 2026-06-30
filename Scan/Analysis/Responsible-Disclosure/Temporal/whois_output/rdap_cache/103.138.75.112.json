@@ -1,0 +1,334 @@
+{
+  "rdapConformance": [
+    "history_version_0",
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "APNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.138.75.112",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.138.75.112",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "HK",
+  "name": "EONS-DATA-HKG",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2022-08-04T05:51:42Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2025-12-15T05:15:18Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.apnic.net/ip/103.138.75.112",
+      "rel": "self",
+      "href": "https://rdap.apnic.net/ip/103.138.74.0/23",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "Eons Data Communications Limited"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2020-03-13T15:13:30Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2024-07-25T16:20:02Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.138.75.112",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/NOC49-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "NOC49-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Network Operation Center"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "Unit 1307, Beverley Commercial Center, 87-105 Chatham Road South, Tsim Sha Tsui, Kowloon, Hong Kong"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+852 3502 7196"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "noc@eons.cloud"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2019-04-15T03:36:55Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-05-31T11:21:58Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.138.75.112",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/IRT-WBDL-HK",
+          "type": "application/rdap+json"
+        }
+      ],
+      "remarks": [
+        {
+          "description": [
+            "abuse@eons.cloud is invalid",
+            "noc@eons.cloud was validated on 2026-05-31"
+          ],
+          "title": "remarks"
+        }
+      ],
+      "handle": "IRT-WBDL-HK",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-WBDL-HK"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "BLK 6, TUNG CHUNG CRESCENT, TUNG CHUNG, N.T., HONG KONG SAR, TUNG CHUNG N.T."
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "noc@eons.cloud"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "abuse@eons.cloud"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "administrative"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2020-03-13T15:08:49Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2024-07-25T16:19:14Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.138.75.112",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/JC4461-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "JC4461-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Jayden CHAN"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "Unit 1307, Beverley Commercial Center, 87-105 Chatham Road South, Tsim Sha Tsui, Kowloon, Hong Kong"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+852 3502 7196"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "jayden.chan@eons.cloud"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "103.138.74.0 - 103.138.75.255",
+  "type": "ALLOCATED NON-PORTABLE",
+  "startAddress": "103.138.74.0",
+  "endAddress": "103.138.75.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "103.138.74.0",
+      "length": 23
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

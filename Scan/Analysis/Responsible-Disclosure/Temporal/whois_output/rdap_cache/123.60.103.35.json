@@ -1,0 +1,338 @@
+{
+  "rdapConformance": [
+    "history_version_0",
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "APNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/123.60.103.35",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/123.60.103.35",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "CN",
+  "name": "HWCSNET",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2014-04-01T03:43:40Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2022-04-18T05:49:18Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.apnic.net/ip/123.60.103.35",
+      "rel": "self",
+      "href": "https://rdap.apnic.net/ip/123.60.0.0/16",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co)",
+        "No.2018 Xuegang Road,Bantian street,Longgang District,",
+        "Shenzhen,Guangdong Province, 518129 P.R.China"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "administrative"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2022-04-18T05:29:53Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2022-04-18T05:33:15Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/123.60.103.35",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/LL3172-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "LL3172-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Liu Liqun"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "HUAWEI CLOUD Data Center, Jiaoxinggong Road, Qianzhong Avenue, Gui'an New District, Guizhou Province"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+86-13360099887"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "liuliqun2@huawei.com"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2010-11-08T06:47:38Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2025-11-17T23:08:37Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/123.60.103.35",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/IRT-CNNIC-CN",
+          "type": "application/rdap+json"
+        }
+      ],
+      "remarks": [
+        {
+          "description": [
+            "Please note that CNNIC is not an ISP and is not",
+            "empowered to investigate complaints of network abuse.",
+            "Please contact the tech-c or admin-c of the network.",
+            "ipas@cnnic.cn is invalid"
+          ],
+          "title": "remarks"
+        }
+      ],
+      "handle": "IRT-CNNIC-CN",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-CNNIC-CN"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "Beijing, China"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "ipas@cnnic.cn"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "ipas@cnnic.cn"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2022-04-18T05:32:41Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2022-04-18T05:32:41Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/123.60.103.35",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/GX1759-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "GX1759-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Gui xiaowei"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "HUAWEI CLOUD Data Center, Jiaoxinggong Road, Qianzhong Avenue, Gui'an New District, Guizhou Province"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+86-18566251984"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "guixiaowei@huawei.com"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "123.60.0.0 - 123.60.255.255",
+  "type": "ALLOCATED PORTABLE",
+  "startAddress": "123.60.0.0",
+  "endAddress": "123.60.255.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "123.60.0.0",
+      "length": 16
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

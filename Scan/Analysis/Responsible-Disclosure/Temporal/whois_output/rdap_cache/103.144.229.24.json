@@ -1,0 +1,343 @@
+{
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "IDNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format.",
+        "This information has been partially mirrored by APNIC from IDNIC."
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/103.144.229.24",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/103.144.229.24",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "ID",
+  "name": "ICONPLN-ID",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2019-11-14T02:28:56Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2019-11-14T02:28:50Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://idnic.rdap.apnic.net/ip/103.144.229.24",
+      "rel": "self",
+      "href": "https://idnic.rdap.apnic.net/ip/103.144.229.0/24",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "PT Indonesia Comnets Plus",
+        "JL PLN EHV Gandul Cinere",
+        "Depok 16512"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "administrative"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2019-08-20T06:25:15Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2008-09-04T07:29:20Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/103.144.229.24",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/CA48-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "CA48-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Comnets Admin"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "PT INDONESIA COMNETS PLUS\nJl. EHV Gandul Limo - Depok"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+62-21-753-2488"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "+62-21-754-1259"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "admin@iconpln.net.id"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2019-08-20T06:25:15Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2008-09-04T07:29:20Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/103.144.229.24",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/CH274-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "CH274-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Comnets Hostmaster"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "PT INDONESIA COMNETS PLUS\nJl. EHV Gandul Limo - Depok"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+62-21-753-2488"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "+62-21-754-1259"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "hostmaster@iconpln.net.id"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2019-08-20T06:25:15Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2011-03-07T08:55:21Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/103.144.229.24",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/IRT-ICON-ID",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "IRT-ICON-ID",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-ICON-ID"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "PT Indonesia Comnets Plus\nJL PLN EHV Gandul Cinere\nDepok 16512"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "admin@iconpln.net.id"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "abuse@iconpln.net.id"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "103.144.229.0 - 103.144.229.255",
+  "type": "ASSIGNED NON-PORTABLE",
+  "startAddress": "103.144.229.0",
+  "endAddress": "103.144.229.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "103.144.229.0",
+      "length": 24
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

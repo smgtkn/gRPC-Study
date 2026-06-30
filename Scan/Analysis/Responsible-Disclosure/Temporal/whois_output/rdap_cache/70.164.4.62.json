@@ -1,0 +1,368 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "70.164.0.0",
+      "length": 20
+    }
+  ],
+  "endAddress": "70.164.15.255",
+  "entities": [
+    {
+      "entities": [
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2017-08-14T12:10:32-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2005-02-10T12:18:52-05:00"
+            }
+          ],
+          "handle": "NOC1732-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/NOC1732-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/70.164.4.62"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/NOC1732-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/70.164.4.62"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "technical",
+            "administrative"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "580 Wald\nIrvine\nCA\n92618\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Network Operation Center"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "Network Operation Center"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "hostmaster@nextmill.net"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-949-252-8772"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2010-07-25T10:07:36-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2005-02-10T12:19:19-05:00"
+            }
+          ],
+          "handle": "ABUSE820-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/ABUSE820-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/70.164.4.62"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/ABUSE820-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/70.164.4.62"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "ARIN has attempted to validate the data for this POC, but has received no response from the POC since 2011-07-25"
+              ],
+              "title": "Unvalidated POC"
+            }
+          ],
+          "roles": [
+            "abuse"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "580 Wald\nIrvine\nCA\n92618\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Abuse Department"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "Abuse Department"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@nextmill.net"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-949-252-8772"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2005-02-10T16:11:24-05:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2001-12-27T00:00:00-05:00"
+        }
+      ],
+      "handle": "MILLEN-74",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/MILLEN-74",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/70.164.4.62"
+        },
+        {
+          "href": "https://whois.arin.net/rest/org/MILLEN-74",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/70.164.4.62"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Millennium Systems"
+          ],
+          [
+            "adr",
+            {
+              "label": "580 Wald\nIrvine\nCA\n92618\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2009-01-06T09:48:12-05:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "2009-01-06T09:48:12-05:00"
+    }
+  ],
+  "handle": "NET-70-164-0-0-2",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/70.164.0.0",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/70.164.4.62"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-70-164-0-0-2",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/70.164.4.62"
+    },
+    {
+      "href": "https://rdap.arin.net/registry/ip/70.160.0.0/11",
+      "rel": "up",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/70.164.4.62"
+    }
+  ],
+  "name": "NETBLK-OC-MILLEN-70-164-0-0",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/70.164.4.62"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/70.164.4.62"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-70-164-0-0-1",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "startAddress": "70.164.0.0",
+  "status": [
+    "active"
+  ],
+  "type": "ASSIGNMENT"
+}

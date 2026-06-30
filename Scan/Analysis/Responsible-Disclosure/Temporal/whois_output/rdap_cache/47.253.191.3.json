@@ -1,0 +1,477 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "47.253.0.0",
+      "length": 16
+    }
+  ],
+  "endAddress": "47.253.255.255",
+  "entities": [
+    {
+      "entities": [
+        {
+          "entities": [
+            {
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2026-05-10T22:05:32-04:00"
+                },
+                {
+                  "eventAction": "registration",
+                  "eventDate": "2010-11-18T03:05:02-05:00"
+                }
+              ],
+              "handle": "NETWO4028-ARIN",
+              "links": [
+                {
+                  "href": "https://rdap.arin.net/registry/entity/NETWO4028-ARIN",
+                  "rel": "self",
+                  "type": "application/rdap+json",
+                  "value": "https://rdap.arin.net/registry/ip/47.253.191.3"
+                },
+                {
+                  "href": "https://whois.arin.net/rest/poc/NETWO4028-ARIN",
+                  "rel": "alternate",
+                  "type": "application/xml",
+                  "value": "https://rdap.arin.net/registry/ip/47.253.191.3"
+                }
+              ],
+              "objectClassName": "entity",
+              "port43": "whois.arin.net",
+              "roles": [
+                "abuse"
+              ],
+              "status": [
+                "validated"
+              ],
+              "vcardArray": [
+                "vcard",
+                [
+                  [
+                    "version",
+                    {},
+                    "text",
+                    "4.0"
+                  ],
+                  [
+                    "adr",
+                    {
+                      "label": "400 S El Camino Real\r\nSuite 400\nSan Mateo\nCA\n94402\nUnited States"
+                    },
+                    "text",
+                    [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  ],
+                  [
+                    "fn",
+                    {},
+                    "text",
+                    "Network Abuse"
+                  ],
+                  [
+                    "org",
+                    {},
+                    "text",
+                    "Network Abuse"
+                  ],
+                  [
+                    "kind",
+                    {},
+                    "text",
+                    "group"
+                  ],
+                  [
+                    "email",
+                    {},
+                    "text",
+                    "intl-abuse@list.alibaba-inc.com"
+                  ],
+                  [
+                    "email",
+                    {},
+                    "text",
+                    "abuse@alibaba-inc.com"
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": [
+                        "work",
+                        "voice"
+                      ]
+                    },
+                    "text",
+                    "+1-408-785-5580"
+                  ]
+                ]
+              ]
+            },
+            {
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2026-02-09T02:02:00-05:00"
+                },
+                {
+                  "eventAction": "registration",
+                  "eventDate": "2014-09-26T19:03:32-04:00"
+                }
+              ],
+              "handle": "ALIBA-ARIN",
+              "links": [
+                {
+                  "href": "https://rdap.arin.net/registry/entity/ALIBA-ARIN",
+                  "rel": "self",
+                  "type": "application/rdap+json",
+                  "value": "https://rdap.arin.net/registry/ip/47.253.191.3"
+                },
+                {
+                  "href": "https://whois.arin.net/rest/poc/ALIBA-ARIN",
+                  "rel": "alternate",
+                  "type": "application/xml",
+                  "value": "https://rdap.arin.net/registry/ip/47.253.191.3"
+                }
+              ],
+              "objectClassName": "entity",
+              "port43": "whois.arin.net",
+              "roles": [
+                "noc",
+                "technical",
+                "administrative"
+              ],
+              "status": [
+                "validated"
+              ],
+              "vcardArray": [
+                "vcard",
+                [
+                  [
+                    "version",
+                    {},
+                    "text",
+                    "4.0"
+                  ],
+                  [
+                    "adr",
+                    {
+                      "label": "400 S El Camino Real, Suite 400\nSan Mateo\nCA\n94402\nUnited States"
+                    },
+                    "text",
+                    [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  ],
+                  [
+                    "fn",
+                    {},
+                    "text",
+                    "Alibaba NOC"
+                  ],
+                  [
+                    "org",
+                    {},
+                    "text",
+                    "Alibaba NOC"
+                  ],
+                  [
+                    "kind",
+                    {},
+                    "text",
+                    "group"
+                  ],
+                  [
+                    "email",
+                    {},
+                    "text",
+                    "noc@list.alibaba-inc.com"
+                  ],
+                  [
+                    "email",
+                    {},
+                    "text",
+                    "abuse@alibaba-inc.com"
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": [
+                        "work",
+                        "voice"
+                      ]
+                    },
+                    "text",
+                    "+1-408-748-1200"
+                  ]
+                ]
+              ]
+            }
+          ],
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-02-11T10:30:55-05:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2010-10-29T09:45:04-04:00"
+            }
+          ],
+          "handle": "AL-3",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/AL-3",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/47.253.191.3"
+            },
+            {
+              "href": "https://whois.arin.net/rest/org/AL-3",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/47.253.191.3"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "1.For AliCloud IPR Infringement and Abuse Claim, please use below link with browser to report: https://intl.aliyun.com/report\r",
+                "\r",
+                "2.For Alibaba.com and Aliexpress.com's IPR Infringement , please use below link with browser to report: https://ipp.alibabagroup.com\r",
+                "\r",
+                "3.For Alibaba.com and Aliexpress.com's Abuse, please send email to those two mail lists to report: intl-abuse@list.alibaba-inc.com and abuse@alibaba-inc.com\r",
+                "\r",
+                "4. For network issue, please send email to this mail list: aliops-goc@list.alibaba-inc.com"
+              ],
+              "title": "Registration Comments"
+            }
+          ],
+          "roles": [
+            "registrant"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Alibaba Cloud LLC"
+              ],
+              [
+                "adr",
+                {
+                  "label": "400 S El Camino Real, Suite 400\nSan Mateo\nCA\n94402\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "org"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2024-09-03T05:29:52-04:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2018-07-24T21:41:40-04:00"
+        }
+      ],
+      "handle": "C07028254",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/C07028254",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/47.253.191.3"
+        },
+        {
+          "href": "https://whois.arin.net/rest/customer/C07028254",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/47.253.191.3"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Alibaba Cloud - US"
+          ],
+          [
+            "adr",
+            {
+              "label": "525 Almanor Ave, 4th Floor, Sunnyvale, California, 94085, USA\nSan Mateo\nCA\n94402\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2024-09-03T05:29:42-04:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "2018-07-24T21:41:41-04:00"
+    }
+  ],
+  "handle": "NET-47-253-0-0-1",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/47.253.0.0",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/47.253.191.3"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-47-253-0-0-1",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/47.253.191.3"
+    },
+    {
+      "href": "https://rdap.arin.net/registry/ip/47.250.0.0/15",
+      "rel": "up",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/47.253.191.3"
+    }
+  ],
+  "name": "ALIBABA CLOUD - US",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/47.253.191.3"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/47.253.191.3"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-47-250-0-0-1",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "remarks": [
+    {
+      "description": [
+        "1.For AliCloud IPR Infringement and Abuse Claim, please use below link with browser to report: https://intl.aliyun.com/report",
+        "",
+        "2.For Alibaba.com and Aliexpress.com's IPR Infringement , please use below link with browser to report: https://ipp.alibabagroup.com",
+        "",
+        "3.For Alibaba.com and Aliexpress.com's Abuse, please send email to those two mail lists to report: intl-abuse@list.alibaba-inc.com and abuse@alibaba-inc.com",
+        "",
+        "4. For network issue, please send email to this mail list: aliops-goc@list.alibaba-inc.com"
+      ],
+      "title": "Registration Comments"
+    }
+  ],
+  "startAddress": "47.253.0.0",
+  "status": [
+    "active"
+  ],
+  "type": "ASSIGNMENT"
+}

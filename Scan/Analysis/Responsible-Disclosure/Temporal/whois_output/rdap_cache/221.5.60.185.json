@@ -1,0 +1,360 @@
+{
+  "rdapConformance": [
+    "history_version_0",
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "APNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/221.5.60.185",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/221.5.60.185",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "CN",
+  "name": "UNICOM-GD",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2008-09-04T06:52:10Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2025-01-22T13:17:43Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.apnic.net/ip/221.5.60.185",
+      "rel": "self",
+      "href": "https://rdap.apnic.net/ip/221.4.0.0/16",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "China Unicom Guangdong province network",
+        "China Unicom"
+      ],
+      "title": "description"
+    },
+    {
+      "description": [
+        "service provider"
+      ],
+      "title": "remarks"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "administrative"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2009-04-08T02:35:11Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2017-08-17T06:13:16Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/221.5.60.185",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/CH1302-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "CH1302-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "ChinaUnicom Hostmaster"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "No.21,Jin-Rong Street\nBeijing,100033\nP.R.China"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+86-10-66259764"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "+86-10-66259764"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "hqs-ipabuse@chinaunicom.cn"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2010-11-10T01:01:15Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-05-09T04:50:16Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/221.5.60.185",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/IRT-CU-CN",
+          "type": "application/rdap+json"
+        }
+      ],
+      "remarks": [
+        {
+          "description": [
+            "zhaoyz3@chinaunicom.cn was validated on 2026-05-08"
+          ],
+          "title": "remarks"
+        }
+      ],
+      "handle": "IRT-CU-CN",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-CU-CN"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "No.21,Financial Street\nBeijing,100033\nP.R.China"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "zhaoyz3@chinaunicom.cn"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "zhaoyz3@chinaunicom.cn"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2008-09-04T07:29:40Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2015-12-16T03:32:02Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/221.5.60.185",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/RP181-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "RP181-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "runkeng pan"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "XinShiKong Plaza,No 666 Huangpu Rd. Guangzhou 510627,China"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+86-20-22214174"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "+86-20-22212266-4174"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "gdipnoc@chinaunicom.cn"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "221.4.0.0 - 221.5.127.255",
+  "type": "ALLOCATED PORTABLE",
+  "startAddress": "221.4.0.0",
+  "endAddress": "221.5.127.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "221.5.0.0",
+      "length": 17
+    },
+    {
+      "v4prefix": "221.4.0.0",
+      "length": 16
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

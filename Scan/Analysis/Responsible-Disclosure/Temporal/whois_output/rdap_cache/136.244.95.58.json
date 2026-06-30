@@ -1,0 +1,370 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "136.244.94.0",
+      "length": 23
+    }
+  ],
+  "endAddress": "136.244.95.255",
+  "entities": [
+    {
+      "entities": [
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2023-10-26T16:46:14-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2015-03-05T16:00:24-05:00"
+            }
+          ],
+          "handle": "VULTR-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/VULTR-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/136.244.95.58"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/VULTR-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/136.244.95.58"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "abuse",
+            "administrative",
+            "technical"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "319 Clematis St. Suite 900\nWest Palm Beach\nFL\n33401\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Vultr Abuse"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "Vultr Abuse"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@vultr.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-973-849-0500"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-03-03T14:22:44-05:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2022-12-08T10:47:35-05:00"
+            }
+          ],
+          "handle": "LYNCH267-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/LYNCH267-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/136.244.95.58"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/LYNCH267-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/136.244.95.58"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "technical"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "319 Clematis St.\nSuite 900\nWest Palm Beach\nFL\n33401\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Tomas Lynch"
+              ],
+              [
+                "n",
+                {},
+                "text",
+                [
+                  "Lynch",
+                  "Tomas",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "individual"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "tlynch@vultr.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-973-849-0500;ext725"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2024-04-04T17:35:16-04:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2015-07-06T09:58:53-04:00"
+        }
+      ],
+      "handle": "VHL-89",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/VHL-89",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/136.244.95.58"
+        },
+        {
+          "href": "https://whois.arin.net/rest/org/VHL-89",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/136.244.95.58"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Vultr Holdings, LLC"
+          ],
+          [
+            "adr",
+            {
+              "label": "Hanauer Landstrasse 302\nFrankfurt am Main\n\nD-60314\nGermany"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2020-09-18T16:43:20-04:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "2020-09-18T16:43:20-04:00"
+    }
+  ],
+  "handle": "NET-136-244-94-0-1",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/136.244.94.0",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/136.244.95.58"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-136-244-94-0-1",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/136.244.95.58"
+    },
+    {
+      "href": "https://rdap.arin.net/registry/ip/136.244.64.0/18",
+      "rel": "up",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/136.244.95.58"
+    }
+  ],
+  "name": "NET-136-244-94-0-23",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/136.244.95.58"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/136.244.95.58"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-136-244-64-0-1",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "startAddress": "136.244.94.0",
+  "status": [
+    "active"
+  ],
+  "type": "ASSIGNMENT"
+}

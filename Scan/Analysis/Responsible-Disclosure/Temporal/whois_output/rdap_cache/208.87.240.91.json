@@ -1,0 +1,399 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "208.87.240.0",
+      "length": 22
+    }
+  ],
+  "endAddress": "208.87.243.255",
+  "entities": [
+    {
+      "entities": [
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2025-12-08T13:50:20-05:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2008-05-05T07:19:12-04:00"
+            }
+          ],
+          "handle": "NOC3077-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/NOC3077-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/208.87.240.91"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/NOC3077-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/208.87.240.91"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "administrative",
+            "technical"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "20687-2 Amar Rd. #312\nWalnut\nCA\n91789\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "NOC"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "NOC"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "noc@psychz.net"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-626-549-2801"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-04-08T11:19:03-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2015-06-02T14:16:33-04:00"
+            }
+          ],
+          "handle": "TEXAS1-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/TEXAS1-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/208.87.240.91"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/TEXAS1-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/208.87.240.91"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "abuse"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "1515 Round Table Drive\nDallas\nTX\n75247\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Texas - NOC"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "Texas - NOC"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@psychz.net"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-626-549-2801"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2025-06-02T18:25:07-04:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2013-04-17T13:57:09-04:00"
+        }
+      ],
+      "handle": "PS-184",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/PS-184",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/208.87.240.91"
+        },
+        {
+          "href": "https://whois.arin.net/rest/org/PS-184",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/208.87.240.91"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "remarks": [
+        {
+          "description": [
+            "------------------------------------------------------",
+            "Psychz Networks - AS40676",
+            "------------------------------------------------------",
+            "",
+            "Psychz Networks is a global infrastructure provider offering cloud hosting, bare metal servers, IP transit, and colocation services across multiple data centers.",
+            "",
+            "We maintain an open peering policy. Facility and interconnection details can be found at: https://www.peeringdb.com/net/6747",
+            "",
+            "Geofeed: https://psychz.net/geo/geofeed.csv",
+            "",
+            "------------------------------------------------------",
+            "Abuse Reporting:",
+            "------------------------------------------------------",
+            "",
+            "Our network supports dynamic and virtualized services. To assist with abuse investigations, please include the following details:",
+            "",
+            "- Timestamp of incident (with timezone)",
+            "- Source and destination IPs and ports",
+            "- Log samples and description of observed behavior",
+            "- Any supporting evidence (e.g., packet captures, headers)",
+            "",
+            "Send reports to: abuse@psychz.net",
+            "",
+            "For urgent threats involving life safety or CSAM, contact law enforcement immediately and notify us.",
+            "",
+            "------------------------------------------------------",
+            "Operational Contacts:",
+            "------------------------------------------------------",
+            "",
+            "- Abuse Desk:             abuse@psychz.net",
+            "- Network Operations:     noc@psychz.net",
+            "- Legal Requests:         legal@psychz.net",
+            "- Peering Requests:       peering@psychz.net",
+            "",
+            "Psychz Networks will only disclose subscriber information in response to valid legal process, court orders, or applicable U.S. law."
+          ],
+          "title": "Registration Comments"
+        }
+      ],
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Psychz Networks"
+          ],
+          [
+            "adr",
+            {
+              "label": "20687-2 Amar Road #312\nWalnut\nCA\n91789\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2013-04-26T15:29:47-04:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "2008-02-29T18:04:20-05:00"
+    }
+  ],
+  "handle": "NET-208-87-240-0-1",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/208.87.240.0",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/208.87.240.91"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-208-87-240-0-1",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/208.87.240.91"
+    }
+  ],
+  "name": "PSYCHZ",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/208.87.240.91"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/208.87.240.91"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-208-0-0-0-0",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "startAddress": "208.87.240.0",
+  "status": [
+    "active"
+  ],
+  "type": "DIRECT ALLOCATION"
+}

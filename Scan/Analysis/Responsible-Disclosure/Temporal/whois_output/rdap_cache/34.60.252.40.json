@@ -1,0 +1,429 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "34.4.5.0",
+      "length": 24
+    },
+    {
+      "v4prefix": "34.4.6.0",
+      "length": 23
+    },
+    {
+      "v4prefix": "34.4.8.0",
+      "length": 21
+    },
+    {
+      "v4prefix": "34.4.16.0",
+      "length": 20
+    },
+    {
+      "v4prefix": "34.4.32.0",
+      "length": 19
+    },
+    {
+      "v4prefix": "34.4.64.0",
+      "length": 18
+    },
+    {
+      "v4prefix": "34.4.128.0",
+      "length": 17
+    },
+    {
+      "v4prefix": "34.5.0.0",
+      "length": 16
+    },
+    {
+      "v4prefix": "34.6.0.0",
+      "length": 15
+    },
+    {
+      "v4prefix": "34.8.0.0",
+      "length": 13
+    },
+    {
+      "v4prefix": "34.16.0.0",
+      "length": 12
+    },
+    {
+      "v4prefix": "34.32.0.0",
+      "length": 11
+    }
+  ],
+  "endAddress": "34.63.255.255",
+  "entities": [
+    {
+      "entities": [
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2021-04-09T11:46:04-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2011-03-30T00:36:28-04:00"
+            }
+          ],
+          "handle": "GCABU-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/GCABU-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/34.60.252.40"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/GCABU-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/34.60.252.40"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "ARIN has attempted to validate the data for this POC, but has received no response from the POC since 2022-04-09"
+              ],
+              "title": "Unvalidated POC"
+            }
+          ],
+          "roles": [
+            "abuse",
+            "noc"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "1600 Amphitheatre Parkway\nMountain View\nCA\n94043\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "GC Abuse"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "GC Abuse"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "google-cloud-compliance@google.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-650-253-0000"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2025-11-10T07:10:31-05:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2000-11-30T13:54:08-05:00"
+            }
+          ],
+          "handle": "ZG39-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/ZG39-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/34.60.252.40"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/ZG39-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/34.60.252.40"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "technical",
+            "administrative"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "1600 Amphitheatre Parkway\nMountain View\nCA\n94043\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Google LLC"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "Google LLC"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "arin-contact@google.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-650-253-0000"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2019-11-01T05:34:25-04:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2006-09-29T16:40:11-04:00"
+        }
+      ],
+      "handle": "GOOGL-2",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/GOOGL-2",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/34.60.252.40"
+        },
+        {
+          "href": "https://whois.arin.net/rest/org/GOOGL-2",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/34.60.252.40"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "remarks": [
+        {
+          "description": [
+            "*** The IP addresses under this Org-ID are in use by Google Cloud customers *** \r",
+            "\r",
+            "Direct all copyright and legal complaints to \r",
+            "https://support.google.com/legal/go/report\r",
+            "\r",
+            "Direct all spam and abuse complaints to \r",
+            "https://support.google.com/code/go/gce_abuse_report\r",
+            "\r",
+            "For fastest response, use the relevant forms above.\r",
+            "\r",
+            "Complaints can also be sent to the GC Abuse desk \r",
+            "(google-cloud-compliance@google.com) \r",
+            "but may have longer turnaround times.\r",
+            "\r",
+            "Complaints sent to any other POC will be ignored."
+          ],
+          "title": "Registration Comments"
+        }
+      ],
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Google LLC"
+          ],
+          [
+            "adr",
+            {
+              "label": "1600 Amphitheatre Parkway\nMountain View\nCA\n94043\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2022-05-09T11:34:36-04:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "2022-05-09T11:34:36-04:00"
+    }
+  ],
+  "handle": "NET-34-4-5-0-1",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/34.4.5.0",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/34.60.252.40"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-34-4-5-0-1",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/34.60.252.40"
+    }
+  ],
+  "name": "GOOGL-2",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/34.60.252.40"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/34.60.252.40"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-34-0-0-0-0",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "startAddress": "34.4.5.0",
+  "status": [
+    "active"
+  ],
+  "type": "DIRECT ALLOCATION"
+}

@@ -1,0 +1,476 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "64.176.0.0",
+      "length": 15
+    }
+  ],
+  "endAddress": "64.177.255.255",
+  "entities": [
+    {
+      "entities": [
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-03-19T10:43:07-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2006-03-16T10:45:26-05:00"
+            }
+          ],
+          "handle": "NETWO1159-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/NETWO1159-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/64.176.214.225"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/NETWO1159-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/64.176.214.225"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "noc",
+            "technical"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "319 Clematis St. Suite 900\nWest Palm Beach\nFL\n33401\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Network Operations"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "Network Operations"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "network@constant.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-973-849-0500"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2025-07-17T13:06:13-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2006-03-16T10:46:46-05:00"
+            }
+          ],
+          "handle": "ABUSE1143-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/ABUSE1143-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/64.176.214.225"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/ABUSE1143-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/64.176.214.225"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "abuse"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "319 Clematis St. Suite 900\nWest Palm Beach\nFL\n33401\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Abuse Department"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "Abuse Department"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@constant.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-973-849-0500"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-01-07T10:04:40-05:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "1996-06-04T15:32:50-04:00"
+            }
+          ],
+          "handle": "DA899-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/DA899-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/64.176.214.225"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/DA899-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/64.176.214.225"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "administrative"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "319 Clematis St. Suite 900\nWest Palm Beach\nFL\n33401\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Dave Aninowsky"
+              ],
+              [
+                "n",
+                {},
+                "text",
+                [
+                  "Aninowsky",
+                  "Dave",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "individual"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@constant.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-973-849-0500"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2022-12-21T12:55:33-05:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2006-10-03T12:43:14-04:00"
+        }
+      ],
+      "handle": "CHOOP-1",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/CHOOP-1",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/64.176.214.225"
+        },
+        {
+          "href": "https://whois.arin.net/rest/org/CHOOP-1",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/64.176.214.225"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "remarks": [
+        {
+          "description": [
+            "http://www.constant.com/"
+          ],
+          "title": "Registration Comments"
+        }
+      ],
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "The Constant Company, LLC"
+          ],
+          [
+            "adr",
+            {
+              "label": "319 Clematis St. Suite 900\nWest Palm Beach\nFL\n33401\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2022-09-20T11:02:41-04:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "2021-07-01T17:28:18-04:00"
+    }
+  ],
+  "handle": "NET-64-176-0-0-1",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/64.176.0.0",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/64.176.214.225"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-64-176-0-0-1",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/64.176.214.225"
+    }
+  ],
+  "name": "CHOOP-1",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/64.176.214.225"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/64.176.214.225"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-64-0-0-0-0",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "remarks": [
+    {
+      "description": [
+        "Geofeed https://geofeed.constant.com/"
+      ],
+      "title": "Registration Comments"
+    }
+  ],
+  "startAddress": "64.176.0.0",
+  "status": [
+    "active"
+  ],
+  "type": "DIRECT ALLOCATION"
+}

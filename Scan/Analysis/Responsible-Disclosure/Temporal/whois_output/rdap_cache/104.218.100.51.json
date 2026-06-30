@@ -1,0 +1,288 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "104.218.96.0",
+      "length": 21
+    }
+  ],
+  "endAddress": "104.218.103.255",
+  "entities": [
+    {
+      "entities": [
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2025-06-20T16:19:17-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2012-08-03T12:04:45-04:00"
+            }
+          ],
+          "handle": "ADMIN3215-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/ADMIN3215-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/104.218.100.51"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/ADMIN3215-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/104.218.100.51"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "https://purevoltage.com"
+              ],
+              "title": "Registration Comments"
+            }
+          ],
+          "roles": [
+            "abuse",
+            "routing",
+            "dns",
+            "technical",
+            "administrative"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "85 10th Ave\n7th Fl\nNew York\nNY\n10011\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Admin Operations"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "Admin Operations"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@purevoltage.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-855-787-8658"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2025-05-17T04:07:01-04:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2020-10-19T10:43:40-04:00"
+        }
+      ],
+      "handle": "PH-710",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/PH-710",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/104.218.100.51"
+        },
+        {
+          "href": "https://whois.arin.net/rest/org/PH-710",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/104.218.100.51"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "remarks": [
+        {
+          "description": [
+            "https://purevoltage.com",
+            "Providing colocation, dedicated servers, 10G, 20G, 40g,100G unmetered servers and bandwidth."
+          ],
+          "title": "Registration Comments"
+        }
+      ],
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "PureVoltage Hosting Inc."
+          ],
+          [
+            "adr",
+            {
+              "label": "7 Teleport Drive\nSuite P\nStaten Island\nNY\n10311\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2025-07-21T15:37:45-04:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "2014-10-06T14:23:13-04:00"
+    }
+  ],
+  "handle": "NET-104-218-96-0-1",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/104.218.96.0",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/104.218.100.51"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-104-218-96-0-1",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/104.218.100.51"
+    }
+  ],
+  "name": "PUREVOLTAGE-21",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/104.218.100.51"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/104.218.100.51"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-104-0-0-0-0",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "remarks": [
+    {
+      "description": [
+        "Report abuse: http://purevolta.ge/abuse"
+      ],
+      "title": "Registration Comments"
+    }
+  ],
+  "startAddress": "104.218.96.0",
+  "status": [
+    "active"
+  ],
+  "type": "DIRECT ALLOCATION"
+}

@@ -1,0 +1,344 @@
+{
+  "rdapConformance": [
+    "history_version_0",
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "APNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.191.179.149",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.191.179.149",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "BD",
+  "name": "REDDOT-BD",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2022-07-21T11:20:13Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2022-07-21T11:21:01Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.apnic.net/ip/103.191.179.149",
+      "rel": "self",
+      "href": "https://rdap.apnic.net/ip/103.191.178.0/23",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "REDDOT DIGITAL LIMITED"
+      ],
+      "title": "description"
+    },
+    {
+      "description": [
+        "--------------------------------------------------------",
+        "To report network abuse, please contact mnt-irt",
+        "For troubleshooting, please contact tech-c and admin-c",
+        "Report invalid contact via www.apnic.net/invalidcontact",
+        "--------------------------------------------------------"
+      ],
+      "title": "remarks"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "administrative",
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2022-07-20T11:31:35Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2022-07-20T11:31:35Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.191.179.149",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/RDLA1-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "RDLA1-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "REDDOT DIGITAL LIMITED administrator"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "Uday Tower, 57- 57A Gulshan South Avenue, Dhaka- 1212, Dhaka Gulshan South Avenue 1212"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+8801819210571"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "abuse@reddotdigitalit.com"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "registrant"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2022-07-14T12:59:23Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2025-09-02T13:29:55Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.191.179.149",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/ORG-RDL5-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "ORG-RDL5-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "REDDOT DIGITAL LIMITED"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ],
+          [
+            "adr",
+            {
+              "label": "Axentec PLC\nThe Forum, Level 5, Meghna Tower,\n187, 188/B Bir Uttam Mir Shawkat Sarak, Tejgaon"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+8801833184328"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "cloud@axentec.com.bd"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2022-07-20T11:31:36Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-03-04T02:55:02Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.191.179.149",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/IRT-REDDOT-BD",
+          "type": "application/rdap+json"
+        }
+      ],
+      "remarks": [
+        {
+          "description": [
+            "cloud@axentec.com.bd was validated on 2026-03-04"
+          ],
+          "title": "remarks"
+        }
+      ],
+      "handle": "IRT-REDDOT-BD",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-REDDOT-BD"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "187, West Tower, The Forum, Level 5, 188/B Bir Uttam Mir Shawkat Sarak, 1208"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "cloud@axentec.com.bd"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "cloud@axentec.com.bd"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "103.191.178.0 - 103.191.179.255",
+  "type": "ALLOCATED PORTABLE",
+  "startAddress": "103.191.178.0",
+  "endAddress": "103.191.179.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "103.191.178.0",
+      "length": 23
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

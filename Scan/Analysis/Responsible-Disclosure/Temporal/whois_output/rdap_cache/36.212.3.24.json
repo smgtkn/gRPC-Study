@@ -1,0 +1,186 @@
+{
+  "rdapConformance": [
+    "history_version_0",
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "APNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/36.212.3.24",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/36.212.3.24",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "CN",
+  "name": "CMNET",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2023-12-07T03:56:36Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2023-12-07T03:57:36Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.apnic.net/ip/36.212.3.24",
+      "rel": "self",
+      "href": "https://rdap.apnic.net/ip/36.212.0.0/14",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "China Mobile Communications Group Co., Ltd."
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2010-11-08T06:47:38Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2025-11-17T23:08:37Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/36.212.3.24",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/IRT-CNNIC-CN",
+          "type": "application/rdap+json"
+        }
+      ],
+      "remarks": [
+        {
+          "description": [
+            "Please note that CNNIC is not an ISP and is not",
+            "empowered to investigate complaints of network abuse.",
+            "Please contact the tech-c or admin-c of the network.",
+            "ipas@cnnic.cn is invalid"
+          ],
+          "title": "remarks"
+        }
+      ],
+      "handle": "IRT-CNNIC-CN",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-CNNIC-CN"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "Beijing, China"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "ipas@cnnic.cn"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "ipas@cnnic.cn"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "administrative",
+        "technical"
+      ]
+    }
+  ],
+  "handle": "36.212.0.0 - 36.215.255.255",
+  "type": "ALLOCATED NON-PORTABLE",
+  "startAddress": "36.212.0.0",
+  "endAddress": "36.215.255.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "36.212.0.0",
+      "length": 14
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

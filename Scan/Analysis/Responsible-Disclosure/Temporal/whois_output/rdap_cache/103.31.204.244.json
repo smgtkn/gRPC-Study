@@ -1,0 +1,257 @@
+{
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "IDNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format.",
+        "This information has been partially mirrored by APNIC from IDNIC."
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/103.31.204.244",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/103.31.204.244",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "ID",
+  "name": "JOS-ID",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2019-08-20T06:25:35Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2022-02-10T04:35:19Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://idnic.rdap.apnic.net/ip/103.31.204.244",
+      "rel": "self",
+      "href": "https://idnic.rdap.apnic.net/ip/103.31.204.0/23",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "PT Juragan Online Solusi",
+        "Internet Service Provider",
+        "Komplek Rukan Malibu City Resort Blok.I No. 11 RT.007 RW.014",
+        "Jakarta Barat, DKI Jakarta 11730"
+      ],
+      "title": "description"
+    },
+    {
+      "description": [
+        "Send Spam & Abuse Reports to: noc@jos.net.id"
+      ],
+      "title": "remarks"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2020-07-21T07:05:52Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2020-07-21T07:05:39Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/103.31.204.244",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/IRT-JOS-ID",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "IRT-JOS-ID",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-JOS-ID"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "PT JURAGAN ONLINE SOLUSI\nMALL TAMAN PALEM LT.1 BLOK A NO. 25\nJakarta Barat 11730"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "noc@gjos.net.id"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "abuse@jos.net.id"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "technical",
+        "administrative"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2020-07-21T07:05:52Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2020-07-21T07:05:39Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/103.31.204.244",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/HJ2383-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "HJ2383-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Hostmaster JOS"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "PT JURAGAN ONLINE SOLUSI\nMALL TAMAN PALEM LT.1 BLOK A NO. 25\nJakarta Barat 11730"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+62-859-59131888"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "noc@jos.net.id"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "103.31.204.0 - 103.31.205.255",
+  "type": "ALLOCATED PORTABLE",
+  "startAddress": "103.31.204.0",
+  "endAddress": "103.31.205.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "103.31.204.0",
+      "length": 23
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

@@ -1,0 +1,394 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "23.106.44.0",
+      "length": 22
+    }
+  ],
+  "endAddress": "23.106.47.255",
+  "entities": [
+    {
+      "entities": [
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2025-07-07T12:20:58-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2010-09-02T11:29:59-04:00"
+            }
+          ],
+          "handle": "LEASE-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/LEASE-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/23.106.46.110"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/LEASE-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/23.106.46.110"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "Please send all abuse notifications to the following email address: abuse@us.leaseweb.com. To ensure proper processing of your abuse notification, please visit the website www.leaseweb.com/abuse for notification requirements. All police and other government agency requests must be sent to subpoenas@us.leaseweb.com."
+              ],
+              "title": "Registration Comments"
+            }
+          ],
+          "roles": [
+            "administrative",
+            "technical"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "9301 Innovation Drive \nSuite 100\nManassas\nVA\n20110-2223\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Leaseweb ARIN"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "Leaseweb ARIN"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@us.leaseweb.com"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "arin@us.leaseweb.com"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "netops@us.leaseweb.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-571-814-3777"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2022-02-17T09:00:32-05:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2014-09-17T07:42:28-04:00"
+            }
+          ],
+          "handle": "LUAD3-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/LUAD3-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/23.106.46.110"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/LUAD3-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/23.106.46.110"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "Please send all abuse notifications to the following email address: abuse@us.leaseweb.com. To ensure proper processing of your abuse notification, please visit the website www.leaseweb.com/abuse for notification requirements. All police and other government agency requests must be sent to subpoenas@us.leaseweb.com."
+              ],
+              "title": "Registration Comments"
+            },
+            {
+              "description": [
+                "ARIN has attempted to validate the data for this POC, but has received no response from the POC since 2023-02-17"
+              ],
+              "title": "Unvalidated POC"
+            }
+          ],
+          "roles": [
+            "abuse"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "9480 Innovation Dr\nManassas\nVA\n20109\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Leaseweb US abuse dept"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "Leaseweb US abuse dept"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@us.leaseweb.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-571-814-3777"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2016-03-15T07:46:32-04:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2015-07-30T09:29:33-04:00"
+        }
+      ],
+      "handle": "LU-76",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/LU-76",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/23.106.46.110"
+        },
+        {
+          "href": "https://whois.arin.net/rest/org/LU-76",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/23.106.46.110"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Leaseweb USA, Inc."
+          ],
+          [
+            "adr",
+            {
+              "label": "1735 Lundy Ave\nSan Jose\nCA\n95131\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2022-03-27T08:08:33-04:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "2022-03-27T08:08:33-04:00"
+    }
+  ],
+  "handle": "NET-23-106-44-0-1",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/23.106.44.0",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/23.106.46.110"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-23-106-44-0-1",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/23.106.46.110"
+    },
+    {
+      "href": "https://rdap.arin.net/registry/ip/23.106.40.0/21",
+      "rel": "up",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/23.106.46.110"
+    }
+  ],
+  "name": "23-106-44-0",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/23.106.46.110"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/23.106.46.110"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-23-106-40-0-1",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "startAddress": "23.106.44.0",
+  "status": [
+    "active"
+  ],
+  "type": "ALLOCATION"
+}

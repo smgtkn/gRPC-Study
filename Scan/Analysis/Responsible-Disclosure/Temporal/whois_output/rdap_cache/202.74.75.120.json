@@ -1,0 +1,350 @@
+{
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "IDNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format.",
+        "This information has been partially mirrored by APNIC from IDNIC."
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/202.74.75.120",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/202.74.75.120",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "ID",
+  "name": "GLOBALPORT-ID",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2023-08-21T03:46:51Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2023-08-21T03:46:41Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://idnic.rdap.apnic.net/ip/202.74.75.120",
+      "rel": "self",
+      "href": "https://idnic.rdap.apnic.net/ip/202.74.72.0/22",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "PT Global Port Binekatara",
+        "Internet Service Provider",
+        "Gedung Cyber Lantai 4",
+        "Jl. Kuningan Barat No.8 Jakarta, 12710"
+      ],
+      "title": "description"
+    },
+    {
+      "description": [
+        "Send Spam & Abuse report to: abuse@globalport.net.id"
+      ],
+      "title": "remarks"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2019-08-20T06:28:56Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2009-03-17T11:30:19Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/202.74.75.120",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/DS713-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "DS713-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Dede Suhendra"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "PT. Global Port Binekatara\nGedung Cyber Lantai 4\nJl. Kuningan Barat No.8 Jakarta 12710 Indonesia"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+62-21-5208307"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "+62-21-5274960"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "hostmaster@globalport.net.id"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2019-08-20T06:28:56Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2016-12-19T03:23:37Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/202.74.75.120",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/IRT-GLOBALPORT-ID",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "IRT-GLOBALPORT-ID",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-GLOBALPORT-ID"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "PT.Global Port Binekatara\nJalan Merpati No.17\nKramat Jati, Jakarta Timur 13540"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "hostmaster@globalport.net.id"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "abuse@globalport.net.id"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "administrative"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2019-08-20T06:28:56Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2009-03-17T13:10:31Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/202.74.75.120",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/AH420-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "AH420-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Adjie Hadiprana"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "PT. Global Port Binekatara\nGedung Cyber Lantai 4\nJl. Kuningan Barat No.8 Jakarta 12710 Indonesia"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+62-21-5208307"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "+62-21-5274960"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "hostmaster@globalport.net.id"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "202.74.72.0 - 202.74.75.255",
+  "type": "ALLOCATED PORTABLE",
+  "startAddress": "202.74.72.0",
+  "endAddress": "202.74.75.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "202.74.72.0",
+      "length": 22
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

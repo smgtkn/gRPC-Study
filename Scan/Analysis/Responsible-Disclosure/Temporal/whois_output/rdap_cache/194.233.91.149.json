@@ -1,0 +1,256 @@
+{
+  "rdapConformance": [
+    "history_version_0",
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "APNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/194.233.91.149",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/194.233.91.149",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "SG",
+  "name": "CONTABO-ASIA-20210409-07",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2021-04-12T17:35:11Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2021-04-12T17:35:58Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.apnic.net/ip/194.233.91.149",
+      "rel": "self",
+      "href": "https://rdap.apnic.net/ip/194.233.88.0/22",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "Contabo Asia Private Limited"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2021-03-11T01:30:50Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-01-07T08:36:47Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/194.233.91.149",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/IRT-CAPL-SG",
+          "type": "application/rdap+json"
+        }
+      ],
+      "remarks": [
+        {
+          "description": [
+            "abuse@contabo.de was validated on 2026-01-07"
+          ],
+          "title": "remarks"
+        }
+      ],
+      "handle": "IRT-CAPL-SG",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-CAPL-SG"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "8 Robinson Road,"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "abuse@contabo.de"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "abuse@contabo.de"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "administrative",
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2021-03-11T01:30:50Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2024-01-25T09:51:40Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/194.233.91.149",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/CAPL9-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "CAPL9-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Contabo Asia Private Limited Administrator"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": ""
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+49-8921268372"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "noc@contabo.de"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "194.233.88.0 - 194.233.91.255",
+  "type": "ALLOCATED NON-PORTABLE",
+  "startAddress": "194.233.88.0",
+  "endAddress": "194.233.91.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "194.233.88.0",
+      "length": 22
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

@@ -1,0 +1,256 @@
+{
+  "rdapConformance": [
+    "history_version_0",
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "APNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.24.202.214",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.24.202.214",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "IN",
+  "name": "WZ-AP-103-24-202-0-24",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2015-05-22T07:04:22Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2023-02-10T08:49:09Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.apnic.net/ip/103.24.202.214",
+      "rel": "self",
+      "href": "https://rdap.apnic.net/ip/103.24.202.0/24",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "Webzilla (AP region)"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2023-02-10T08:19:22Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-03-11T08:09:28Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.24.202.214",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/IRT-WZ-NL",
+          "type": "application/rdap+json"
+        }
+      ],
+      "remarks": [
+        {
+          "description": [
+            "abuse@webzilla.com was validated on 2026-03-11"
+          ],
+          "title": "remarks"
+        }
+      ],
+      "handle": "IRT-WZ-NL",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-WZ-NL"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "Webzilla B.V. Keienbergweg 22 Amsterdam, 1101 GB Netherlands"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "abuse@webzilla.com"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "abuse@webzilla.com"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "administrative",
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2023-02-10T08:24:30Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2023-02-10T08:27:29Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.24.202.214",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/WDM7-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "WDM7-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Webzilla Database Manager"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "Webzilla B.V. Keienbergweg 22 Amsterdam, 1101 GB Netherlands"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+31203694172"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "ip-dbm@webzilla.com"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "103.24.202.0 - 103.24.202.255",
+  "type": "ASSIGNED NON-PORTABLE",
+  "startAddress": "103.24.202.0",
+  "endAddress": "103.24.202.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "103.24.202.0",
+      "length": 24
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

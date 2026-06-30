@@ -1,0 +1,342 @@
+{
+  "rdapConformance": [
+    "history_version_0",
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "APNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.45.232.18",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.45.232.18",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "VN",
+  "name": "MAXSERVER-VN",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2014-12-15T08:31:32Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2021-07-08T09:10:20Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.apnic.net/ip/103.45.232.18",
+      "rel": "self",
+      "href": "https://rdap.apnic.net/ip/103.45.232.0/22",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "Maxserver Company Limited",
+        "No. 233, Vu Xuan Thieu street, Group 4, Phuc Loi ward, Long Bien District, Hanoi"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2017-08-08T03:26:19Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2021-11-22T10:36:32Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.45.232.18",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/NMT21-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "NMT21-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Nguyen Minh Tuan"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "No. 233, Vu Xuan Thieu street, Group 4, Phuc Loi ward, Long Bien District, Hanoi city"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+84-968236096"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "minhtuan@maxserver.com"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2010-11-07T23:14:27Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-04-21T02:07:47Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.45.232.18",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/IRT-VNNIC-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "IRT-VNNIC-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-VNNIC-AP"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "Ha Noi, VietNam"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+84-24-35564944"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "+84-24-37821462"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "hm-changed@vnnic.vn"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "hm-changed@vnnic.vn"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "administrative"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2017-08-08T03:24:03Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2017-08-08T03:24:03Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.45.232.18",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/LKL38-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "LKL38-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "La Khac Long"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "No. 233, Vu Xuan Thieu street, Group 4, Phuc Loi ward, Long Bien District, Hanoi city"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+84-1234393969"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "support@maxserver.com"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "103.45.232.0 - 103.45.235.255",
+  "type": "ALLOCATED PORTABLE",
+  "startAddress": "103.45.232.0",
+  "endAddress": "103.45.235.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "103.45.232.0",
+      "length": 22
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

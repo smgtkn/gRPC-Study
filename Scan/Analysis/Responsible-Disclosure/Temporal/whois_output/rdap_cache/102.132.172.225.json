@@ -1,0 +1,211 @@
+{
+  "rdapConformance": [
+    "rdap_level_0",
+    "nro_rdap_profile_0",
+    "cidr0"
+  ],
+  "notices": [
+    {
+      "title": "ABOUT",
+      "description": [
+        "This is the AfriNIC RDAP server."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.afrinic.net/rdap/ip/102.132.172.0 - 102.132.172.255",
+          "rel": "describedby",
+          "href": "https://www.afrinic.net/support/whois-db/reference-manual",
+          "hreflang": [
+            "en"
+          ],
+          "type": "text/html",
+          "title": "AFRINIC Database Reference Manual",
+          "media": "screen"
+        }
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the AFRINIC Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.afrinic.net/rdap/ip/102.132.172.0 - 102.132.172.255",
+          "rel": "terms-of-service",
+          "href": "https://afrinic.net/whois/terms",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.afrinic.net/rdap/ip/102.132.172.0 - 102.132.172.255",
+          "rel": "inaccuracy-report",
+          "href": "https://www.afrinic.net/support/whois-db/reference-manual",
+          "type": "text/html",
+          "title": "AFRINIC WHOIS Inaccuracy Report"
+        }
+      ]
+    },
+    {
+      "title": "jCard sunset end",
+      "description": [
+        "2023-12-31T23:59:59Z"
+      ],
+      "links": [
+        {
+          "value": "https://rdap.afrinic.net/rdap/ip/102.132.172.0 - 102.132.172.255",
+          "rel": "related",
+          "href": "https://www.ietf.org/id/draft-ietf-regext-rdap-jscontact-12.html",
+          "type": "text/html",
+          "title": "jCard deprecation and replacement with JSContact Card"
+        },
+        {
+          "value": "https://rdap.afrinic.net/rdap/ip/102.132.172.0 - 102.132.172.255",
+          "rel": "alternate",
+          "href": "https://rdap.afrinic.net/rdap/ip/102.132.172.0 - 102.132.172.255?jscard=1",
+          "type": "application/rdap+json",
+          "title": "JSContact Card version"
+        }
+      ]
+    },
+    {
+      "title": "jCard deprecation end",
+      "description": [
+        "2022-12-31T23:59:59Z"
+      ],
+      "links": [
+        {
+          "value": "https://rdap.afrinic.net/rdap/ip/102.132.172.0 - 102.132.172.255",
+          "rel": "related",
+          "href": "https://www.ietf.org/id/draft-ietf-regext-rdap-jscontact-12.html",
+          "type": "text/html",
+          "title": "jCard deprecation and replacement with JSContact Card"
+        },
+        {
+          "value": "https://rdap.afrinic.net/rdap/ip/102.132.172.0 - 102.132.172.255",
+          "rel": "alternate",
+          "href": "https://rdap.afrinic.net/rdap/ip/102.132.172.0 - 102.132.172.255?jscard=1",
+          "type": "application/rdap+json",
+          "title": "JSContact Card version"
+        }
+      ]
+    }
+  ],
+  "handle": "102.132.172.0 - 102.132.172.255",
+  "lang": "en",
+  "links": [
+    {
+      "value": "https://rdap.afrinic.net/rdap/ip/102.132.172.0 - 102.132.172.255",
+      "rel": "self",
+      "href": "https://rdap.afrinic.net/rdap/ip/102.132.172.0 - 102.132.172.255"
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2019-12-13T11:08:00Z"
+    },
+    {
+      "eventAction": "last changed"
+    }
+  ],
+  "status": [
+    "active"
+  ],
+  "port43": "whois.afrinic.net",
+  "type": "ASSIGNED PA",
+  "country": "ZA",
+  "entities": [
+    {
+      "handle": "PB7-AFRINIC",
+      "lang": "en",
+      "links": [
+        {
+          "value": "https://rdap.afrinic.net/rdap/entity/PB7-AFRINIC",
+          "rel": "self",
+          "href": "https://rdap.afrinic.net/rdap/entity/PB7-AFRINIC"
+        }
+      ],
+      "status": [
+        "active"
+      ],
+      "port43": "whois.afrinic.net",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Paul Butschi"
+          ],
+          [
+            "tel",
+            {
+              "type": "work"
+            },
+            "text",
+            "tel:+27-10-593-2665"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "paul@cisp.co.za"
+          ],
+          [
+            "adr",
+            {
+              "label": "Johannesburg\nZA\nSouth Africa"
+            },
+            "text",
+            [
+              "Johannesburg",
+              "ZA",
+              "South Africa",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        ]
+      ],
+      "roles": [
+        "administrative",
+        "technical"
+      ],
+      "objectClassName": "entity"
+    }
+  ],
+  "startAddress": "102.132.172.0",
+  "endAddress": "102.132.172.255",
+  "ipVersion": "v4",
+  "parentHandle": "102.132.128.0 - 102.132.255.255",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "102.132.172.0",
+      "length": 24
+    }
+  ],
+  "objectClassName": "ip network"
+}

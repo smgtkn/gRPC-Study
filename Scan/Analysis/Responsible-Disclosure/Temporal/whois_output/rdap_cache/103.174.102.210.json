@@ -1,0 +1,248 @@
+{
+  "rdapConformance": [
+    "history_version_0",
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "APNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.174.102.210",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.174.102.210",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "IN",
+  "name": "IDIGITAL",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2021-10-11T06:50:07Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2025-08-11T22:51:12Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.apnic.net/ip/103.174.102.210",
+      "rel": "self",
+      "href": "https://rdap.apnic.net/ip/103.174.102.0/23",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "IDIGITALCAMP WEB SERVICES"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "administrative",
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2021-10-11T06:33:14Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2025-09-27T10:05:12Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.174.102.210",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/NA932-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "NA932-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "NOC ADMIN"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "FLAT NO 7, HARSHAD APARTMENT, CHETANA NAGAR,Nashik,Maharashtra-422009"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+91 8007777253"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "info@idigitalcamp.com"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2021-10-11T06:37:29Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-04-17T06:05:56Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.174.102.210",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/IRT-IDIGITAL-IN",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "IRT-IDIGITAL-IN",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-IDIGITAL-IN"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "FLAT NO 7, HARSHAD APARTMENT, CHETANA NAGAR,Nashik,Maharashtra-422009"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "info@idigitalcamp.com"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "abuse@idigitalcamp.com"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "103.174.102.0 - 103.174.103.255",
+  "type": "ASSIGNED PORTABLE",
+  "startAddress": "103.174.102.0",
+  "endAddress": "103.174.103.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "103.174.102.0",
+      "length": 23
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

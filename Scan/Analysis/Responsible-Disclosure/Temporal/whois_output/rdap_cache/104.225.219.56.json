@@ -1,0 +1,729 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "104.225.216.0",
+      "length": 21
+    }
+  ],
+  "endAddress": "104.225.223.255",
+  "entities": [
+    {
+      "entities": [
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2025-11-02T20:30:28-05:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2013-03-18T20:09:02-04:00"
+            }
+          ],
+          "handle": "MGC11-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/MGC11-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/MGC11-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "https://www.strasmore.com",
+                "https://www.ssdnodes.com"
+              ],
+              "title": "Registration Comments"
+            }
+          ],
+          "roles": [
+            "administrative"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "2522 Chambers Road Suite 100\nTustin\nCA\n92780\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Matt George Connor"
+              ],
+              [
+                "n",
+                {},
+                "text",
+                [
+                  "Connor",
+                  "Matt",
+                  "George",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "individual"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "matt@strasmore.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-949-357-1773"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2025-11-04T08:39:52-05:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2020-04-08T16:53:49-04:00"
+            }
+          ],
+          "handle": "SHAMS20-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/SHAMS20-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/SHAMS20-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "https://www.ssdnodes.com"
+              ],
+              "title": "Registration Comments"
+            }
+          ],
+          "roles": [
+            "technical"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "2522 Chambers Road Suite 100\nTustin\nCA\n92780\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Kamal Shams"
+              ],
+              [
+                "n",
+                {},
+                "text",
+                [
+                  "Shams",
+                  "Kamal",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "individual"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "kamal@ssdnodes.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-949-357-1773"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2025-11-04T08:42:06-05:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2025-11-04T08:39:26-05:00"
+            }
+          ],
+          "handle": "CHART44-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/CHART44-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/CHART44-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "technical"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "2522 Chambers Road Suite 100\nTustin\nCA\n92780\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Marc Chartouni"
+              ],
+              [
+                "n",
+                {},
+                "text",
+                [
+                  "Chartouni",
+                  "Marc",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "individual"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "marc@ssdnodes.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-949-357-1773"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2025-11-02T20:30:53-05:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2016-02-19T19:02:29-05:00"
+            }
+          ],
+          "handle": "NONO4-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/NONO4-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/NONO4-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "https://www.strasmore.com",
+                "https://www.ssdnodes.com"
+              ],
+              "title": "Registration Comments"
+            }
+          ],
+          "roles": [
+            "noc",
+            "abuse"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "2522 Chambers Road Suite 100\nTustin\nCA\n92780\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Network Operations Network Operations"
+              ],
+              [
+                "n",
+                {},
+                "text",
+                [
+                  "Network Operations",
+                  "Network Operations",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "individual"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "netops@strasmore.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-949-357-1773"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2025-11-04T08:43:13-05:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2013-03-19T14:22:25-04:00"
+        }
+      ],
+      "handle": "SN-74",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/SN-74",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+        },
+        {
+          "href": "https://whois.arin.net/rest/org/SN-74",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "remarks": [
+        {
+          "description": [
+            "https://www.ssdnodes.com"
+          ],
+          "title": "Registration Comments"
+        }
+      ],
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Strasmore, Inc."
+          ],
+          [
+            "adr",
+            {
+              "label": "2522 Chambers Road Suite 100\nTustin\nCA\n92780\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    },
+    {
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2025-11-04T08:39:52-05:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2020-04-08T16:53:49-04:00"
+        }
+      ],
+      "handle": "SHAMS20-ARIN",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/SHAMS20-ARIN",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+        },
+        {
+          "href": "https://whois.arin.net/rest/poc/SHAMS20-ARIN",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "remarks": [
+        {
+          "description": [
+            "https://www.ssdnodes.com"
+          ],
+          "title": "Registration Comments"
+        }
+      ],
+      "roles": [
+        "technical"
+      ],
+      "status": [
+        "validated"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "adr",
+            {
+              "label": "2522 Chambers Road Suite 100\nTustin\nCA\n92780\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Kamal Shams"
+          ],
+          [
+            "n",
+            {},
+            "text",
+            [
+              "Shams",
+              "Kamal",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "kamal@ssdnodes.com"
+          ],
+          [
+            "tel",
+            {
+              "type": [
+                "work",
+                "voice"
+              ]
+            },
+            "text",
+            "+1-949-357-1773"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2020-09-10T15:41:21-04:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "2017-04-28T15:29:19-04:00"
+    }
+  ],
+  "handle": "NET-104-225-216-0-1",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/104.225.216.0",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-104-225-216-0-1",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+    }
+  ],
+  "name": "SN-104-225-216-0-21",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/104.225.219.56"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-104-0-0-0-0",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "remarks": [
+    {
+      "description": [
+        "https://www.ssdnodes.com",
+        "https://www.strasmore.com"
+      ],
+      "title": "Registration Comments"
+    }
+  ],
+  "startAddress": "104.225.216.0",
+  "status": [
+    "active"
+  ],
+  "type": "DIRECT ALLOCATION"
+}

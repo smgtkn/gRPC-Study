@@ -1,0 +1,325 @@
+{
+  "rdapConformance": [
+    "history_version_0",
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "APNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.160.107.57",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.160.107.57",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "IN",
+  "name": "SWNASHIK",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2020-12-15T06:57:26Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2025-08-11T22:50:48Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.apnic.net/ip/103.160.107.57",
+      "rel": "self",
+      "href": "https://rdap.apnic.net/ip/103.160.106.0/23",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "Standard Wings Technologies"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2020-12-12T05:40:36Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2025-09-27T10:03:56Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.160.107.57",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/NM1640-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "NM1640-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "NOC Manager"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "7,Laxmi Towers, Survey no. 877, Rajeev Nagar,Nashik,Maharashtra-422009"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+91 2532312771"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "info@standardwings.in"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2020-12-12T05:44:11Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-04-17T06:08:16Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.160.107.57",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/IRT-SWNASHIK-IN",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "IRT-SWNASHIK-IN",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-SWNASHIK-IN"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "7,Laxmi Towers, Survey no. 877, Rajeev Nagar,Nashik,Maharashtra-422009"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "info@standardwings.in"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "abuse@standardwings.in"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "administrative"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2020-12-12T05:39:40Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2025-09-27T10:03:56Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.160.107.57",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/GP518-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "GP518-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Gaurav Patil"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "7,Laxmi Towers, Survey no. 877, Rajeev Nagar,Nashik,Maharashtra-422009"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+91 2532312771"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "info@standardwings.in"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "103.160.106.0 - 103.160.107.255",
+  "type": "ASSIGNED PORTABLE",
+  "startAddress": "103.160.106.0",
+  "endAddress": "103.160.107.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "103.160.106.0",
+      "length": 23
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

@@ -1,0 +1,712 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "204.111.0.0",
+      "length": 16
+    }
+  ],
+  "endAddress": "204.111.255.255",
+  "entities": [
+    {
+      "entities": [
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-02-27T14:33:29-05:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2024-02-23T15:12:40-05:00"
+            }
+          ],
+          "handle": "KADHU-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/KADHU-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/KADHU-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "technical"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "500 Shentel Way\nEdinburg\nVA\n22824\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Muataz Kadhum"
+              ],
+              [
+                "n",
+                {},
+                "text",
+                [
+                  "Kadhum",
+                  "Muataz",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "individual"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "Muataz.Kadhum@emp.shentel.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-540-984-5039"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-02-16T15:40:16-05:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2016-08-25T11:24:16-04:00"
+            }
+          ],
+          "handle": "PAS12-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/PAS12-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/PAS12-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "technical",
+            "dns",
+            "routing",
+            "administrative"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "124 South Main Street\nEdinburg\nVA\n22824\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Patrick Albert Stevenson"
+              ],
+              [
+                "n",
+                {},
+                "text",
+                [
+                  "Stevenson",
+                  "Patrick",
+                  "Albert",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "individual"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "patrick.stevenson@emp.shentel.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-540-984-5069"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "cell"
+                  ]
+                },
+                "text",
+                "+1-540-335-7049"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2023-09-08T08:16:11-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2013-09-06T08:52:19-04:00"
+            }
+          ],
+          "handle": "RDA162-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/RDA162-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/RDA162-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "ARIN has attempted to validate the data for this POC, but has received no response from the POC since 2024-09-07"
+              ],
+              "title": "Unvalidated POC"
+            }
+          ],
+          "roles": [
+            "technical"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "124 South Main St\nEdinburg\nVA\n22824\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Robert Denny Alexander"
+              ],
+              [
+                "n",
+                {},
+                "text",
+                [
+                  "Alexander",
+                  "Robert",
+                  "Denny",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "individual"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "bob.alexander@emp.shentel.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-540-984-5197"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "cell"
+                  ]
+                },
+                "text",
+                "+1-540-335-4811"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2022-10-17T15:50:36-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2022-10-17T15:50:36-04:00"
+            }
+          ],
+          "handle": "DAVIS2691-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/DAVIS2691-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/DAVIS2691-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "ARIN has attempted to validate the data for this POC, but has received no response from the POC since 2023-10-17"
+              ],
+              "title": "Unvalidated POC"
+            }
+          ],
+          "roles": [
+            "technical"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "500 Shentel Way\nEdinburg\nVA\n22824\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Krissy Davis"
+              ],
+              [
+                "n",
+                {},
+                "text",
+                [
+                  "Davis",
+                  "Krissy",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "individual"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "krissy.davis@emp.shentel.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-540-984-5979"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2023-02-14T08:36:01-05:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2013-09-06T09:24:38-04:00"
+            }
+          ],
+          "handle": "CSC198-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/CSC198-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/CSC198-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "ARIN has attempted to validate the data for this POC, but has received no response from the POC since 2024-02-14"
+              ],
+              "title": "Unvalidated POC"
+            }
+          ],
+          "roles": [
+            "abuse",
+            "noc"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "101 South Main St\nEdinburg\nVA\n22824\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Customer Support Center"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "Customer Support Center"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@shentel.net"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-540-984-5402"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2024-11-25T11:09:46-05:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2021-02-16T11:24:07-05:00"
+        }
+      ],
+      "handle": "SCTL-16",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/SCTL-16",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+        },
+        {
+          "href": "https://whois.arin.net/rest/org/SCTL-16",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Shenandoah Cable Television LLC"
+          ],
+          [
+            "adr",
+            {
+              "label": "500 Shentel Way\nEdinburg\nVA\n22824\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2021-04-13T18:38:03-04:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "1995-05-03T00:00:00-04:00"
+    }
+  ],
+  "handle": "NET-204-111-0-0-1",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/204.111.0.0",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-204-111-0-0-1",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+    }
+  ],
+  "name": "SHENTEL",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/204.111.27.227"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-204-0-0-0-0",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "startAddress": "204.111.0.0",
+  "status": [
+    "active"
+  ],
+  "type": "DIRECT ALLOCATION"
+}

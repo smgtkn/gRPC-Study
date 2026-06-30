@@ -1,0 +1,936 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "198.204.229.8",
+      "length": 29
+    }
+  ],
+  "endAddress": "198.204.229.15",
+  "entities": [
+    {
+      "entities": [
+        {
+          "entities": [
+            {
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2023-10-27T16:30:24-04:00"
+                },
+                {
+                  "eventAction": "registration",
+                  "eventDate": "2021-10-19T12:21:50-04:00"
+                }
+              ],
+              "handle": "KAISE102-ARIN",
+              "links": [
+                {
+                  "href": "https://rdap.arin.net/registry/entity/KAISE102-ARIN",
+                  "rel": "self",
+                  "type": "application/rdap+json",
+                  "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+                },
+                {
+                  "href": "https://whois.arin.net/rest/poc/KAISE102-ARIN",
+                  "rel": "alternate",
+                  "type": "application/xml",
+                  "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+                }
+              ],
+              "objectClassName": "entity",
+              "port43": "whois.arin.net",
+              "remarks": [
+                {
+                  "description": [
+                    "ARIN has attempted to validate the data for this POC, but has received no response from the POC since 2024-10-26"
+                  ],
+                  "title": "Unvalidated POC"
+                }
+              ],
+              "roles": [
+                "technical"
+              ],
+              "vcardArray": [
+                "vcard",
+                [
+                  [
+                    "version",
+                    {},
+                    "text",
+                    "4.0"
+                  ],
+                  [
+                    "adr",
+                    {
+                      "label": "201 e 16th ave\nnorth kansas city\nMO\n64116\nUnited States"
+                    },
+                    "text",
+                    [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  ],
+                  [
+                    "fn",
+                    {},
+                    "text",
+                    "rebecca kaiser"
+                  ],
+                  [
+                    "n",
+                    {},
+                    "text",
+                    [
+                      "kaiser",
+                      "rebecca",
+                      "",
+                      "",
+                      ""
+                    ]
+                  ],
+                  [
+                    "kind",
+                    {},
+                    "text",
+                    "individual"
+                  ],
+                  [
+                    "email",
+                    {},
+                    "text",
+                    "rebecca@nocix.net"
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": [
+                        "work",
+                        "voice"
+                      ]
+                    },
+                    "text",
+                    "+1-816-256-3031"
+                  ]
+                ]
+              ]
+            },
+            {
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2025-08-29T11:18:33-04:00"
+                },
+                {
+                  "eventAction": "registration",
+                  "eventDate": "2019-02-27T12:20:18-05:00"
+                }
+              ],
+              "handle": "REGIO-ARIN",
+              "links": [
+                {
+                  "href": "https://rdap.arin.net/registry/entity/REGIO-ARIN",
+                  "rel": "self",
+                  "type": "application/rdap+json",
+                  "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+                },
+                {
+                  "href": "https://whois.arin.net/rest/poc/REGIO-ARIN",
+                  "rel": "alternate",
+                  "type": "application/xml",
+                  "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+                }
+              ],
+              "objectClassName": "entity",
+              "port43": "whois.arin.net",
+              "remarks": [
+                {
+                  "description": [
+                    "Abuse complaints to this mailbox will be automatically filtered and ignored. There is an abuse POC for a reason."
+                  ],
+                  "title": "Registration Comments"
+                }
+              ],
+              "roles": [
+                "technical"
+              ],
+              "status": [
+                "validated"
+              ],
+              "vcardArray": [
+                "vcard",
+                [
+                  [
+                    "version",
+                    {},
+                    "text",
+                    "4.0"
+                  ],
+                  [
+                    "adr",
+                    {
+                      "label": "201 East 16th Ave\nKansas City\nMO\n64116\nUnited States"
+                    },
+                    "text",
+                    [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  ],
+                  [
+                    "fn",
+                    {},
+                    "text",
+                    "Bob Region"
+                  ],
+                  [
+                    "n",
+                    {},
+                    "text",
+                    [
+                      "Region",
+                      "Bob",
+                      "",
+                      "",
+                      ""
+                    ]
+                  ],
+                  [
+                    "kind",
+                    {},
+                    "text",
+                    "individual"
+                  ],
+                  [
+                    "email",
+                    {},
+                    "text",
+                    "bob@wholesaleinternet.net"
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": [
+                        "work",
+                        "voice"
+                      ]
+                    },
+                    "text",
+                    "+1-816-256-3031"
+                  ]
+                ]
+              ]
+            },
+            {
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2025-08-01T13:46:39-04:00"
+                },
+                {
+                  "eventAction": "registration",
+                  "eventDate": "2014-05-21T15:07:25-04:00"
+                }
+              ],
+              "handle": "KRH22-ARIN",
+              "links": [
+                {
+                  "href": "https://rdap.arin.net/registry/entity/KRH22-ARIN",
+                  "rel": "self",
+                  "type": "application/rdap+json",
+                  "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+                },
+                {
+                  "href": "https://whois.arin.net/rest/poc/KRH22-ARIN",
+                  "rel": "alternate",
+                  "type": "application/xml",
+                  "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+                }
+              ],
+              "objectClassName": "entity",
+              "port43": "whois.arin.net",
+              "remarks": [
+                {
+                  "description": [
+                    "Kevin Hodle",
+                    "Director of Network Engineering (AS 32097)",
+                    "",
+                    "Wholesale Internet, Inc. ",
+                    "NOCIX, LLC",
+                    "KCIX (Kansas City Internet Exchange)",
+                    "KC Fiber, LLC",
+                    "(AS 32097, AS 33387, AS 26193, AS 11708)",
+                    "",
+                    "http://www.linkcity.net",
+                    "http://www.nocix.net",
+                    "http://www.wholesaleinternet.net"
+                  ],
+                  "title": "Registration Comments"
+                }
+              ],
+              "roles": [
+                "technical"
+              ],
+              "status": [
+                "validated"
+              ],
+              "vcardArray": [
+                "vcard",
+                [
+                  [
+                    "version",
+                    {},
+                    "text",
+                    "4.0"
+                  ],
+                  [
+                    "adr",
+                    {
+                      "label": "201 E. 16th Ave.\nNorth Kansas City\nClay County, across the river.\nclay1.mci.us\nCity of North Kansas City\nMO\n64116\nUnited States"
+                    },
+                    "text",
+                    [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  ],
+                  [
+                    "fn",
+                    {},
+                    "text",
+                    "Kevin Robert HODLE"
+                  ],
+                  [
+                    "n",
+                    {},
+                    "text",
+                    [
+                      "HODLE",
+                      "Kevin",
+                      "Robert",
+                      "",
+                      ""
+                    ]
+                  ],
+                  [
+                    "kind",
+                    {},
+                    "text",
+                    "individual"
+                  ],
+                  [
+                    "email",
+                    {},
+                    "text",
+                    "kevin@wholesaleinternet.net"
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": [
+                        "work",
+                        "voice"
+                      ]
+                    },
+                    "text",
+                    "+1-816-256-3031"
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": [
+                        "work",
+                        "cell"
+                      ]
+                    },
+                    "text",
+                    "+1-816-506-2605"
+                  ]
+                ]
+              ]
+            },
+            {
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2023-10-27T16:29:05-04:00"
+                },
+                {
+                  "eventAction": "registration",
+                  "eventDate": "2011-03-17T21:39:35-04:00"
+                }
+              ],
+              "handle": "DATAS1-ARIN",
+              "links": [
+                {
+                  "href": "https://rdap.arin.net/registry/entity/DATAS1-ARIN",
+                  "rel": "self",
+                  "type": "application/rdap+json",
+                  "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+                },
+                {
+                  "href": "https://whois.arin.net/rest/poc/DATAS1-ARIN",
+                  "rel": "alternate",
+                  "type": "application/xml",
+                  "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+                }
+              ],
+              "objectClassName": "entity",
+              "port43": "whois.arin.net",
+              "remarks": [
+                {
+                  "description": [
+                    "http://www.datashack.net"
+                  ],
+                  "title": "Registration Comments"
+                },
+                {
+                  "description": [
+                    "ARIN has attempted to validate the data for this POC, but has received no response from the POC since 2024-10-26"
+                  ],
+                  "title": "Unvalidated POC"
+                }
+              ],
+              "roles": [
+                "abuse"
+              ],
+              "vcardArray": [
+                "vcard",
+                [
+                  [
+                    "version",
+                    {},
+                    "text",
+                    "4.0"
+                  ],
+                  [
+                    "adr",
+                    {
+                      "label": "1321 Burlington\nSuire 501\nNorth Kansas City\nMO\n64116\nUnited States"
+                    },
+                    "text",
+                    [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  ],
+                  [
+                    "fn",
+                    {},
+                    "text",
+                    "DataShack Security"
+                  ],
+                  [
+                    "org",
+                    {},
+                    "text",
+                    "DataShack Security"
+                  ],
+                  [
+                    "kind",
+                    {},
+                    "text",
+                    "group"
+                  ],
+                  [
+                    "email",
+                    {},
+                    "text",
+                    "security@datashack.net"
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": [
+                        "work",
+                        "voice"
+                      ]
+                    },
+                    "text",
+                    "+1-816-389-5200"
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": [
+                        "work",
+                        "fax"
+                      ]
+                    },
+                    "text",
+                    "+1-816-389-5209"
+                  ]
+                ]
+              ]
+            },
+            {
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2025-10-31T16:04:36-04:00"
+                },
+                {
+                  "eventAction": "registration",
+                  "eventDate": "2003-09-24T08:24:25-04:00"
+                }
+              ],
+              "handle": "AWE13-ARIN",
+              "links": [
+                {
+                  "href": "https://rdap.arin.net/registry/entity/AWE13-ARIN",
+                  "rel": "self",
+                  "type": "application/rdap+json",
+                  "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+                },
+                {
+                  "href": "https://whois.arin.net/rest/poc/AWE13-ARIN",
+                  "rel": "alternate",
+                  "type": "application/xml",
+                  "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+                }
+              ],
+              "objectClassName": "entity",
+              "port43": "whois.arin.net",
+              "remarks": [
+                {
+                  "description": [
+                    "http://www.nocix.com"
+                  ],
+                  "title": "Registration Comments"
+                }
+              ],
+              "roles": [
+                "technical"
+              ],
+              "status": [
+                "validated"
+              ],
+              "vcardArray": [
+                "vcard",
+                [
+                  [
+                    "version",
+                    {},
+                    "text",
+                    "4.0"
+                  ],
+                  [
+                    "adr",
+                    {
+                      "label": "201 East 16th Ave\nNorth Kansas City\nMO\n64116\nUnited States"
+                    },
+                    "text",
+                    [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  ],
+                  [
+                    "fn",
+                    {},
+                    "text",
+                    "Aaron Wendel"
+                  ],
+                  [
+                    "n",
+                    {},
+                    "text",
+                    [
+                      "Wendel",
+                      "Aaron",
+                      "",
+                      "",
+                      ""
+                    ]
+                  ],
+                  [
+                    "kind",
+                    {},
+                    "text",
+                    "individual"
+                  ],
+                  [
+                    "email",
+                    {},
+                    "text",
+                    "aaron@nocix.net"
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": [
+                        "work",
+                        "voice"
+                      ]
+                    },
+                    "text",
+                    "+1-816-256-3031"
+                  ]
+                ]
+              ]
+            },
+            {
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2025-10-28T09:40:51-04:00"
+                },
+                {
+                  "eventAction": "registration",
+                  "eventDate": "2011-03-14T19:43:34-04:00"
+                }
+              ],
+              "handle": "IPADM563-ARIN",
+              "links": [
+                {
+                  "href": "https://rdap.arin.net/registry/entity/IPADM563-ARIN",
+                  "rel": "self",
+                  "type": "application/rdap+json",
+                  "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+                },
+                {
+                  "href": "https://whois.arin.net/rest/poc/IPADM563-ARIN",
+                  "rel": "alternate",
+                  "type": "application/xml",
+                  "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+                }
+              ],
+              "objectClassName": "entity",
+              "port43": "whois.arin.net",
+              "roles": [
+                "noc",
+                "technical",
+                "administrative"
+              ],
+              "status": [
+                "validated"
+              ],
+              "vcardArray": [
+                "vcard",
+                [
+                  [
+                    "version",
+                    {},
+                    "text",
+                    "4.0"
+                  ],
+                  [
+                    "adr",
+                    {
+                      "label": "1321 Burlington\nSuite 501\nNorth Kansas City\nMO\n64116\nUnited States"
+                    },
+                    "text",
+                    [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  ],
+                  [
+                    "fn",
+                    {},
+                    "text",
+                    "IP Admin"
+                  ],
+                  [
+                    "org",
+                    {},
+                    "text",
+                    "IP Admin"
+                  ],
+                  [
+                    "kind",
+                    {},
+                    "text",
+                    "group"
+                  ],
+                  [
+                    "email",
+                    {},
+                    "text",
+                    "noc@nocix.net"
+                  ],
+                  [
+                    "email",
+                    {},
+                    "text",
+                    "ipa@nocix.net"
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": [
+                        "work",
+                        "voice"
+                      ]
+                    },
+                    "text",
+                    "+1-816-389-5200"
+                  ]
+                ]
+              ]
+            }
+          ],
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2022-07-19T11:08:25-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2011-03-15T14:46:40-04:00"
+            }
+          ],
+          "handle": "DL-9",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/DL-9",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+            },
+            {
+              "href": "https://whois.arin.net/rest/org/DL-9",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "http://www.nocix.net"
+              ],
+              "title": "Registration Comments"
+            }
+          ],
+          "roles": [
+            "registrant"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Nocix, LLC"
+              ],
+              [
+                "adr",
+                {
+                  "label": "201 East 16th Ave\nNorth Kansas City\nMO\n64116\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "org"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2022-12-29T01:01:25-05:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2022-12-29T01:01:25-05:00"
+        }
+      ],
+      "handle": "C09109304",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/C09109304",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+        },
+        {
+          "href": "https://whois.arin.net/rest/customer/C09109304",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Murat KUCUR"
+          ],
+          [
+            "adr",
+            {
+              "label": "201 E. 16th st\nNorth Kansas City\nMO\n64116\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2022-12-29T01:01:25-05:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "2022-12-29T01:01:25-05:00"
+    }
+  ],
+  "handle": "NET-198-204-229-8-1",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/198.204.229.8",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-198-204-229-8-1",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+    },
+    {
+      "href": "https://rdap.arin.net/registry/ip/198.204.224.0/19",
+      "rel": "up",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+    }
+  ],
+  "name": "DS-198-204-229-9-15",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/198.204.229.10"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-198-204-224-0-1",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "startAddress": "198.204.229.8",
+  "status": [
+    "active"
+  ],
+  "type": "ASSIGNMENT"
+}

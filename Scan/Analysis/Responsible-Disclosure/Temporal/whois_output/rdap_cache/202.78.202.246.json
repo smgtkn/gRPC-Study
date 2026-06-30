@@ -1,0 +1,259 @@
+{
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "IDNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format.",
+        "This information has been partially mirrored by APNIC from IDNIC."
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/202.78.202.246",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/202.78.202.246",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "ID",
+  "name": "GSD",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2019-08-20T06:28:57Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2011-10-18T04:00:02Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://idnic.rdap.apnic.net/ip/202.78.202.246",
+      "rel": "self",
+      "href": "https://idnic.rdap.apnic.net/ip/202.78.202.0/24",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "PT Graha Sarana Data",
+        "Colocation Server Company",
+        "Please send abuse/spam complaints to abuse@gsd.net.id",
+        "South Jakarta"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "technical",
+        "administrative"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2019-08-20T06:25:00Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2008-09-04T07:29:18Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/202.78.202.246",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/HD46-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "HD46-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Hostmaster DTP"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "Gedung Elektrindo\nJl. Kuningan Barat no.80 Lt. 5\nJakarta"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+62-21-5260628"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "+62-21-5260627"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "hostmaster@dtp.net.id"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2019-08-20T06:25:00Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2011-03-29T10:41:14Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/202.78.202.246",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/IRT-DTPNET-ID",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "IRT-DTPNET-ID",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-DTPNET-ID"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "PT Dwi Tunggal Putra\nCyber Building 9th Floor\nJl. Kuningan Barat No.8\nJakarta Selatan 12710"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "abuse@dtp.net.id"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "abuse@dtp.net.id"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "202.78.202.0 - 202.78.202.255",
+  "type": "ASSIGNED NON-PORTABLE",
+  "startAddress": "202.78.202.0",
+  "endAddress": "202.78.202.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "202.78.202.0",
+      "length": 24
+    }
+  ],
+  "port43": "whois.apnic.net"
+}

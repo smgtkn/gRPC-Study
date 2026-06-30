@@ -1,0 +1,343 @@
+{
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "IDNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format.",
+        "This information has been partially mirrored by APNIC from IDNIC."
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/122.200.144.143",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/122.200.144.143",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "ID",
+  "name": "Qiandra-ID-Infrastruktur",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2019-08-20T06:27:28Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2012-04-25T03:49:23Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://idnic.rdap.apnic.net/ip/122.200.144.143",
+      "rel": "self",
+      "href": "https://idnic.rdap.apnic.net/ip/122.200.144.0/24",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "PT QIANDRA INFORMATION TECHNOLOGY",
+        "Internet Service Provider",
+        "JAKARTA"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "administrative"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2019-08-20T06:25:35Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2008-09-04T07:45:21Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/122.200.144.143",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/AR187-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "AR187-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Anda Rivanda"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "Cyber Building 7th floor\nJl. Kuningan Barat No.8\nJakarta Selatan- Indonesia"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+62-21-70294093"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "+62-21-52905080"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "hostmaster@qiandra.co.id"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2019-08-20T06:25:34Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2008-09-04T07:50:42Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/122.200.144.143",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/SSP9-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "SSP9-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Sugiharto Susilo Putro"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "adr",
+            {
+              "label": "Wisma Pondok Indah 2, 17th floor\nJakarta -12310, Indonesia"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+62-21-75922939"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "+62-21-75922901"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "hostmaster@qiandra.net.id"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2019-08-20T06:25:35Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2011-07-27T10:14:04Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://idnic.rdap.apnic.net/ip/122.200.144.143",
+          "rel": "self",
+          "href": "https://idnic.rdap.apnic.net/entity/IRT-QIANDRA-ID",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "IRT-QIANDRA-ID",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-QIANDRA-ID"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "PT QIANDRA INFORMATION TECHNOLOGY\nISP\nJAKARTA"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "abuse@qiandra.co.id"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "abuse@qiandra.co.id"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "122.200.144.0 - 122.200.144.255",
+  "type": "ASSIGNED NON-PORTABLE",
+  "startAddress": "122.200.144.0",
+  "endAddress": "122.200.144.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "122.200.144.0",
+      "length": 24
+    }
+  ],
+  "port43": "whois.apnic.net"
+}
