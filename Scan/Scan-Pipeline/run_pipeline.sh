@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PORT="7233"
+PORT="2379"
 
-BASE_RESULTS="/mnt/umd-obj-store/Results"
+BASE_RESULTS="/mnt/volume_sfo2_01/Results_new"
 ZMAP_BASE="${BASE_RESULTS}/Zmap-Hits"
 GRPC_BASE="${BASE_RESULTS}/gRPC-Results"
 
@@ -42,7 +42,7 @@ echo "============================================================"
 
 echo "[1/7] Running zmap on port ${PORT}"
 
-sudo zmap -p "$PORT" -r 20000 \
+sudo zmap -p "$PORT" -r 25000 \
     -b "$BLOCKLIST" \
     -o "$ZMAP_OUTPUT" \
     -m "$ZMAP_METADATA"
@@ -52,7 +52,7 @@ echo "Hits: $ZMAP_OUTPUT"
 
 echo "[2/7] Running zgrab2 plaintext gRPC scan"
 
-./zgrab2/zgrab2 grpc \
+/root/gRPC-Study/zgrab2/zgrab2 grpc \
     --target-timeout 60s \
     --port "$PORT" \
     --try-v1alpha \
@@ -67,7 +67,7 @@ echo "Plaintext output: $PLAINTEXT_OUTPUT"
 
 echo "[3/7] Running zgrab2 TLS gRPC scan"
 
-./zgrab2/zgrab2 grpc \
+/root/gRPC-Study/zgrab2/zgrab2 grpc \
     --target-timeout 60s \
     --use-tls \
     --port "$PORT" \
@@ -107,16 +107,21 @@ python3 /root/gRPC-Study/Scan/Scan-Pipeline/merge_retries_03.py \
 
 echo "[6/7] 03 complete"
 
-echo "[7/7] Running 04 product-specific grpcurl requests"
+# echo "[7/7] Running 04 product-specific grpcurl requests"
 
 python3 /root/gRPC-Study/Scan/Scan-Pipeline/run_product_specific_requests_04.py \
     --port "$PORT" \
     --base-path "$GRPC_BASE" \
-    --target-product temporal \
-    --target-service WorkflowService \
-    --method-name GetClusterInfo \
+    --send-all \
+    --target-product etcd \
+    --target-service etcdserverpb.Maintenance \
+    --method-name Status \
     --import-path /root/gRPC-Study/Scan/Analysis/Products/api \
-    --proto-file temporal/api/workflowservice/v1/service.proto
+    --import-path /root/gRPC-Study/Scan/Analysis/Products/api/googleapis \
+    --import-path /root/gRPC-Study/Scan/Analysis/Products/api/grpc-gateway \
+    --proto-file etcd/api/etcdserverpb/rpc.proto
+
+
 
 echo "============================================================"
 echo "Full pipeline complete for port ${PORT}"

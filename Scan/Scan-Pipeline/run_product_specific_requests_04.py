@@ -40,6 +40,7 @@ def search_for_service_endpoints(
     target_product="temporal",
     target_service="WorkflowService",
     base_path=None,
+    send_all=False,
 ):
     base_path = Path(base_path) / str(port) 
 
@@ -69,10 +70,22 @@ def search_for_service_endpoints(
                     record_port = grpc_data.get("port", port)
 
                     attempts = grpc_data.get("result", {}).get("attempts", [])
-
+                    
                     for attempt in attempts:
                         services = attempt.get("services", [])
-
+                        grpc_status = attempt.get('grpc_status', None)
+                        grpc_message = attempt.get('grpc_message', None)
+                        if (send_all):
+                            if(grpc_status is not None or grpc_message is not None):
+                                targets.append(
+                                        {
+                                            "endpoint": f"{ip}:{record_port}",
+                                            "service": target_service,
+                                            "is_tls": is_tls,
+                                        }
+                                )
+                            break
+                            
                         for service in services:
                             if (
                                 target_service in service
@@ -125,7 +138,7 @@ def search_for_service_endpoints(
 def check_grpc_endpoints(
     targets,
     method_name,
-    import_path,
+    import_paths,
     proto_file,
     output_file,
     grpcurl_timeout_seconds=70,
@@ -139,21 +152,22 @@ def check_grpc_endpoints(
 
         method = f"{service_name}/{method_name}"
 
+
         cmd = [
             "grpcurl",
-            "-H",
-            f"user-agent: {USER_AGENT}",
-            "-connect-timeout",
-            "10",
-            "-max-time",
-            "60",
-            "-import-path",
-            import_path,
-            "-proto",
-            proto_file,
-            "-d",
-            "{}",
+            "-H", f"user-agent: {USER_AGENT}",
+            "-connect-timeout", "10",
+            "-max-time", "60",
         ]
+
+        for p in import_paths:
+            cmd.extend(["-import-path", p])
+
+        cmd.extend([
+            "-proto", proto_file,
+            "-d", "{}",
+        ])
+
 
         if is_tls:
             cmd.append("-insecure")
@@ -172,12 +186,11 @@ def check_grpc_endpoints(
 
             if proc.returncode != 0:
                 logging.error(
-                    "%s: Error for %s "
-                    "({'TLS' if is_tls else 'Plaintext'}): "
-                    "%s",
+                    "%s: Error for %s (%s): %s",
                     index,
                     endpoint,
-                    proc.stderr.strip()
+                    "TLS" if is_tls else "Plaintext",
+                    proc.stderr.strip(),
                 )
 
             grpc_results.append(
@@ -191,6 +204,8 @@ def check_grpc_endpoints(
                     "stderr": proc.stderr.strip(),
                 }
             )
+            
+            print(grpc_results[-1])
 
         except subprocess.TimeoutExpired:
             grpc_results.append(
@@ -239,7 +254,14 @@ def main():
     parser.add_argument("--target-product", default="temporal")
     parser.add_argument("--target-service", default="WorkflowService")
     parser.add_argument("--method-name", default="GetClusterInfo")
-    parser.add_argument("--import-path", default="./api")
+    parser.add_argument(
+    "--import-path",
+    action="append",
+    default=[],
+    help="Proto import path. Can be passed multiple times.",
+    )
+    parser.add_argument("--send-all", action="store_true") # if True, does not filter the reflection outputs with service name present
+                                                       # just sends the request to all grpc endpoints where grpc-status header is present 
     parser.add_argument(
         "--proto-file",
         default="temporal/api/workflowservice/v1/service.proto",
@@ -274,12 +296,13 @@ def main():
         target_product=args.target_product,
         target_service=args.target_service,
         base_path=args.base_path,
+        send_all=args.send_all
     )
 
     check_grpc_endpoints(
         targets=targets,
         method_name=args.method_name,
-        import_path=args.import_path,
+        import_paths=args.import_path if args.import_path else ["./api"],
         proto_file=args.proto_file,
         output_file=output_file,
     )
