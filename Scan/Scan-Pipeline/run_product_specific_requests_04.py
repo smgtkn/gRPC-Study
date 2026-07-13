@@ -6,6 +6,7 @@ import subprocess
 from collections import Counter
 from pathlib import Path
 import logging
+from datetime import datetime, timezone
 
 USER_AGENT = (
     "UMD-gRPC-Research "
@@ -142,6 +143,7 @@ def check_grpc_endpoints(
     proto_file,
     output_file,
     grpcurl_timeout_seconds=70,
+    rpc_input=None
 ):
     grpc_results = []
 
@@ -165,7 +167,7 @@ def check_grpc_endpoints(
 
         cmd.extend([
             "-proto", proto_file,
-            "-d", "{}",
+            "-d", rpc_input if rpc_input else "{}"  # Use provided input or default to empty JSON,
         ])
 
 
@@ -177,6 +179,7 @@ def check_grpc_endpoints(
         cmd.extend([endpoint, method])
 
         try:
+            request_timestamp = datetime.now(timezone.utc).isoformat()
             proc = subprocess.run(
                 cmd,
                 capture_output=True,
@@ -202,6 +205,7 @@ def check_grpc_endpoints(
                     "returncode": proc.returncode,
                     "stdout": proc.stdout.strip(),
                     "stderr": proc.stderr.strip(),
+                    "request_timestamp": request_timestamp,
                 }
             )
             
@@ -271,6 +275,12 @@ def main():
         default=None,
         help="Base gRPC results directory.",
     )
+    
+    parser.add_argument(
+        "--rpc-input",
+        default=None,
+        help="Input JSON for the gRPC method. If not provided, defaults to empty JSON.",
+    )
 
     args = parser.parse_args()
     output_file = Path(args.base_path) / args.port / f"{args.port}_auth_test_{args.target_product}.jsonl"
@@ -305,6 +315,7 @@ def main():
         import_paths=args.import_path if args.import_path else ["./api"],
         proto_file=args.proto_file,
         output_file=output_file,
+        rpc_input=args.rpc_input
     )
     logging.info("Product-specific gRPC requests completed")
 

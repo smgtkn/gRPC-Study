@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PORT="2379"
+PORT="8080"
 
 BASE_RESULTS="/mnt/volume_sfo2_01/Results_new"
 ZMAP_BASE="${BASE_RESULTS}/Zmap-Hits"
@@ -107,19 +107,19 @@ python3 /root/gRPC-Study/Scan/Scan-Pipeline/merge_retries_03.py \
 
 echo "[6/7] 03 complete"
 
-# echo "[7/7] Running 04 product-specific grpcurl requests"
+echo "[7/7] Running 04 product-specific grpcurl requests"
 
 python3 /root/gRPC-Study/Scan/Scan-Pipeline/run_product_specific_requests_04.py \
     --port "$PORT" \
     --base-path "$GRPC_BASE" \
-    --send-all \
-    --target-product etcd \
-    --target-service etcdserverpb.Maintenance \
-    --method-name Status \
+    --target-product rocketmq \
+    --target-service apache.rocketmq.v2.MessagingService \
+    --method-name Heartbeat \
     --import-path /root/gRPC-Study/Scan/Analysis/Products/api \
     --import-path /root/gRPC-Study/Scan/Analysis/Products/api/googleapis \
-    --import-path /root/gRPC-Study/Scan/Analysis/Products/api/grpc-gateway \
-    --proto-file etcd/api/etcdserverpb/rpc.proto
+    --import-path /root/gRPC-Study/Scan/Analysis/Products/api/rocketmq-apis \
+    --proto-file apache/rocketmq/v2/service.proto \
+   
 
 
 
@@ -130,4 +130,4 @@ echo "Zmap hits:            ${ZMAP_OUTPUT}"
 echo "Plaintext zgrab:      ${PLAINTEXT_OUTPUT}"
 echo "TLS zgrab:            ${TLS_OUTPUT}"
 echo "Port result dir:      ${GRPC_PORT_DIR}"
-echo "gRPC request output:  ${GRPC_PORT_DIR}/${PORT}_grpcurl_results_temporal.jsonl"
+echo "gRPC request output:  ${GRPC_PORT_DIR}/${PORT}_auth_test.jsonl"
