@@ -19,3 +19,4 @@ Scan/Analysis/Responsible-Disclosure/**/*.json
 Scan/Analysis/Responsible-Disclosure/**/*.csv
 Scan/Analysis/Responsible-Disclosure/**/*.txt
 *.out
+Papers/NIST/
