@@ -38,11 +38,13 @@ def setup_logging(log_file: str) -> None:
 
 def search_for_service_endpoints(
     port,
-    target_product="temporal",
-    target_service="WorkflowService",
+    target_product="",
+    target_service="",
     base_path=None,
     send_all=False,
 ):
+    if target_product == "" or target_service == "":
+        raise ValueError("Both target_product and target_service must be provided.")
     base_path = Path(base_path) / str(port) 
 
     input_files = [
@@ -86,12 +88,15 @@ def search_for_service_endpoints(
                                         }
                                 )
                             break
-                            
+                        target_product_found = False
+                        for service in services:
+                            if target_product in service.lower():
+                                target_product_found = True
+                                
                         for service in services:
                             if (
-                                target_service in service
-                                and target_product in service
-                                and ip
+                                target_service.lower() in service.lower()
+                                and ip and target_product_found
                             ):
                                 targets.append(
                                     {
@@ -164,9 +169,12 @@ def check_grpc_endpoints(
 
         for p in import_paths:
             cmd.extend(["-import-path", p])
+            
+        if proto_file:
+            cmd.extend(["-proto", proto_file])
 
         cmd.extend([
-            "-proto", proto_file,
+            
             "-d", rpc_input if rpc_input else "{}"  # Use provided input or default to empty JSON,
         ])
 
@@ -268,7 +276,7 @@ def main():
                                                        # just sends the request to all grpc endpoints where grpc-status header is present 
     parser.add_argument(
         "--proto-file",
-        default="temporal/api/workflowservice/v1/service.proto",
+        default="",
     )
     parser.add_argument(
         "--base-path",

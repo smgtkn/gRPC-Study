@@ -40,87 +40,86 @@ echo "============================================================"
 echo "Starting full gRPC pipeline for port ${PORT}"
 echo "============================================================"
 
-echo "[1/7] Running zmap on port ${PORT}"
+# echo "[1/7] Running zmap on port ${PORT}"
 
-sudo zmap -p "$PORT" -r 25000 \
-    -b "$BLOCKLIST" \
-    -o "$ZMAP_OUTPUT" \
-    -m "$ZMAP_METADATA"
+# sudo zmap -p "$PORT" -r 25000 \
+#     -b "$BLOCKLIST" \
+#     -o "$ZMAP_OUTPUT" \
+#     -m "$ZMAP_METADATA"
 
-echo "[1/7] zmap complete"
-echo "Hits: $ZMAP_OUTPUT"
+# echo "[1/7] zmap complete"
+# echo "Hits: $ZMAP_OUTPUT"
 
-echo "[2/7] Running zgrab2 plaintext gRPC scan"
+# echo "[2/7] Running zgrab2 plaintext gRPC scan"
 
-/root/gRPC-Study/zgrab2/zgrab2 grpc \
-    --target-timeout 60s \
-    --port "$PORT" \
-    --try-v1alpha \
-    --probe-describe \
-    --user-agent "$USER_AGENT" \
-    --input-file "$ZMAP_OUTPUT" \
-    --output-file "$PLAINTEXT_OUTPUT" \
-    --metadata-file "$ZGRAB_METADATA_PLAIN"
+# /root/gRPC-Study/zgrab2/zgrab2 grpc \
+#     --target-timeout 60s \
+#     --port "$PORT" \
+#     --try-v1alpha \
+#     --probe-describe \
+#     --user-agent "$USER_AGENT" \
+#     --input-file "$ZMAP_OUTPUT" \
+#     --output-file "$PLAINTEXT_OUTPUT" \
+#     --metadata-file "$ZGRAB_METADATA_PLAIN"
 
-echo "[2/7] plaintext zgrab2 complete"
-echo "Plaintext output: $PLAINTEXT_OUTPUT"
+# echo "[2/7] plaintext zgrab2 complete"
+# echo "Plaintext output: $PLAINTEXT_OUTPUT"
 
-echo "[3/7] Running zgrab2 TLS gRPC scan"
+# echo "[3/7] Running zgrab2 TLS gRPC scan"
 
-/root/gRPC-Study/zgrab2/zgrab2 grpc \
-    --target-timeout 60s \
-    --use-tls \
-    --port "$PORT" \
-    --try-v1alpha \
-    --probe-describe \
-    --user-agent "$USER_AGENT" \
-    --input-file "$ZMAP_OUTPUT" \
-    --output-file "$TLS_OUTPUT" \
-    --metadata-file "$ZGRAB_METADATA_TLS"
+# /root/gRPC-Study/zgrab2/zgrab2 grpc \
+#     --target-timeout 60s \
+#     --use-tls \
+#     --port "$PORT" \
+#     --try-v1alpha \
+#     --probe-describe \
+#     --user-agent "$USER_AGENT" \
+#     --input-file "$ZMAP_OUTPUT" \
+#     --output-file "$TLS_OUTPUT" \
+#     --metadata-file "$ZGRAB_METADATA_TLS"
 
-echo "[3/7] TLS zgrab2 complete"
-echo "TLS output: $TLS_OUTPUT"
+# echo "[3/7] TLS zgrab2 complete"
+# echo "TLS output: $TLS_OUTPUT"
 
-echo "[4/7] Running 01 retry_grpc_describe"
+# echo "[4/7] Running 01 retry_grpc_describe"
 
-python3 /root/gRPC-Study/Scan/Scan-Pipeline/retry_grpc_describe_01.py \
-    --port "$PORT" \
-    --base-path "$GRPC_BASE" \
-    --timeout 50
+# python3 /root/gRPC-Study/Scan/Scan-Pipeline/retry_grpc_describe_01.py \
+#     --port "$PORT" \
+#     --base-path "$GRPC_BASE" \
+#     --timeout 50
 
-echo "[4/7] 01 complete"
+# echo "[4/7] 01 complete"
 
-echo "[5/7] Running 02 filter_errors"
+# echo "[5/7] Running 02 filter_errors"
 
-python3 /root/gRPC-Study/Scan/Scan-Pipeline/filter_errors_02.py \
-    --port "$PORT" \
-    --base-path "$GRPC_BASE"
+# python3 /root/gRPC-Study/Scan/Scan-Pipeline/filter_errors_02.py \
+#     --port "$PORT" \
+#     --base-path "$GRPC_BASE"
 
-echo "[5/7] 02 complete"
+# echo "[5/7] 02 complete"
 
-echo "[6/7] Running 03 merge_retries"
+# echo "[6/7] Running 03 merge_retries"
 
-python3 /root/gRPC-Study/Scan/Scan-Pipeline/merge_retries_03.py \
-    --port "$PORT" \
-    --base-path "$GRPC_BASE" \
-    --mode both
+# python3 /root/gRPC-Study/Scan/Scan-Pipeline/merge_retries_03.py \
+#     --port "$PORT" \
+#     --base-path "$GRPC_BASE" \
+#     --mode both
 
-echo "[6/7] 03 complete"
+# echo "[6/7] 03 complete"
 
 echo "[7/7] Running 04 product-specific grpcurl requests"
 
 python3 /root/gRPC-Study/Scan/Scan-Pipeline/run_product_specific_requests_04.py \
     --port "$PORT" \
     --base-path "$GRPC_BASE" \
-    --target-product rocketmq \
-    --target-service apache.rocketmq.v2.MessagingService \
-    --method-name Heartbeat \
-    --import-path /root/gRPC-Study/Scan/Analysis/Products/api \
+    --target-product gnoi \
+    --target-service  gnoi.system.System \
+    --method-name Time \
     --import-path /root/gRPC-Study/Scan/Analysis/Products/api/googleapis \
-    --import-path /root/gRPC-Study/Scan/Analysis/Products/api/rocketmq-apis \
-    --proto-file apache/rocketmq/v2/service.proto \
-   
+    --proto-file github.com/openconfig/gnoi/system/system.proto\
+    --import-path /root/gRPC-Study/Scan/Analysis/Products/api   
 
+   
 
 
 echo "============================================================"
