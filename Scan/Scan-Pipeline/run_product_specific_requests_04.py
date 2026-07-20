@@ -42,6 +42,7 @@ def search_for_service_endpoints(
     target_service="",
     base_path=None,
     send_all=False,
+    no_filter_by_product_name=False
 ):
     if target_product == "" or target_service == "":
         raise ValueError("Both target_product and target_service must be provided.")
@@ -89,10 +90,12 @@ def search_for_service_endpoints(
                                 )
                             break
                         target_product_found = False
+                        
                         for service in services:
                             if target_product in service.lower():
                                 target_product_found = True
-                                
+                        if no_filter_by_product_name:
+                            target_product_found = True       
                         for service in services:
                             if (
                                 target_service.lower() in service.lower()
@@ -289,6 +292,9 @@ def main():
         default=None,
         help="Input JSON for the gRPC method. If not provided, defaults to empty JSON.",
     )
+    
+    parser.add_argument( "--no-filter-by-product-name", action="store_true", help="If set, do not filter the reflection outputs by product name."
+    )
 
     args = parser.parse_args()
     output_file = Path(args.base_path) / args.port / f"{args.port}_auth_test_{args.target_product}.jsonl"
@@ -314,7 +320,8 @@ def main():
         target_product=args.target_product,
         target_service=args.target_service,
         base_path=args.base_path,
-        send_all=args.send_all
+        send_all=args.send_all,
+        no_filter_by_product_name=args.no_filter_by_product_name
     )
 
     check_grpc_endpoints(

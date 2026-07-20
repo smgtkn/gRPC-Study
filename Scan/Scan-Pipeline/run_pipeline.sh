@@ -107,19 +107,20 @@ echo "============================================================"
 
 # echo "[6/7] 03 complete"
 
-echo "[7/7] Running 04 product-specific grpcurl requests"
+# echo "[7/7] Running 04 product-specific grpcurl requests"
 
 python3 /root/gRPC-Study/Scan/Scan-Pipeline/run_product_specific_requests_04.py \
     --port "$PORT" \
     --base-path "$GRPC_BASE" \
-    --target-product gnoi \
-    --target-service  gnoi.system.System \
-    --method-name Time \
-    --import-path /root/gRPC-Study/Scan/Analysis/Products/api/googleapis \
-    --proto-file github.com/openconfig/gnoi/system/system.proto\
-    --import-path /root/gRPC-Study/Scan/Analysis/Products/api   
+    --target-product bytebase \
+    --target-service   bytebase.v1.UserService \
+    --method-name GetCurrentUser \
+    # --import-path "/root/gRPC-Study/Scan/Analysis/Products/api" \
+    # --proto-file  bytebase/proto/v1/v1/user_service.proto 
+    # --no-filter-by-product-name
 
-   
+
+
 
 
 echo "============================================================"
