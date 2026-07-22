@@ -132,5 +132,19 @@
     }
   },
   "test_target": "81.88.19.188:50051"
-}
+},
+
+"authzed": {
+  "product": "authzed",
+  "service_match": "authzed.api.v1.SchemaService",
+  "method": "ReflectSchema",
+  "proto": "/authzed/api/v1/schema_service.proto",
+  "import_paths": [
+    "/root/gRPC-Study/Scan/Analysis/Products/api/authzed/api",
+  ],
+  "data": {},
+  "test_target": "142.93.35.28:50051"
+},
+
+
 }
