@@ -67,8 +67,8 @@ def filter_grpc_results(input_file, output_file):
                 has_grpc_data = (
                     a.get("services") or
                     a.get("service_descriptions") or
-                    a.get("http_status") or
-                    a.get("grpc_status") == 0 or
+                    # a.get("http_status") or
+                    a.get("grpc_status") or
                     a.get("grpc_message") 
                 )
 
