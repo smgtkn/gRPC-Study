@@ -134,8 +134,8 @@
   "test_target": "81.88.19.188:50051"
 },
 
-"authzed": {
-  "product": "authzed",
+"spicedb-authzed": {
+  "product": "spicedb-authzed",
   "service_match": "authzed.api.v1.SchemaService",
   "method": "ReflectSchema",
   "proto": "/authzed/api/v1/schema_service.proto",

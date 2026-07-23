@@ -1,0 +1,368 @@
+[
+  {
+    "product": "temporal",
+    "proto_repo": "https://github.com/temporalio/api",
+    "signature": {
+      "temporal.api.operatorservice.v1.OperatorService": [
+        "AddOrUpdateRemoteCluster",
+        "AddSearchAttributes",
+        "CreateNexusEndpoint",
+        "DeleteNamespace",
+        "DeleteNexusEndpoint",
+        "GetNexusEndpoint",
+        "ListClusters",
+        "ListNexusEndpoints",
+        "ListSearchAttributes",
+        "RemoveRemoteCluster",
+        "RemoveSearchAttributes",
+        "UpdateNexusEndpoint"
+      ],
+      "temporal.api.workflowservice.v1.WorkflowService": [
+        "CountActivityExecutions",
+        "CountNexusOperationExecutions",
+        "CountSchedules",
+        "CountWorkers",
+        "CountWorkflowExecutions",
+        "CreateSchedule",
+        "CreateWorkerDeployment",
+        "CreateWorkerDeploymentVersion",
+        "CreateWorkflowRule",
+        "DeleteActivityExecution",
+        "DeleteNexusOperationExecution",
+        "DeleteSchedule",
+        "DeleteWorkerDeployment",
+        "DeleteWorkerDeploymentVersion",
+        "DeleteWorkflowExecution",
+        "DeleteWorkflowRule",
+        "DeprecateNamespace",
+        "DescribeActivityExecution",
+        "DescribeBatchOperation",
+        "DescribeDeployment",
+        "DescribeNamespace",
+        "DescribeNexusOperationExecution",
+        "DescribeSchedule",
+        "DescribeTaskQueue",
+        "DescribeWorker",
+        "DescribeWorkerDeployment",
+        "DescribeWorkerDeploymentVersion",
+        "DescribeWorkflowExecution",
+        "DescribeWorkflowRule",
+        "ExecuteMultiOperation",
+        "FetchWorkerConfig",
+        "GetClusterInfo",
+        "GetCurrentDeployment",
+        "GetDeploymentReachability",
+        "GetSearchAttributes",
+        "GetSystemInfo",
+        "GetWorkerBuildIdCompatibility",
+        "GetWorkerTaskReachability",
+        "GetWorkerVersioningRules",
+        "GetWorkflowExecutionHistory",
+        "GetWorkflowExecutionHistoryReverse",
+        "ListActivityExecutions",
+        "ListArchivedWorkflowExecutions",
+        "ListBatchOperations",
+        "ListClosedWorkflowExecutions",
+        "ListDeployments",
+        "ListNamespaces",
+        "ListNexusOperationExecutions",
+        "ListOpenWorkflowExecutions",
+        "ListScheduleMatchingTimes",
+        "ListSchedules",
+        "ListTaskQueuePartitions",
+        "ListWorkerDeployments",
+        "ListWorkers",
+        "ListWorkflowExecutions",
+        "ListWorkflowRules",
+        "PatchSchedule",
+        "PauseActivity",
+        "PauseActivityExecution",
+        "PauseWorkflowExecution",
+        "PollActivityExecution",
+        "PollActivityTaskQueue",
+        "PollNexusOperationExecution",
+        "PollNexusTaskQueue",
+        "PollWorkflowExecutionUpdate",
+        "PollWorkflowTaskQueue",
+        "QueryWorkflow",
+        "RecordActivityTaskHeartbeat",
+        "RecordActivityTaskHeartbeatById",
+        "RecordWorkerHeartbeat",
+        "RegisterNamespace",
+        "RequestCancelActivityExecution",
+        "RequestCancelNexusOperationExecution",
+        "RequestCancelWorkflowExecution",
+        "ResetActivity",
+        "ResetActivityExecution",
+        "ResetStickyTaskQueue",
+        "ResetWorkflowExecution",
+        "RespondActivityTaskCanceled",
+        "RespondActivityTaskCanceledById",
+        "RespondActivityTaskCompleted",
+        "RespondActivityTaskCompletedById",
+        "RespondActivityTaskFailed",
+        "RespondActivityTaskFailedById",
+        "RespondNexusTaskCompleted",
+        "RespondNexusTaskFailed",
+        "RespondQueryTaskCompleted",
+        "RespondWorkflowTaskCompleted",
+        "RespondWorkflowTaskFailed",
+        "ScanWorkflowExecutions",
+        "SetCurrentDeployment",
+        "SetWorkerDeploymentCurrentVersion",
+        "SetWorkerDeploymentManager",
+        "SetWorkerDeploymentRampingVersion",
+        "ShutdownWorker",
+        "SignalWithStartWorkflowExecution",
+        "SignalWorkflowExecution",
+        "StartActivityExecution",
+        "StartBatchOperation",
+        "StartNexusOperationExecution",
+        "StartWorkflowExecution",
+        "StopBatchOperation",
+        "TerminateActivityExecution",
+        "TerminateNexusOperationExecution",
+        "TerminateWorkflowExecution",
+        "TriggerWorkflowRule",
+        "UnpauseActivity",
+        "UnpauseActivityExecution",
+        "UnpauseWorkflowExecution",
+        "UpdateActivityExecutionOptions",
+        "UpdateActivityOptions",
+        "UpdateNamespace",
+        "UpdateSchedule",
+        "UpdateTaskQueueConfig",
+        "UpdateWorkerBuildIdCompatibility",
+        "UpdateWorkerConfig",
+        "UpdateWorkerDeploymentVersionComputeConfig",
+        "UpdateWorkerDeploymentVersionMetadata",
+        "UpdateWorkerVersioningRules",
+        "UpdateWorkflowExecution",
+        "UpdateWorkflowExecutionOptions",
+        "ValidateWorkerDeploymentVersionComputeConfig"
+      ]
+    }
+  },
+  {
+    "product": "envoy-ext-processor",
+    "proto_repo": "https://github.com/envoyproxy/envoy",
+    "signature": {
+      "envoy.service.ext_proc.v3.ExternalProcessor": [
+        "Process"
+      ]
+    }
+  },
+  {
+    "product": "xray",
+    "proto_repo": "https://github.com/XTLS/Xray-core",
+    "signature": {
+      "xray.app.log.command.LoggerService": [
+        "RestartLogger"
+      ],
+      "xray.core.app.observatory.command.ObservatoryService": [
+        "GetOutboundStatus"
+      ],
+      "xray.app.proxyman.command.HandlerService": [
+        "AddInbound",
+        "AddOutbound",
+        "AlterInbound",
+        "AlterOutbound",
+        "GetInboundUsers",
+        "GetInboundUsersCount",
+        "ListInbounds",
+        "ListOutbounds",
+        "RemoveInbound",
+        "RemoveOutbound"
+      ],
+      "xray.app.router.command.RoutingService": [
+        "AddRule",
+        "GetBalancerInfo",
+        "ListRule",
+        "OverrideBalancerTarget",
+        "RemoveRule",
+        "SubscribeRoutingStats",
+        "TestRoute"
+      ],
+      "xray.app.stats.command.StatsService": [
+        "GetAllOnlineUsers",
+        "GetStats",
+        "GetStatsOnline",
+        "GetStatsOnlineIpList",
+        "GetSysStats",
+        "GetUsersStats",
+        "QueryStats"
+      ],
+      "xray.transport.internet.grpc.encoding.GRPCService": [
+        "Tun",
+        "TunMulti"
+      ]
+    }
+  },
+  {
+    "product": "v2ray",
+    "proto_repo": "https://github.com/v2fly/v2ray-core",
+    "signature": {
+      "v2ray.core.app.instman.command.InstanceManagementService": [
+        "AddInstance",
+        "ListInstance",
+        "StartInstance"
+      ],
+      "v2ray.core.app.log.command.LoggerService": [
+        "FollowLog",
+        "RestartLogger"
+      ],
+      "v2ray.core.app.observatory.command.ObservatoryService": [
+        "GetOutboundStatus"
+      ],
+      "v2ray.core.app.proxyman.command.HandlerService": [
+        "AddInbound",
+        "AddOutbound",
+        "AlterInbound",
+        "AlterOutbound",
+        "RemoveInbound",
+        "RemoveOutbound"
+      ],
+      "v2ray.core.app.router.command.RoutingService": [
+        "GetBalancerInfo",
+        "OverrideBalancerTarget",
+        "SubscribeRoutingStats",
+        "TestRoute"
+      ],
+      "v2ray.core.app.stats.command.StatsService": [
+        "GetStats",
+        "GetSysStats",
+        "QueryStats"
+      ],
+      "v2ray.core.app.subscription.subscriptionmanager.command.SubscriptionManagerService": [
+        "AddTrackedSubscription",
+        "GetTrackedSubscriptionStatus",
+        "ListTrackedSubscription",
+        "RemoveTrackedSubscription",
+        "UpdateTrackedSubscription"
+      ],
+      "v2ray.core.transport.internet.grpc.encoding.GunService": [
+        "Tun"
+      ]
+    }
+  },
+  {
+    "product": "nvidia-riva",
+    "proto_repo": "https://github.com/nvidia-riva/common",
+    "signature": {
+      "grpc.health.v1.Health": [
+        "Check",
+        "Watch"
+      ],
+      "nvidia.riva.asr.RivaSpeechRecognition": [
+        "GetRivaSpeechRecognitionConfig",
+        "Recognize",
+        "StreamingRecognize"
+      ],
+      "nvidia.riva.nlp.RivaLanguageUnderstanding": [
+        "AnalyzeEntities",
+        "AnalyzeIntent",
+        "ClassifyText",
+        "ClassifyTokens",
+        "GetRivaNLPConfig",
+        "NaturalQuery",
+        "PunctuateText",
+        "TransformText"
+      ],
+      "nvidia.riva.tts.RivaSpeechSynthesis": [
+        "GetRivaSynthesisConfig",
+        "Synthesize",
+        "SynthesizeOnline"
+      ],
+      "nvidia.riva.nmt.RivaTranslation": [
+        "ListSupportedLanguagePairs",
+        "StreamingTranslateSpeechToSpeech",
+        "StreamingTranslateSpeechToText",
+        "TranslateText"
+      ]
+    }
+  },
+  {
+    "product": "0g-storage-node",
+    "proto_repo": "https://github.com/0gfoundation/0g-storage-node",
+    "signature": {
+      "zgs_grpc.ZgsGrpcService": [
+        "Ping",
+        "UploadSegmentsByTxSeq"
+      ]
+    }
+  },
+  {
+    "product": "opentelemetry",
+    "proto_repo": "https://github.com/open-telemetry/opentelemetry-proto",
+    "signature": {
+      "opentelemetry.proto.collector.logs.v1.LogsService": [
+        "Export"
+      ],
+      "opentelemetry.proto.collector.metrics.v1.MetricsService": [
+        "Export"
+      ],
+      "opentelemetry.proto.collector.profiles.v1development.ProfilesService": [
+        "Export"
+      ],
+      "opentelemetry.proto.collector.trace.v1.TraceService": [
+        "Export"
+      ]
+    }
+  },
+  {
+    "product": "dolt",
+    "proto_repo": "https://github.com/dolthub/dolt",
+    "signature": {
+      "dolt.services.remotesapi.v1alpha1.ChunkStoreService": [
+        "AddTableFiles",
+        "Commit",
+        "GetDownloadLocations",
+        "GetRepoMetadata",
+        "GetUploadLocations",
+        "HasChunks",
+        "ListTableFiles",
+        "Rebase",
+        "RefreshTableFileUrl",
+        "Root",
+        "StreamChunkLocations",
+        "StreamDownloadLocations"
+      ],
+      "dolt.services.remotesapi.v1alpha1.CredentialsService": [
+        "WhoAmI"
+      ],
+      "dolt.services.replicationapi.v1alpha1.ReplicationService": [
+        "DropDatabase",
+        "UpdateBranchControl",
+        "UpdateUsersAndGrants"
+      ]
+    }
+  },
+  {
+    "product": "envoy-ads",
+    "proto_repo": "https://github.com/envoyproxy/data-plane-api",
+    "signature": {
+      "envoy.service.discovery.v2.AggregatedDiscoveryService": [
+        "DeltaAggregatedResources",
+        "StreamAggregatedResources"
+      ],
+      "envoy.service.discovery.v2.HealthDiscoveryService": [
+        "FetchHealthCheck",
+        "StreamHealthCheck"
+      ],
+      "envoy.service.discovery.v2.RuntimeDiscoveryService": [
+        "DeltaRuntime",
+        "FetchRuntime",
+        "StreamRuntime"
+      ],
+      "envoy.service.discovery.v2.SecretDiscoveryService": [
+        "DeltaSecrets",
+        "FetchSecrets",
+        "StreamSecrets"
+      ],
+      "envoy.service.discovery.v3.AggregatedDiscoveryService": [
+        "DeltaAggregatedResources",
+        "StreamAggregatedResources"
+      ]
+    }
+  }
+]
