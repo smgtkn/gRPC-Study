@@ -134,8 +134,8 @@
   "test_target": "81.88.19.188:50051"
 },
 
-"spicedb-authzed": {
-  "product": "spicedb-authzed",
+"authzed-spicedb": {
+  "product": "authzed-spicedb",
   "service_match": "authzed.api.v1.SchemaService",
   "method": "ReflectSchema",
   "proto": "/authzed/api/v1/schema_service.proto",
@@ -146,5 +146,16 @@
   "test_target": "142.93.35.28:50051"
 },
 
+"openfga": {
+  "product": "openfga",
+  "service_match": "grpc.health.v1.Health",
+  "method": "Check",
+  "proto": "/openfga/api/v1/openfga_service.proto",
+  "import_paths": [
+    "/root/gRPC-Study/Scan/Analysis/Products/api/openfga/api",
+  ],
+  "data": {},
+  "test_target": ""
 
-}
+
+}} 
