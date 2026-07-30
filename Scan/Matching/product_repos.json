@@ -3,8 +3,9 @@
     {"product": "temporal", "proto_repo": "https://github.com/temporalio/api" , "proto_paths": ["temporal/api/"] },
     {"product": "chirpstack", "proto_repo": "https://github.com/chirpstack/chirpstack" , "proto_paths": ["api/proto/api"] },
     {"product": "redpanda", "proto_repo": "https://github.com/redpanda-data/console" , "proto_paths": ["proto/redpanda/api"] },
-    {"product": "sonic", "proto_repo": "https://github.com/sonic-net/sonic-gnmi" , "proto_paths":["proto/gnmi/", "proto/gnoi/"] },
+    {"product": "sonic", "proto_repo": "https://github.com/sonic-net/sonic-gnmi" , "proto_paths":[""] },
     {"product": "gnmi-unknown", "proto_repo": "https://github.com/openconfig/gnmi" , "proto_paths": ["proto/gnmi/"] },
+    {"product": "gnoi-unknown", "proto_repo": "https://github.com/openconfig/gnoi" , "proto_paths": [""] },
     {"product": "zitadel", "proto_repo": "https://github.com/zitadel/zitadel" , "proto_paths": ["proto/zitadel/"] },
     {"product": "xray", "proto_repo": "https://github.com/XTLS/Xray-core" , "proto_paths": ["app/", "common/", "transport/"] },
     {"product": "v2ray", "proto_repo": "https://github.com/v2fly/v2ray-core" , "proto_paths": ["app/", "common/", "transport/"] },
@@ -33,7 +34,7 @@
     {"product": "greenfield", "proto_repo": "https://github.com/bnb-chain/greenfield", "proto_paths": ["proto/greenfield/"]},
     {"product": "allora-chain", "proto_repo": "https://github.com/allora-network/allora-chain", "proto_paths": ["x/"]},
     {"product": "cilium", "proto_repo": "https://github.com/cilium/cilium", "proto_paths": ["api/v1/","pkg/hubble/api/"]},
-    {"product": "open-tofino", "proto_repo": "https://github.com/barefootnetworks/open-tofino", "proto_paths": [""]},
+    {"product": "barefoot-runtime-interface", "proto_repo": "https://github.com/barefootnetworks/open-tofino", "proto_paths": [""]},
     {"product": "memos", "proto_repo": "https://github.com/usememos/memos", "proto_paths": ["proto/"]},
     {"product": "thanos", "proto_repo": "https://github.com/thanos-io/thanos", "proto_paths": [""]}
 

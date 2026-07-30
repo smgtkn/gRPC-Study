@@ -1,0 +1,28 @@
+{
+  "gnoi-unknown": {
+    "product": "gnoi-unknown",
+    "service_match": "gnoi.system.System",
+    "method": "Time",
+    "proto": "github.com/openconfig/gnoi/system/system.proto",
+    "import_paths": [
+      "/root/gRPC-Study/Scan/Analysis/Products/api",
+      "/root/gRPC-Study/Scan/Analysis/Products/api/googleapis"
+    ],
+    "data": {},
+    "test_target": "216.241.165.163:8080",
+    "priority": 1
+  
+  },
+
+  "gnmi-unknown": {
+  "product": "gnmi-unknown",
+  "service_match": "gnmi.gNMI",
+  "method": "Capabilities",
+  "proto": "github.com/openconfig/gnmi/proto/gnmi/gnmi.proto",
+  "import_paths": [
+    "/root/gRPC-Study/Scan/Analysis/Products/api/gnmi-protos"
+  ],
+  "test_target": "112.102.55.195:50051",
+  "priority": 1
+},
+}

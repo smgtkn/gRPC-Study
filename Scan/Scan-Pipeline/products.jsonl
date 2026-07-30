@@ -9,8 +9,8 @@
       "/root/gRPC-Study/Scan/Analysis/Products/api/googleapis"
     ],
     "data": {},
-    "test_target": "162.245.238.58:7233"
-
+    "test_target": "162.245.238.58:7233",
+    "priority": 2
   },
 
   "etcd": {
@@ -23,8 +23,9 @@
       "/root/gRPC-Study/Scan/Analysis/Products/api/googleapis",
       "/root/gRPC-Study/Scan/Analysis/Products/api/grpc-gateway"
     ],
-    "data": {"key":"doesnotexist5gLf2o9"},
-    "test_target" :"134.6.160.178:2379"
+    "data": {"key":"ZG9lc25vdGV4aXN0NWdMZjJvOQ=="},
+    "test_target" :"134.6.160.178:2379",
+    "priority": 2
   },
 
   "rocketmq": {
@@ -38,7 +39,8 @@
       "/root/gRPC-Study/Scan/Analysis/Products/api/rocketmq-apis"
     ],
     "data": {},
-    "test_target": "172.245.209.49:8080"
+    "test_target": "172.245.209.49:8080",
+    "priority": 2
 
   },
 
@@ -48,23 +50,28 @@
     "method": "GetVersion",
     "proto": "api/internal.proto",
     "import_paths": [
-            "/root/gRPC-Study/Scan/Analysis/Products/api"
+      "/root/gRPC-Study/Scan/Analysis/Products/api",
       "/root/gRPC-Study/Scan/Analysis/Products/api/chirpstack/api/proto"
     ],
     "request": {},
-    "test_target": "62.72.43.253:8080"
+    "test_target": "62.72.43.253:8080",
+    "priority": 2
   },
 
   "redpanda": {
     "product": "redpanda",
     "service_match": "ClusterStatusService",
     "method": "GetConsoleInfo",
-    "proto": "console.proto",
+    "proto": "redpanda/api/console/v1alpha1/cluster_status.proto",
     "import_paths": [
-      "api/redpanda"
+
+      "/root/gRPC-Study/Scan/Analysis/Products/api/console/proto",
+      "/root/gRPC-Study/Scan/Analysis/Products/api/googleapis"
+
     ],
     "data": {},
-    "test_target":"43.99.108.36:8080"
+    "test_target":"3.109.24.48:8080",
+    "priority": 2
   },
   "sonic":{  
   "product": "sonic",
@@ -76,21 +83,23 @@
     "/root/gRPC-Study/Scan/Analysis/Products/api/googleapis"
   ],
   "data": {},
-  "test_target": "12.32.117.136:8080"
+  "test_target": "12.32.117.136:8080",
+  "priority": 2
   } ,
 
  
   "discopanel": {
     "product": "discopanel",
     "service_match": "discopanel.v1.AuthService",
-    "method": "GetAuthStatus",
+    "method": "GetCurrentUser",
     "proto": "discopanel/v1/auth.proto",
     "import_paths": [
       "/root/gRPC-Study/Scan/Analysis/Products/api/discopanel/proto",
       "/root/gRPC-Study/Scan/Analysis/Products/api"
     ],
     "request": {},
-    "test_target": "152.67.61.253:8080"
+    "test_target": "173.212.207.147:8080",
+    "priority": 2
   },
 
 
@@ -98,32 +107,21 @@
   "product": "bytebase",
   "service_match": "bytebase.v1.UserService",
   "method": "GetCurrentUser",
-  // "proto":"bytebase/proto/v1/v1/user_service.proto",
+  "proto": "",
   "import_paths": [
+  ],
+  "data": {},
+  "test_target": "188.239.17.41:8080",
+  "priority": 2
+},
 
-    // "/root/gRPC-Study/Scan/Analysis/Products/api"
-  ],
-  "data": {},
-  "test_target": "188.239.17.41:8080"
-},
-"gnmi": {
-   "product": "gnmi-unknown",
-  "service_match": "gnmi.gNMI",
-  "method": "Capabilities",
-  "proto": "/dolt/services/remotesapi/v1alpha1/chunkstore.proto",
-  "import_paths": [
-    "/root/gRPC-Study/Scan/Analysis/Products/api/dolt/proto",
-  ],
-  "data": {},
-  "test_target": 
-},
 "dolt": {
   "product": "dolt",
   "service_match": "dolt.services.remotesapi.v1alpha1.ChunkStoreService",
   "method": "GetRepoMetadata",
-  "proto": "/dolt/services/remotesapi/v1alpha1/chunkstore.proto",
+  "proto": "dolt/proto/dolt/services/remotesapi/v1alpha1/chunkstore.proto",
   "import_paths": [
-    "/root/gRPC-Study/Scan/Analysis/Products/api/dolt/proto",
+    "/root/gRPC-Study/Scan/Analysis/Products/api"
   ],
   "data": {
     "repo_id": {
@@ -131,31 +129,95 @@
       "repo_name": "doesnotexist5gLf2o9"
     }
   },
-  "test_target": "81.88.19.188:50051"
+  "test_target": "81.88.19.188:50051",
+  "priority": 2
 },
 
 "authzed-spicedb": {
   "product": "authzed-spicedb",
   "service_match": "authzed.api.v1.SchemaService",
   "method": "ReflectSchema",
-  "proto": "/authzed/api/v1/schema_service.proto",
+  "proto": "",
   "import_paths": [
-    "/root/gRPC-Study/Scan/Analysis/Products/api/authzed/api",
   ],
   "data": {},
-  "test_target": "142.93.35.28:50051"
+  "test_target": "142.93.35.28:50051",
+  "priority": 2
 },
 
 "openfga": {
   "product": "openfga",
   "service_match": "grpc.health.v1.Health",
   "method": "Check",
-  "proto": "/openfga/api/v1/openfga_service.proto",
+  "proto": "grpc-proto/grpc/health/v1/health.proto",
   "import_paths": [
-    "/root/gRPC-Study/Scan/Analysis/Products/api/openfga/api",
+    "/root/gRPC-Study/Scan/Analysis/Products/api"
   ],
   "data": {},
-  "test_target": ""
+  "test_target": "4.213.210.150:8081",
+  "priority": 2
+},
+
+"coralogix": {
+  "product": "coralogix",
+  "service_match": "com.coralogix.platform.test.EchoService",
+  "method": "Echo",
+  "proto": "",
+  "import_paths": [
+  ],
+  "data": {},
+  "test_target": "13.53.114.41:9090",
+  "priority": 2
+}, 
+"thanos":{
+  "product": "thanos",
+  "service_match": "thanos.info.Info",
+  "method": "Info",
+  "proto": "info/infopb/rpc.proto",
+  "import_paths": ["/root/gRPC-Study/Scan/Analysis/Products/api/protobuf" ,
+    "/root/gRPC-Study/Scan/Analysis/Products/api/thanos/pkg"
+  ],
+  "data": {},
+  "test_target": "54.228.69.181:80", 
+  "priority": 2
+
+},
+
+"barefoot-runtime-interface": {
+  "product": "barefoot-runtime-interface",
+  "service_match": "bfrt_proto.BfRuntime",
+  "method": "GetForwardingPipelineConfig",
+  "proto": "pkgsrc/bf-drivers/src/bf_rt/proto/bfruntime.proto",
+  "import_paths": [ "/root/gRPC-Study/Scan/Analysis/Products/api/googleapis",
+  "/root/gRPC-Study/Scan/Analysis/Products/api/open-p4studio/"
+ ],
+  "data": {},
+  "test_target": "180.153.193.7:50052",
+  "priority": 2
+
+},
+"argocd": {
+  "product": "argocd",
+  "service_match": "grpc.reflection.v1.ServerReflection",
+  "method": "ServerReflectionInfo",
+  "proto": "",
+  "import_paths": [],
+  "data": {},
+  "test_target": "146.148.42.200:443",
+  "priority": 2
+
+},
+
+"nvidia-riva": {
+  "product": "nvidia-riva",
+  "service_match": "grpc.reflection.v1alpha.ServerReflection",
+  "method": "ServerReflectionInfo",
+  "proto": "",
+  "import_paths": [],
+  "data": {},
+  "test_target": "3.125.205.239:50051" ,
+  "priority": 2
+}
 
 
-}} 
+}

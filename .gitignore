@@ -20,3 +20,6 @@ Scan/Analysis/Responsible-Disclosure/**/*.csv
 Scan/Analysis/Responsible-Disclosure/**/*.txt
 *.out
 Papers/NIST/
+Scan/Matching/grpc_dictionary.json
+Scan/Matching/matches.jsonl
+
