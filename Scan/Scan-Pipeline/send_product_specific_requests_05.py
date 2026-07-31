@@ -51,7 +51,7 @@ def setup_logging(log_file: str) -> None:
 def send_product_specific_request(rpc_dict, entry, port):
     ip_coverage = entry.get("total_ip_coverage", 0)
 
-    if ip_coverage < 0.8:
+    if ip_coverage < 1:
         return None
 
     matches = entry.get("matches", [])
@@ -77,6 +77,8 @@ def send_product_specific_request(rpc_dict, entry, port):
         endpoint = f"{endpoint}:{port}"
 
     method = f'{highest["service_match"]}/{highest["method"]}'
+    # #TESTTT
+    # return {"product": highest["product"]}
 
     cmd = [
         "grpcurl",

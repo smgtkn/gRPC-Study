@@ -7711,7 +7711,42 @@
         "ImageDefault",
         "ImageInstall",
         "ImageRemove",
-        "ShowTechsupport"
+        "ShowTechsupport",
+        "ClearAuditLog", 
+        "GetAuditLog", 
+        "Sum", 
+        "Authenticate", 
+        "Refresh", 
+        "VlanReplace"
+      ],
+       "gnoi.file.File": [
+        "Get",
+        "Put",
+        "Remove",
+        "Stat",
+        "TransferToRemote"
+      ],
+       "gnoi.system.System": [
+        "CancelReboot",
+        "KillProcess",
+        "Ping",
+        "Reboot",
+        "RebootStatus",
+        "SetPackage",
+        "SwitchControlProcessor",
+        "Time",
+        "Traceroute"
+      ],
+      "gnoi.os.OS": [
+        "Activate",
+        "Install",
+        "Verify"
+      ],
+       "gnmi.gNMI": [
+        "Capabilities",
+        "Get",
+        "Set",
+        "Subscribe"
       ]
     }
   },
@@ -7920,6 +7955,259 @@
         "SetForwardingPipelineConfig",
         "StreamChannel",
         "Write"
+      ]
+    }
+  },
+  {
+    "product": "nos-management-telemetry",
+    "signature": {
+      "arp_event.arp_eventService": [
+        "SubscribeArpTableEvent",
+        "SubscribeEventStream"
+      ],
+      "buffermonitor.BufferMonitorService": [
+        "GetJsonBufferMonitorBoardConfigurations",
+        "GetJsonBufferMonitorBoardQueConfigurations",
+        "GetJsonBufferMonitorGlobalConfigurations",
+        "GetJsonBufferMonitorPortQueConfigurations",
+        "GetJsonBufferMonitorStatistics",
+        "SubscribeBoardOverrunEvent",
+        "SubscribeEventStream",
+        "SubscribePortQueDropEvent",
+        "SubscribePortQueOverrunEvent"
+      ],
+      "device.DeviceService": [
+        "GetJsonDeviceBase",
+        "GetJsonDevicePhysicalEntities"
+      ],
+      "ifmgr.IfmgrService": [
+        "GetJsonIfmgrInterfaces",
+        "GetJsonIfmgrTypeCapabilities",
+        "SubscribeEventStream",
+        "SubscribeInterfaceBandWidthEvent",
+        "SubscribeInterfaceEvent",
+        "SubscribeInterfaceSpeedEvent"
+      ],
+      "ifmon.IfmonService": [
+        "GetJsonIfmonIfMonPmStatisticsInterfaces",
+        "GetJsonIfmonIfMonStatisticsInterfaces",
+        "GetJsonIfmonIfMonThresholdInterfaces",
+        "SubscribeEventStream",
+        "SubscribeIfmonStatisticsEvent"
+      ],
+      "lldp.LLDPService": [
+        "SubscribeEventStream",
+        "SubscribeNeighborEvent"
+      ],
+      "nd.NDService": [
+        "SubscribeEventStream",
+        "SubscribeNdTableEvent"
+      ],
+      "sys_log.SyslogService": [
+        "SubscribeEventStream",
+        "SubscribeLOGEvent"
+      ],
+      "acl.ACLService": [
+        "GetJsonACLBase",
+        "GetJsonACLCapability",
+        "GetJsonACLGroups",
+        "GetJsonACLIPv4AdvanceRules",
+        "GetJsonACLIPv4BasicRules",
+        "GetJsonACLIPv4BasicRulesStream",
+        "GetJsonACLIPv4NamedAdvanceRules",
+        "GetJsonACLIPv4NamedBasicRules",
+        "GetJsonACLIPv6AdvanceRules",
+        "GetJsonACLIPv6BasicRules",
+        "GetJsonACLIPv6NamedAdvanceRules",
+        "GetJsonACLIPv6NamedBasicRules",
+        "GetJsonACLIntervals",
+        "GetJsonACLMACNamedRules",
+        "GetJsonACLMACRules",
+        "GetJsonACLNamedGroups",
+        "GetJsonACLPfilterApply",
+        "GetJsonACLPfilterDefAction",
+        "GetJsonACLPfilterGroupRunInfo",
+        "GetJsonACLPfilterIgnoreAction",
+        "GetJsonACLPfilterRuleRunInfo",
+        "GetJsonACLPfilterStatisticSum",
+        "GetJsonACLUserNamedRules",
+        "GetJsonACLUserRules",
+        "GetJsonACLZonePairPfilter",
+        "GetJsonACLZonePairPfilterRules"
+      ],
+      "bgp.BGPService": [
+        "GetJsonBGPAggregates",
+        "GetJsonBGPCfgSessionGroups",
+        "GetJsonBGPCfgSessions",
+        "GetJsonBGPFamilys",
+        "GetJsonBGPInstances",
+        "GetJsonBGPNeighborGroups",
+        "GetJsonBGPNeighborInformations",
+        "GetJsonBGPNeighbors",
+        "GetJsonBGPNetworks",
+        "GetJsonBGPRedistributes",
+        "GetJsonBGPSessionCounts",
+        "GetJsonBGPSessions",
+        "GetJsonBGPVRFs",
+        "SubscribeEventStream",
+        "Subscribebgp_operations_to_controller",
+        "Subscribebgp_report_route_to_controller",
+        "Subscribebgp_report_sessionstate_to_controller"
+      ],
+      "gnmi.sonic.gNMIDialOut": [
+        "Publish"
+      ],
+      "gnmi.gNMI": [
+        "Capabilities",
+        "Get",
+        "Set",
+        "Subscribe"
+      ],
+      "grpc_dialout.GRPCDialout": [
+        "Dialout"
+      ],
+      "grpc_dialout_v3.gRPCDialoutV3": [
+        "DialoutV3"
+      ],
+      "grpc_service.GrpcService": [
+        "CliConfig",
+        "DisplayCmdTextOutput",
+        "GetEventReport",
+        "Login",
+        "Logout",
+        "SubscribeByStreamName"
+      ],
+      "ied.IedService": [
+        "GetJsonIedCms",
+        "GetJsonIedCsd",
+        "GetJsonIedForwardState",
+        "GetJsonIedGoose",
+        "GetJsonIedIedConfiguration",
+        "GetJsonIedInterfaces",
+        "GetJsonIedMms",
+        "GetJsonIedSv"
+      ],
+      "ipfw_event.ipfw_eventService": [
+        "SubscribeEventStream",
+        "SubscribeTcpHandshakingEvent"
+      ],
+      "lagg.LAGGService": [
+        "GetJsonLAGGBase",
+        "GetJsonLAGGCapabilities",
+        "GetJsonLAGGCustomizedCapacity",
+        "GetJsonLAGGLAGGGroups",
+        "GetJsonLAGGLAGGMembers",
+        "GetJsonLAGGLoadSharing",
+        "SubscribeEventStream",
+        "SubscribeMemberEvent"
+      ],
+      "macsec.MACSECService": [
+        "GetJsonMACSECMACSECGlobal",
+        "GetJsonMACSECMACSECInterfaces",
+        "GetJsonMACSECMACSECMkaSessionInterfaces",
+        "GetJsonMACSECMACSECMkaStatInterfaces",
+        "GetJsonMACSECMACSECPolicies"
+      ],
+      "mqc.MQCService": [
+        "GetJsonMQCACPolicy",
+        "GetJsonMQCACPolicyCar",
+        "GetJsonMQCAccount",
+        "GetJsonMQCAccountInterfacePolicy",
+        "GetJsonMQCAssuredForwarding",
+        "GetJsonMQCBehaviorTruncation",
+        "GetJsonMQCBehaviors",
+        "GetJsonMQCCAR",
+        "GetJsonMQCCBMaps",
+        "GetJsonMQCClassifiers",
+        "GetJsonMQCExpeditedForwarding",
+        "GetJsonMQCFilter",
+        "GetJsonMQCGTS",
+        "GetJsonMQCGlobalCategoryPolicy",
+        "GetJsonMQCGlobalCategoryPolicyAccount",
+        "GetJsonMQCGlobalCategoryPolicyCBMap",
+        "GetJsonMQCGlobalCategoryPolicyCar",
+        "GetJsonMQCGlobalCategoryPolicyGts",
+        "GetJsonMQCGlobalPolicyEnhance",
+        "GetJsonMQCGlobalPolicyEnhanceCBMap",
+        "GetJsonMQCGlobalRunInfo",
+        "GetJsonMQCIfCategoryPolicyAF",
+        "GetJsonMQCIfCategoryPolicyAccount",
+        "GetJsonMQCIfCategoryPolicyCBMap",
+        "GetJsonMQCIfCategoryPolicyCar",
+        "GetJsonMQCIfCategoryPolicyEF",
+        "GetJsonMQCIfCategoryPolicyGts",
+        "GetJsonMQCIfCategoryPolicyWFQ",
+        "GetJsonMQCIfPolicyEnhance",
+        "GetJsonMQCIfPolicyEnhanceCBMap",
+        "GetJsonMQCIfTapPolicyCBMap",
+        "GetJsonMQCInterfaceCategoryPolicy",
+        "GetJsonMQCMAC",
+        "GetJsonMQCMirror",
+        "GetJsonMQCMirrorDynamicIF",
+        "GetJsonMQCMonitorGroup",
+        "GetJsonMQCMonitorGroupCapa",
+        "GetJsonMQCMonitorPort",
+        "GetJsonMQCNest",
+        "GetJsonMQCPolicies",
+        "GetJsonMQCRedirect",
+        "GetJsonMQCRemark",
+        "GetJsonMQCRemarkInterfacePolicy",
+        "GetJsonMQCReservedBandwidth",
+        "GetJsonMQCRules",
+        "GetJsonMQCStrip",
+        "GetJsonMQCStripCapa",
+        "GetJsonMQCSysTruncation",
+        "GetJsonMQCSysTruncationCapa",
+        "GetJsonMQCTapInterfacePolicy",
+        "GetJsonMQCTelemetry",
+        "GetJsonMQCTelemetryActions",
+        "GetJsonMQCTelemetryGlobalEnable",
+        "GetJsonMQCTelemetryLoopbacks",
+        "GetJsonMQCTelemetryRoles",
+        "GetJsonMQCTimeStamp",
+        "GetJsonMQCVLANPolicyAccount",
+        "GetJsonMQCVLANPolicyCBMap",
+        "GetJsonMQCVLANPolicyCar",
+        "GetJsonMQCVSIPolicy",
+        "GetJsonMQCVSIPolicyCBMap",
+        "GetJsonMQCVlanPolicy",
+        "GetJsonMQCWFQ"
+      ],
+      "chip_namespace.chipService": [
+        "GetJsonchip"
+      ],
+      "components_namespace.componentsService": [
+        "GetJsoncomponents"
+      ],
+      "qos_namespace.qosService": [
+        "GetJsonqos"
+      ],
+      "route.RouteService": [
+        "GetJsonRouteIpv4RouteECMPNumbers",
+        "GetJsonRouteIpv4RouteStatistics",
+        "GetJsonRouteIpv4Routes",
+        "GetJsonRouteIpv4RoutingTableLimit",
+        "GetJsonRouteIpv6RouteECMPNumbers",
+        "GetJsonRouteIpv6RouteStatistics",
+        "GetJsonRouteIpv6Routes",
+        "GetJsonRouteIpv6RoutingTableLimit"
+      ],
+      "sqa.SQAService": [
+        "GetJsonSQACallStatistics",
+        "SubscribeBidirectionalCallEvent",
+        "SubscribeCallEvent",
+        "SubscribeCallTrafficEvent",
+        "SubscribeEventStream"
+      ],
+      "staticroute.StaticRouteService": [
+        "GetJsonStaticRouteIpv4StaticRouteConfigurations",
+        "GetJsonStaticRouteIpv6StaticRouteConfigurations"
+      ],
+      "tcb.TCBService": [
+        "GetJsonTCBPortConfigurations",
+        "SubscribeEventStream",
+        "SubscribeTCBPacketInfoEvent",
+        "SubscribeTCBRawPacketInfoEvent"
       ]
     }
   }

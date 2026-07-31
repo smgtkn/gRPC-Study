@@ -87,7 +87,7 @@ def match_products(ip_services, grpc_dict):
             "unmatched_rpcs": str({k: v for k, v in matched.items() if k.endswith("_unmatched_rpcs")}),
             
         })
-
+    # sorting is important when sending the product-specific requests, as we want to prioritize the products with the highest coverage
     matches.sort(
         key=lambda x: (
             x["ip_coverage"],
@@ -212,7 +212,8 @@ def main():
         logging.info(f"Total perfect matches: {sum(1 for r in results if r['total_ip_coverage'] == 1.0)}")
         logging.info(f"Total mostly matched IPs: {sum(1 for r in results if r['total_ip_coverage'] >= 0.8 )}")
         logging.info(f"Total partially matched IPs: {sum(1 for r in results if 0.5 <= r['total_ip_coverage'])}")
-        
+        for result in results:
+            result['is_tls'] = (mode == "TLS")
         with open(output_file, "w") as f:
                 json.dump(results, f, indent=4)
     

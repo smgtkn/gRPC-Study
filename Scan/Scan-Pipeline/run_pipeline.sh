@@ -1,14 +1,17 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PORT="443"
+PORT="50051"
+GRPC_STUDY="/root/gRPC-Study"
+BASE_RESULTS="/mnt/volume_sfo2_01/Results_new"
 
-BASE_RESULTS="/home/stekin/Results/"
+CODE_BASE="${GRPC_STUDY}/Scan/Scan-Pipeline"
+BLOCKLIST="${GRPC_STUDY}/Scan/Scan-Inputs/blocklist_v4.txt"
+RPC_SPEC_DICT="${GRPC_STUDY}/Scan/Scan-Pipeline/products.jsonl"
+GRPC_FINGERPRINT_DICT="${GRPC_STUDY}/Scan/Matching/grpc_dictionary_aggregated.json"
+
 ZMAP_BASE="${BASE_RESULTS}/Zmap-Hits"
 GRPC_BASE="${BASE_RESULTS}/gRPC-Results"
-
-BLOCKLIST="/home/stekin/gRPC-Study/Scan/Scan-Inputs/blocklist_v4.txt"
-
 ZMAP_DIR="${ZMAP_BASE}/${PORT}"
 ZMAP_OUTPUT="${ZMAP_DIR}/all_hits_${PORT}.csv"
 ZMAP_METADATA="${ZMAP_DIR}/all_hits_metadata.json"
@@ -40,19 +43,19 @@ echo "============================================================"
 echo "Starting full gRPC pipeline for port ${PORT}"
 echo "============================================================"
 
-# echo "[1/7] Running zmap on port ${PORT}"
+#echo "[1/8] Running zmap on port ${PORT}"
 
 # sudo zmap -p "$PORT" -r 25000 \
 #     -b "$BLOCKLIST" \
 #     -o "$ZMAP_OUTPUT" \
 #     -m "$ZMAP_METADATA"
 
-# echo "[1/7] zmap complete"
+# echo "[1/8] zmap complete"
 # echo "Hits: $ZMAP_OUTPUT"
 
-# echo "[2/7] Running zgrab2 plaintext gRPC scan"
+# echo "[2/8] Running zgrab2 plaintext gRPC scan"
 
-# /root/gRPC-Study/zgrab2/zgrab2 grpc \
+# $GRPC_STUDY/zgrab2/zgrab2 grpc \
 #     --target-timeout 60s \
 #     --port "$PORT" \
 #     --try-v1alpha \
@@ -62,66 +65,70 @@ echo "============================================================"
 #     --output-file "$PLAINTEXT_OUTPUT" \
 #     --metadata-file "$ZGRAB_METADATA_PLAIN"
 
-# echo "[2/7] plaintext zgrab2 complete"
+# echo "[2/8] plaintext zgrab2 complete"
 # echo "Plaintext output: $PLAINTEXT_OUTPUT"
 
-# echo "[3/7] Running zgrab2 TLS gRPC scan"
+# echo "[3/8] Running zgrab2 TLS gRPC scan"
 
-/home/stekin/gRPC-Study/zgrab2/zgrab2 grpc \
-    --target-timeout 60s \
-    --use-tls \
-    --port "$PORT" \
-    --try-v1alpha \
-    --probe-describe \
-    --user-agent "$USER_AGENT" \
-    --input-file "$ZMAP_OUTPUT" \
-    --output-file "$TLS_OUTPUT" \
-    --metadata-file "$ZGRAB_METADATA_TLS"
+# $GRPC_STUDY/zgrab2/zgrab2 grpc \
+#     --target-timeout 60s \
+#     --use-tls \
+#     --port "$PORT" \
+#     --try-v1alpha \
+#     --probe-describe \
+#     --user-agent "$USER_AGENT" \
+#     --input-file "$ZMAP_OUTPUT" \
+#     --output-file "$TLS_OUTPUT" \
+#     --metadata-file "$ZGRAB_METADATA_TLS"
 
-echo "[3/7] TLS zgrab2 complete"
-echo "TLS output: $TLS_OUTPUT"
+# echo "[3/8] TLS zgrab2 complete"
+# echo "TLS output: $TLS_OUTPUT"
 
-echo "[4/7] Running 01 retry_grpc_describe"
+# echo "[4/8] Running retry_grpc_describe"
 
-python3 /home/stekin/gRPC-Study/Scan/Scan-Pipeline/retry_grpc_describe_01.py \
+# python3 $CODE_BASE/retry_grpc_describe_01.py \
+#     --port "$PORT" \
+#     --base-path "$GRPC_BASE" \
+#     --timeout 50
+
+# echo "[4/8] retry_grpc_describe complete"
+
+# echo "[5/8] Running filter_errors"
+
+# python3 $CODE_BASE/filter_errors_02.py \
+#     --port "$PORT" \
+#     --base-path "$GRPC_BASE"
+
+# echo "[5/8] filter_errors complete"
+
+# echo "[6/8] Running merge_retries"
+
+# python3 $CODE_BASE/merge_retries_03.py \
+#     --port "$PORT" \
+#     --base-path "$GRPC_BASE" \
+#     --mode both
+
+# echo "[6/8] merge_retries complete"
+
+echo "[7/8] Fingerprinting gRPC services"
+
+python3 $CODE_BASE/fingerprint_04.py \
     --port "$PORT" \
     --base-path "$GRPC_BASE" \
-    --timeout 50
+    --grpc-dict "$GRPC_FINGERPRINT_DICT" 
 
-echo "[4/7] 01 complete"
 
-echo "[5/7] Running 02 filter_errors"
+echo "[7/8] Fingerprinting gRPC services complete"
 
-python3 /home/stekin/gRPC-Study/Scan/Scan-Pipeline/filter_errors_02.py \
-    --port "$PORT" \
-    --base-path "$GRPC_BASE"
+echo "[8/8] Sending product-specific gRPC requests"
 
-echo "[5/7] 02 complete"
-
-echo "[6/7] Running 03 merge_retries"
-
-python3 /home/stekin/gRPC-Study/Scan/Scan-Pipeline/merge_retries_03.py \
+python3 $CODE_BASE/send_product_specific_requests_05.py \
     --port "$PORT" \
     --base-path "$GRPC_BASE" \
-    --mode both
-
-echo "[6/7] 03 complete"
-
-echo "[7/7] Running 04 product-specific grpcurl requests"
-
-python3 /home/stekin/gRPC-Study/Scan/Scan-Pipeline/run_product_specific_requests_04.py \
-    --port "$PORT" \
-    --base-path "$GRPC_BASE" \
-    --target-product sonic \
-    --target-service   gnoi.system.System \
-    --method-name Time \
-    --import-path "/home/stekin/gRPC-Study/Scan/Analysis/Products/api" \
-    --import-path   "/home/stekin/gRPC-Study/Scan/Analysis/Products/api/googleapis" \
-    --proto-file  github.com/openconfig/gnoi/system/system.proto
-    # --no-filter-by-product-name
+    --rpc-dict-path "$RPC_SPEC_DICT"
 
 
-
+echo "[8/8] Sending product-specific gRPC requests complete"
 
 
 echo "============================================================"
