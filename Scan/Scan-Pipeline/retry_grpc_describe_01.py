@@ -54,7 +54,7 @@ def retry_grpc_describe(
     port: int,
     service_name: str,
     use_tls: bool,
-    timeout: int = 15,
+    timeout: int = 60,
 ) -> Dict[str, Any]:
     address = f"{ip}:{port}"
 

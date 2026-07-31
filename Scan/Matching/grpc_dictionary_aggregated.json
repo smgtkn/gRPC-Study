@@ -7718,36 +7718,8 @@
         "Authenticate", 
         "Refresh", 
         "VlanReplace"
-      ],
-       "gnoi.file.File": [
-        "Get",
-        "Put",
-        "Remove",
-        "Stat",
-        "TransferToRemote"
-      ],
-       "gnoi.system.System": [
-        "CancelReboot",
-        "KillProcess",
-        "Ping",
-        "Reboot",
-        "RebootStatus",
-        "SetPackage",
-        "SwitchControlProcessor",
-        "Time",
-        "Traceroute"
-      ],
-      "gnoi.os.OS": [
-        "Activate",
-        "Install",
-        "Verify"
-      ],
-       "gnmi.gNMI": [
-        "Capabilities",
-        "Get",
-        "Set",
-        "Subscribe"
       ]
+      
     }
   },
   {
@@ -8208,6 +8180,11 @@
         "SubscribeEventStream",
         "SubscribeTCBPacketInfoEvent",
         "SubscribeTCBRawPacketInfoEvent"
+      ],
+      "ruijie_subscr.Subscr": [
+        "SubscrAuthSend",
+        "SubscrGetSend",
+        "SubscrSetSend"
       ]
     }
   }

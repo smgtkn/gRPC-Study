@@ -226,8 +226,8 @@
   "proto": "github.com/openconfig/gnmi/proto/gnmi/gnmi.proto",
   "import_paths": ["/root/gRPC-Study/Scan/Analysis/Products/api/gnmi-protos"],
   "data": {},
-  "test_target": ""
-
+  "test_target": "",
+  "priority": 1
 
 }
 }

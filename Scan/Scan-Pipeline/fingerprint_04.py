@@ -36,7 +36,7 @@ IGNORED_SERVICES = {
     "grpc.reflection.v1.ServerReflection",
     "grpc.reflection.v1alpha.ServerReflection",
     "grpc.channelz.v1.Channelz",
-    "grpc.health.v1.Health"
+
 }
 def load_dictionary(path): 
     products = json.load(open(path)) 
@@ -58,6 +58,7 @@ def match_products(ip_services, grpc_dict):
     for product, product_services in grpc_dict.items():
 
         matched = {}
+        unmatched = {}
 
         for svc, ip_rpcs in ip_services.items():
 
@@ -69,13 +70,14 @@ def match_products(ip_services, grpc_dict):
             if ip_rpcs.issubset(product_rpcs):
                 matched[svc] = sorted(ip_rpcs)
             else:
-                matched[f"{svc}_unmatched_rpcs"] = ip_rpcs - product_rpcs
+                #TODO THERE IS A BUG HERE
+                unmatched[svc] = ip_rpcs - product_rpcs
 
         if not matched:
             continue
 
-        matched_services = len(matched) - sum(1 for k in matched if k.endswith("_unmatched_rpcs"))
-        total_matched_services |= set(k for k in matched if not k.endswith("_unmatched_rpcs"))
+        matched_services = len(matched) 
+        total_matched_services |= set(k for k, v in matched.items())
 
         matches.append({
             "product": product,
@@ -84,7 +86,7 @@ def match_products(ip_services, grpc_dict):
             "ip_coverage": matched_services / total_ip_services,
             "product_coverage": matched_services / len(product_services),
             "unmatched_services": list(set(ip_services.keys()) - set(matched.keys())),
-            "unmatched_rpcs": str({k: v for k, v in matched.items() if k.endswith("_unmatched_rpcs")}),
+            "unmatched_rpcs": str({k: v for k, v in unmatched.items()}),
             
         })
     # sorting is important when sending the product-specific requests, as we want to prioritize the products with the highest coverage
@@ -154,6 +156,8 @@ def parse_files(file_path, grpc_dict):
                     "service_descriptions",
                     {},
                 )
+                
+
 
 
                 if not descs:

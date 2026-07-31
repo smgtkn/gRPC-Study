@@ -43,72 +43,74 @@ echo "============================================================"
 echo "Starting full gRPC pipeline for port ${PORT}"
 echo "============================================================"
 
-#echo "[1/8] Running zmap on port ${PORT}"
+echo "[1/8] Running zmap on port ${PORT}"
 
-# sudo zmap -p "$PORT" -r 25000 \
-#     -b "$BLOCKLIST" \
-#     -o "$ZMAP_OUTPUT" \
-#     -m "$ZMAP_METADATA"
+sudo zmap -p "$PORT" -r 80000 \
+    -b "$BLOCKLIST" \
+    -o "$ZMAP_OUTPUT" \
+    -m "$ZMAP_METADATA"
 
-# echo "[1/8] zmap complete"
-# echo "Hits: $ZMAP_OUTPUT"
+echo "[1/8] zmap complete"
+echo "Hits: $ZMAP_OUTPUT"
 
-# echo "[2/8] Running zgrab2 plaintext gRPC scan"
+echo "[2/8] Running zgrab2 plaintext gRPC scan"
 
-# $GRPC_STUDY/zgrab2/zgrab2 grpc \
-#     --target-timeout 60s \
-#     --port "$PORT" \
-#     --try-v1alpha \
-#     --probe-describe \
-#     --user-agent "$USER_AGENT" \
-#     --input-file "$ZMAP_OUTPUT" \
-#     --output-file "$PLAINTEXT_OUTPUT" \
-#     --metadata-file "$ZGRAB_METADATA_PLAIN"
+$GRPC_STUDY/zgrab2/zgrab2 grpc \
+    --target-timeout 60s \
+    --timeout 30s \
+    --port "$PORT" \
+    --try-v1alpha \
+    --probe-describe \
+    --user-agent "$USER_AGENT" \
+    --input-file "$ZMAP_OUTPUT" \
+    --output-file "$PLAINTEXT_OUTPUT" \
+    --metadata-file "$ZGRAB_METADATA_PLAIN"
 
-# echo "[2/8] plaintext zgrab2 complete"
-# echo "Plaintext output: $PLAINTEXT_OUTPUT"
+echo "[2/8] plaintext zgrab2 complete"
+echo "Plaintext output: $PLAINTEXT_OUTPUT"
 
-# echo "[3/8] Running zgrab2 TLS gRPC scan"
+echo "[3/8] Running zgrab2 TLS gRPC scan"
 
-# $GRPC_STUDY/zgrab2/zgrab2 grpc \
-#     --target-timeout 60s \
-#     --use-tls \
-#     --port "$PORT" \
-#     --try-v1alpha \
-#     --probe-describe \
-#     --user-agent "$USER_AGENT" \
-#     --input-file "$ZMAP_OUTPUT" \
-#     --output-file "$TLS_OUTPUT" \
-#     --metadata-file "$ZGRAB_METADATA_TLS"
+$GRPC_STUDY/zgrab2/zgrab2 grpc \
+    --target-timeout 60s \
+    --timeout 30s \
+    --use-tls \
+    --port "$PORT" \
+    --try-v1alpha \
+    --probe-describe \
+    --user-agent "$USER_AGENT" \
+    --input-file "$ZMAP_OUTPUT" \
+    --output-file "$TLS_OUTPUT" \
+    --metadata-file "$ZGRAB_METADATA_TLS"
 
-# echo "[3/8] TLS zgrab2 complete"
-# echo "TLS output: $TLS_OUTPUT"
+echo "[3/8] TLS zgrab2 complete"
+echo "TLS output: $TLS_OUTPUT"
 
-# echo "[4/8] Running retry_grpc_describe"
+echo "[4/8] Running retry_grpc_describe"
 
-# python3 $CODE_BASE/retry_grpc_describe_01.py \
-#     --port "$PORT" \
-#     --base-path "$GRPC_BASE" \
-#     --timeout 50
+python3 $CODE_BASE/retry_grpc_describe_01.py \
+    --port "$PORT" \
+    --base-path "$GRPC_BASE" \
+    --timeout 50
 
-# echo "[4/8] retry_grpc_describe complete"
+echo "[4/8] retry_grpc_describe complete"
 
-# echo "[5/8] Running filter_errors"
+echo "[5/8] Running filter_errors"
 
-# python3 $CODE_BASE/filter_errors_02.py \
-#     --port "$PORT" \
-#     --base-path "$GRPC_BASE"
+python3 $CODE_BASE/filter_errors_02.py \
+    --port "$PORT" \
+    --base-path "$GRPC_BASE"
 
-# echo "[5/8] filter_errors complete"
+echo "[5/8] filter_errors complete"
 
-# echo "[6/8] Running merge_retries"
+echo "[6/8] Running merge_retries"
 
-# python3 $CODE_BASE/merge_retries_03.py \
-#     --port "$PORT" \
-#     --base-path "$GRPC_BASE" \
-#     --mode both
+python3 $CODE_BASE/merge_retries_03.py \
+    --port "$PORT" \
+    --base-path "$GRPC_BASE" \
+    --mode both
 
-# echo "[6/8] merge_retries complete"
+echo "[6/8] merge_retries complete"
 
 echo "[7/8] Fingerprinting gRPC services"
 
