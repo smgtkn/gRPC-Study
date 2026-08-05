@@ -70,7 +70,7 @@ def match_products(ip_services, grpc_dict):
             if ip_rpcs.issubset(product_rpcs):
                 matched[svc] = sorted(ip_rpcs)
             else:
-                #TODO THERE IS A BUG HERE
+        
                 unmatched[svc] = ip_rpcs - product_rpcs
 
         if not matched:

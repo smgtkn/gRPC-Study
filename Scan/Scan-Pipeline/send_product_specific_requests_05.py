@@ -9,7 +9,6 @@ import re
 from collections import defaultdict
 
 
-
 GRPC_CODE_RE = re.compile(r"Code:\s*([A-Za-z_]+)")
 
 
@@ -19,6 +18,7 @@ USER_AGENT = (
     "contact: baddatalab@umd.edu)"
 )
 
+# PRODUCT_WITH_STRONG_SIGNATURE = ["openfga","temporal", "redpanda","rocketmq","chirpstack", "discopanel", "bytebase","authzed-spicedb","nvidia-riva", "coralogix", "thanos"]
 
 def extract_grpc_status(stderr):
     m = GRPC_CODE_RE.search(stderr)
@@ -53,6 +53,7 @@ def send_product_specific_request(rpc_dict, entry, port):
 
     if ip_coverage < 1:
         return None
+    
 
     matches = entry.get("matches", [])
 
@@ -70,6 +71,8 @@ def send_product_specific_request(rpc_dict, entry, port):
 
     if highest is None:
         return None
+    # if ip_coverage < 1 and  highest['product'] not in PRODUCT_WITH_STRONG_SIGNATURE :
+    #     return None
 
     endpoint = entry["ip"]
 
