@@ -60,7 +60,7 @@
 
   "redpanda": {
     "product": "redpanda",
-    "service_match": "ClusterStatusService",
+    "service_match": "redpanda.api.console.v1alpha1.ClusterStatusService",
     "method": "GetConsoleInfo",
     "proto": "redpanda/api/console/v1alpha1/cluster_status.proto",
     "import_paths": [
