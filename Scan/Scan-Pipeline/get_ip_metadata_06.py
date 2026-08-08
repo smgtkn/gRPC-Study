@@ -7,7 +7,8 @@ import geoip2.database
 import os
 from pathlib import Path
 import logging
-
+import helpers
+from ipwhois import IPWhois
 
 def setup_logging(log_file: str) -> None:
     Path(log_file).parent.mkdir(parents=True, exist_ok=True)
@@ -30,6 +31,114 @@ def setup_logging(log_file: str) -> None:
     console_handler.setFormatter(formatter)
     logger.addHandler(console_handler)
     
+def lookup_whois(ip):
+    """
+    Perform an RDAP lookup for an IP address.
+
+    Returns structured registration information including:
+      - network name
+      - network handle
+      - CIDR
+      - country
+      - ASN information
+      - contact emails
+
+    Returns None if lookup fails.
+    """
+
+    try:
+        obj = IPWhois(ip)
+
+        result = obj.lookup_rdap(
+            depth=1,
+            retry_count=2
+        )
+
+    except Exception as e:
+        logging.warning(
+            f"RDAP lookup failed for {ip}: {e}"
+        )
+        return None
+
+    whois_data = {
+        "network_name": None,
+        "network_handle": None,
+        "cidr": None,
+        "country": None,
+        "asn": None,
+        "asn_description": None,
+        "asn_country_code": None,
+        "emails": [],
+        "entities": [],
+    }
+
+    # --------------------------------------------------------
+    # Network information
+    # --------------------------------------------------------
+
+    network = result.get("network") or {}
+
+    whois_data["network_name"] = network.get("name")
+    whois_data["network_handle"] = network.get("handle")
+    whois_data["cidr"] = network.get("cidr")
+    whois_data["country"] = network.get("country")
+
+    # --------------------------------------------------------
+    # ASN information
+    # --------------------------------------------------------
+
+    whois_data["asn"] = result.get("asn")
+    whois_data["asn_description"] = result.get(
+        "asn_description"
+    )
+    whois_data["asn_country_code"] = result.get(
+        "asn_country_code"
+    )
+
+    # --------------------------------------------------------
+    # Entity / contact information
+    # --------------------------------------------------------
+
+    objects = result.get("objects") or {}
+
+    emails = set()
+
+    for entity_id, entity in objects.items():
+
+        contact = entity.get("contact") or {}
+
+        entity_info = {
+            "handle": entity_id,
+            "name": contact.get("name"),
+            "kind": contact.get("kind"),
+            "roles": entity.get("roles", []),
+            "emails": [],
+        }
+
+        # ipwhois represents email entries as dictionaries.
+        for email_entry in contact.get("email", []) or []:
+
+            if isinstance(email_entry, dict):
+                email = email_entry.get("value")
+
+            else:
+                email = str(email_entry)
+
+            if not email:
+                continue
+
+            email = email.strip().lower()
+
+            emails.add(email)
+            entity_info["emails"].append(email)
+
+        whois_data["entities"].append(entity_info)
+
+    whois_data["emails"] = sorted(emails)
+
+    return whois_data
+
+
 def reverse_dns(ip):
     try:
         hostname, aliases, _ = socket.gethostbyaddr(ip)
@@ -108,6 +217,7 @@ def lookup_ip(ip):
         "continent": None,
         "continent_code": None,
         "reverse_dns": reverse_dns(ip),
+        # "whois": None,
     }
 
     try:
@@ -129,6 +239,8 @@ def lookup_ip(ip):
         result["continent_code"] = rec.continent.code
     except Exception:
         pass
+    
+    # result["whois"] = lookup_whois(ip)
 
     return result
 
@@ -142,20 +254,7 @@ def get_ip_list(file_path):
                             continue
 
             ip = record.get("ip")
-            grpc_data = record.get("data", {}).get("grpc", {})
-            attempts = grpc_data.get("result", {}).get("attempts", [])
-            if not attempts:
-                continue
-
-            attempt = attempts[1] if len(attempts) == 2 else attempts[0]
-            trailers = attempt.get('trailers', {}) or {}
-            headers = attempt.get('headers', {}) or {}
-            
-
-            has_grpc_signal = any(k in headers for k in ["grpc-status", "grpc-message"]) or any(
-                            k in trailers for k in ["grpc-status", "grpc-message"])
-
-            if(has_grpc_signal and ip):
+            if ip and helpers.has_grpc_signal(record):
                 ip_list.append(ip)
         return ip_list
     
@@ -181,9 +280,6 @@ def main():
     
     modes = ["Plaintext", "TLS"]
     for mode in modes:
-            if port=='8080' and mode =='Plaintext':
-                logging.info(f"Skipping {mode} for port {port}, already done")
-                continue
             metadata = {}
             file_path = f"{base_dir}/{port}/{mode}/{port}_final.jsonl"
             ip_list = get_ip_list(file_path)

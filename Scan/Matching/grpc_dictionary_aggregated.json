@@ -2877,6 +2877,12 @@
         "DropDatabase",
         "UpdateBranchControl",
         "UpdateUsersAndGrants"
+      ],
+      "ld.services.doltremoteapi.internal.v1alpha1.RepositoryService": [
+        "PullChunks",
+        "CloneRepository",
+        "MergeBranches",
+        "CloneRepositoryStreamProgress"
       ]
     }
   },
