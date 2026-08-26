@@ -37,5 +37,5 @@
     {"product": "cilium", "proto_repo": "https://github.com/cilium/cilium", "proto_paths": ["api/v1/","pkg/hubble/api/"]},
     {"product": "barefoot-runtime-interface", "proto_repo": "https://github.com/barefootnetworks/open-tofino", "proto_paths": [""]},
     {"product": "memos", "proto_repo": "https://github.com/usememos/memos", "proto_paths": ["proto/"]},
-    {"product": "thanos", "proto_repo": "https://github.com/thanos-io/thanos", "proto_paths": [""]},
+    {"product": "thanos", "proto_repo": "https://github.com/thanos-io/thanos", "proto_paths": [""]}
 ]
