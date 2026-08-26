@@ -39,4 +39,4 @@ Scan/Analysis/Responsible-Disclosure
 Scan/Matching/grpc_repository_candidates_v2.json
 Scan/Matching/grpc_repository_candidates.json
 Scan/webpage/
-
+.vscode/
