@@ -47,7 +47,7 @@ echo "============================================================"
 
 echo "[1/9] Running zmap on port ${PORT}"
 
-sudo zmap -p "$PORT" -r 100000 \
+sudo zmap -p "$PORT" -r 10000 \
     -b "$BLOCKLIST" \
     -o "$ZMAP_OUTPUT" \
     -m "$ZMAP_METADATA"
