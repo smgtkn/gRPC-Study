@@ -1,4 +1,5 @@
 import argparse
+import cmd
 import os
 import json
 import logging
@@ -12,13 +13,8 @@ from collections import defaultdict
 GRPC_CODE_RE = re.compile(r"Code:\s*([A-Za-z_]+)")
 
 
-USER_AGENT = (
-    "UMD-gRPC-Research "
-    "(academic gRPC measurement; https://www.cs.umd.edu/~stekin/scan/; "
-    "contact: baddatalab@umd.edu)"
-)
+USER_AGENT = "REMOVED FOR PRIVACY"
 
-# PRODUCT_WITH_STRONG_SIGNATURE = ["openfga","temporal", "redpanda","rocketmq","chirpstack", "discopanel", "bytebase","authzed-spicedb","nvidia-riva", "coralogix", "thanos"]
 
 def extract_grpc_status(stderr):
     m = GRPC_CODE_RE.search(stderr)
@@ -82,13 +78,20 @@ def send_product_specific_request(rpc_dict, entry, port):
     method = f'{highest["service_match"]}/{highest["method"]}'
     # #TESTTT
     # return {"product": highest["product"]}
-
+    if highest["product"] != "sonic":
+        return None
     cmd = [
         "grpcurl",
         "-H", f"user-agent: {USER_AGENT}",
         "-connect-timeout", "15",
         "-max-time", "60",
     ]
+    # Product-specific headers
+    if highest["product"] == "dapr":
+        cmd.extend([
+            "-H",
+            "dapr-app-id: doesnotexist5gLf2o9",
+        ])
 
     for path in highest.get("import_paths", []):
         cmd.extend(["-import-path", path])
@@ -280,7 +283,9 @@ def main():
         for product, results in product_results.items():
             filename = product.lower().replace(" ", "_") + "_auth_test.jsonl"
             outfile = os.path.join(output_dir, filename)
-
+            if product!= "sonic" or mode !="TLS":
+                continue
+            
             with open(outfile, "w") as f:
                 for result in results:
                     f.write(json.dumps(result) + "\n")

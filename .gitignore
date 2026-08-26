@@ -14,7 +14,7 @@ gRPC-Products/
 *.token
 Scan/Matching/config.py
 Scan/Results/
-Scan/Analysis/Products/api/
+Scan/Analysis/Products/
 Scan/Analysis/Responsible-Disclosure/**/*.json
 Scan/Analysis/Responsible-Disclosure/**/*.csv
 Scan/Analysis/Responsible-Disclosure/**/*.txt
@@ -22,4 +22,21 @@ Scan/Analysis/Responsible-Disclosure/**/*.txt
 Papers/NIST/
 Scan/Matching/grpc_dictionary.json
 Scan/Matching/matches.jsonl
+output/
+gRPC-Containers/
+gRPC-Envoy-Example/
+gRPC-Starter/
+gRPC-Study/
+Papers/
+Scan/Matching/grpc_app_signatures.json
+Scan/Analysis_v2/institutional_endpoint_matches_tls.json
+Scan/Analysis_v2/institutional_endpoint_matches.json
+Scan/Analysis_v2/institutional_endpoints.json
+Scan/Analysis_v2/grpc_endpoint_statuses.json
+Scan/Analysis_v2/grpc_tls_certificate_analysis.json
+Proto-Bomb/
+Scan/Analysis/Responsible-Disclosure
+Scan/Matching/grpc_repository_candidates_v2.json
+Scan/Matching/grpc_repository_candidates.json
+Scan/webpage/
 

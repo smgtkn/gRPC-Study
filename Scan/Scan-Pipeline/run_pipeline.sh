@@ -1,9 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PORT="50051"
+PORT="8080"
 GRPC_STUDY="/root/gRPC-Study"
 BASE_RESULTS="/mnt/volume_sfo2_01/Results_new"
+ASN_DB="/root/geoip/GeoLite2-ASN_20260802/GeoLite2-ASN.mmdb"
+COUNTRY_DB="/root/geoip/GeoLite2-Country_20260731/GeoLite2-Country.mmdb"
 
 CODE_BASE="${GRPC_STUDY}/Scan/Scan-Pipeline"
 BLOCKLIST="${GRPC_STUDY}/Scan/Scan-Inputs/blocklist_v4.txt"
@@ -24,7 +26,7 @@ ZGRAB_METADATA_TLS="${GRPC_PORT_DIR}/TLS/zgrab_metadata.json"
 PLAINTEXT_OUTPUT="${PLAINTEXT_DIR}/${PORT}.jsonl"
 TLS_OUTPUT="${TLS_DIR}/${PORT}.jsonl"
 
-USER_AGENT='UMD-gRPC-Research (academic gRPC measurement; https://www.cs.umd.edu/~stekin/scan/; contact: baddatalab@umd.edu)'
+USER_AGENT='REMOVED FOR PRIVACY'
 
 echo "============================================================"
 echo "Preparing directories for port ${PORT}"
@@ -43,19 +45,19 @@ echo "============================================================"
 echo "Starting full gRPC pipeline for port ${PORT}"
 echo "============================================================"
 
-echo "[1/8] Running zmap on port ${PORT}"
+echo "[1/9] Running zmap on port ${PORT}"
 
-sudo zmap -p "$PORT" -r 80000 \
+sudo zmap -p "$PORT" -r 100000 \
     -b "$BLOCKLIST" \
     -o "$ZMAP_OUTPUT" \
     -m "$ZMAP_METADATA"
 
-echo "[1/8] zmap complete"
+echo "[1/9] zmap complete"
 echo "Hits: $ZMAP_OUTPUT"
 
-echo "[2/8] Running zgrab2 plaintext gRPC scan"
+echo "[2/9] Running zgrab2 plaintext gRPC scan"
 
-$GRPC_STUDY/zgrab2/zgrab2 grpc \
+"$GRPC_STUDY"/zgrab2/zgrab2 grpc \
     --target-timeout 60s \
     --timeout 30s \
     --port "$PORT" \
@@ -66,10 +68,11 @@ $GRPC_STUDY/zgrab2/zgrab2 grpc \
     --output-file "$PLAINTEXT_OUTPUT" \
     --metadata-file "$ZGRAB_METADATA_PLAIN"
 
-echo "[2/8] plaintext zgrab2 complete"
+echo "[2/9] plaintext zgrab2 complete"
+
 echo "Plaintext output: $PLAINTEXT_OUTPUT"
 
-echo "[3/8] Running zgrab2 TLS gRPC scan"
+echo "[3/9] Running zgrab2 TLS gRPC scan"
 
 $GRPC_STUDY/zgrab2/zgrab2 grpc \
     --target-timeout 60s \
@@ -83,36 +86,36 @@ $GRPC_STUDY/zgrab2/zgrab2 grpc \
     --output-file "$TLS_OUTPUT" \
     --metadata-file "$ZGRAB_METADATA_TLS"
 
-echo "[3/8] TLS zgrab2 complete"
+echo "[3/9] TLS zgrab2 complete"
 echo "TLS output: $TLS_OUTPUT"
 
-echo "[4/8] Running retry_grpc_describe"
+echo "[4/9] Running retry_grpc_describe"
 
 python3 $CODE_BASE/retry_grpc_describe_01.py \
     --port "$PORT" \
     --base-path "$GRPC_BASE" \
     --timeout 50
 
-echo "[4/8] retry_grpc_describe complete"
+echo "[4/9] retry_grpc_describe complete"
 
-echo "[5/8] Running filter_errors"
+echo "[5/9] Running filter_errors"
 
 python3 $CODE_BASE/filter_errors_02.py \
     --port "$PORT" \
     --base-path "$GRPC_BASE"
 
-echo "[5/8] filter_errors complete"
+echo "[5/9] filter_errors complete"
 
-echo "[6/8] Running merge_retries"
+echo "[6/9] Running merge_retries"
 
 python3 $CODE_BASE/merge_retries_03.py \
     --port "$PORT" \
     --base-path "$GRPC_BASE" \
     --mode both
 
-echo "[6/8] merge_retries complete"
+echo "[6/9] merge_retries complete"
 
-echo "[7/8] Fingerprinting gRPC services"
+echo "[7/9] Fingerprinting gRPC services"
 
 python3 $CODE_BASE/fingerprint_04.py \
     --port "$PORT" \
@@ -120,9 +123,9 @@ python3 $CODE_BASE/fingerprint_04.py \
     --grpc-dict "$GRPC_FINGERPRINT_DICT" 
 
 
-echo "[7/8] Fingerprinting gRPC services complete"
+# echo "[7/9] Fingerprinting gRPC services complete"
 
-echo "[8/8] Sending product-specific gRPC requests"
+echo "[8/9] Sending product-specific gRPC requests"
 
 python3 $CODE_BASE/send_product_specific_requests_05.py \
     --port "$PORT" \
@@ -130,8 +133,17 @@ python3 $CODE_BASE/send_product_specific_requests_05.py \
     --rpc-dict-path "$RPC_SPEC_DICT"
 
 
-echo "[8/8] Sending product-specific gRPC requests complete"
+echo "[8/9] Sending product-specific gRPC requests complete"
 
+# echo "[9/9] Gathering IP metadata"
+
+# python3 $CODE_BASE/get_ip_metadata_06.py \
+#     --port "$PORT" \
+#     --base-path "$GRPC_BASE" \
+#     --asn-db "$ASN_DB" \
+#     --country-db "$COUNTRY_DB"
+
+# echo "[9/9] Gathering IP metadata complete"
 
 echo "============================================================"
 echo "Full pipeline complete for port ${PORT}"

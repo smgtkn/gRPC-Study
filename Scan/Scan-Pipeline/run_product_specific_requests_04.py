@@ -8,11 +8,7 @@ from pathlib import Path
 import logging
 from datetime import datetime, timezone
 
-USER_AGENT = (
-    "UMD-gRPC-Research "
-    "(academic gRPC measurement; https://www.cs.umd.edu/~stekin/scan/; "
-    "contact: baddatalab@umd.edu)"
-)
+USER_AGENT = "REMOVED FOR PRIVACY"
 
 def setup_logging(log_file: str) -> None:
     Path(log_file).parent.mkdir(parents=True, exist_ok=True)

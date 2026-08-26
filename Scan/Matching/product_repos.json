@@ -1,6 +1,7 @@
 [
     {"product": "rocketmq", "proto_repo": "https://github.com/apache/rocketmq-apis" , "proto_paths": ["apache/rocketmq/v2/"] },
     {"product": "temporal", "proto_repo": "https://github.com/temporalio/api" , "proto_paths": ["temporal/api/"] },
+    {"product" : "temporal2", "proto_repo": "https://github.com/temporalio/temporal", "proto_paths": [""]},
     {"product": "chirpstack", "proto_repo": "https://github.com/chirpstack/chirpstack" , "proto_paths": ["api/proto/api"] },
     {"product": "redpanda", "proto_repo": "https://github.com/redpanda-data/console" , "proto_paths": ["proto/redpanda/api"] },
     {"product": "sonic", "proto_repo": "https://github.com/sonic-net/sonic-gnmi" , "proto_paths":[""] },
@@ -38,6 +39,4 @@
     {"product": "memos", "proto_repo": "https://github.com/usememos/memos", "proto_paths": ["proto/"]},
     {"product": "thanos", "proto_repo": "https://github.com/thanos-io/thanos", "proto_paths": [""]},
     {"product": "nos-management-telemetry", "proto_repo": "https://github.com/dhay3/tig/", "proto_paths": [""]}
-   
-
 ]

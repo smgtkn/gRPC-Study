@@ -1,8 +1,0 @@
-FROM python:3.11-slim
-WORKDIR /app
-COPY helloworld_pb2.py helloworld_pb2_grpc.py ./client/
-COPY client/requirements.txt client/
-RUN pip install --no-cache-dir -r client/requirements.txt
-COPY client/client_tls.py client/
-RUN mkdir -p /certs
-CMD ["python", "client/client_tls.py"]
